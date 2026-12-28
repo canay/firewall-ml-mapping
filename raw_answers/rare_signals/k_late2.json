@@ -1,0 +1,136 @@
+{
+ "reads": [
+  {
+   "id": "V6-0142",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0294",
+   "type": "E",
+   "sec": "N",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "a churn detect probability of about 0.45 at 20 days"
+   }
+  },
+  {
+   "id": "V4-0672",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "a True-Positive Rate (TPR) of 0.998"
+   }
+  },
+  {
+   "id": "V4-0092",
+   "type": "S",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0034",
+   "type": "S",
+   "sec": "N",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0057",
+   "type": "C",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0286",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "HybridGuard achieves 232/240 detections (96.7%)"
+   }
+  },
+  {
+   "id": "V4-0772",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0695",
+   "type": "S",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  }
+ ]
+}

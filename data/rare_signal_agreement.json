@@ -1,24 +1,24 @@
 {
  "definition_corrections": 1,
  "open_items": [],
- "records": 787,
+ "records": 793,
  "matched": {
   "mn": 26,
   "vs": 88,
-  "xai": 118
+  "xai": 119
  },
  "agreement": {
   "xai": {
    "agree": 0.924,
-   "kappa": 0.659,
+   "kappa": 0.66,
    "one": 104,
    "two": 98
   },
   "mn": {
-   "agree": 0.93,
-   "kappa": 0.418,
+   "agree": 0.927,
+   "kappa": 0.404,
    "one": 24,
-   "two": 75
+   "two": 78
   },
   "leak": {
    "agree": 0.99,
@@ -33,7 +33,7 @@
    "two": 4
   },
   "ext": {
-   "agree": 0.973,
+   "agree": 0.974,
    "kappa": 0.315,
    "one": 5,
    "two": 26
@@ -45,39 +45,39 @@
    "two": 71
   },
   "art": {
-   "agree": 0.983,
-   "kappa": 0.726,
-   "one": 25,
-   "two": 24
+   "agree": 0.984,
+   "kappa": 0.715,
+   "one": 24,
+   "two": 23
   }
  },
- "disagreements": 220,
+ "disagreements": 223,
  "settled": {
   "two_readers_agree": 177,
-  "third": 43
+  "third": 46
  },
  "positive_without_quote": [],
  "final": {
-  "xai": 92,
-  "mn": 61,
-  "leak": 11,
-  "temp": 4,
-  "ext": 24,
-  "drift": 60,
-  "art": 23
- },
- "final_validity": 87,
- "dictionary_missed": {
-  "xai": 21,
-  "mn": 39,
-  "leak": 7,
+  "xai": 89,
+  "mn": 56,
+  "leak": 10,
   "temp": 3,
+  "ext": 24,
+  "drift": 57,
+  "art": 22
+ },
+ "final_validity": 82,
+ "dictionary_missed": {
+  "xai": 20,
+  "mn": 34,
+  "leak": 6,
+  "temp": 2,
   "ext": 19,
-  "drift": 47,
+  "drift": 44,
   "art": 5
  },
  "first_removed": {
-  "xai": 33,
+  "xai": 35,
   "mn": 2,
   "leak": 0,
   "temp": 0,
@@ -86,12 +86,12 @@
   "art": 7
  },
  "type": {
-  "E": 726,
+  "E": 729,
   "C": 35,
-  "S": 26
+  "S": 29
  },
  "sec": {
-  "Y": 673,
-  "N": 114
+  "Y": 678,
+  "N": 115
  }
 }

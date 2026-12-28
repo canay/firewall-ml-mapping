@@ -20,7 +20,7 @@ def main():
     idx = {i for b in json.loads((p.ROOT / "literature/coding/index.json").read_text(encoding="utf-8")) for i in b["ids"]}
     dis = json.loads((p.ROOT / "screening/fulltext_census/disagreements.json").read_text(encoding="utf-8"))
     r1, r2, uniq = 1346, 1809, x["screening"]["identified"]
-    n = dict(RoundOne=r1, RoundTwo=r2, Removed=r1 + r2 - uniq, Unique=uniq, Calib=by["human consensus (June 2026)"], Third=by["third reading"],
+    n = dict(RoundOne=r1, RoundTwo=r2, Removed=r1 + r2 - uniq, Unique=uniq, Calib=by["human consensus (June 2026)"], Third=len(list(csv.DictReader(open(p.ROOT / "screening/update_20261227/third.csv", encoding="utf-8")))),
              Excluded=x["screening"]["excluded"], Included=x["screening"]["included"], Others=x["screening"]["included"] - x["fw_joint"]["n"],
              Sought=x["fw_joint"]["n"], Read=len(idx), Missing=x["fw_joint"]["n"] - len(idx), Settled=len(dis))
     assert n["Included"] + n["Excluded"] == n["Unique"] and n["Read"] + n["Missing"] == n["Sought"]

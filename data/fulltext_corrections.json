@@ -54,5 +54,29 @@
    ]
   },
   "reason": "The highest accuracy, 0.9986, belongs to the bagging model; the maximum decision tree, which the authors prefer, reaches 0.9984. Read from the page images because the text layer is damaged."
+ },
+ "V4-0450": {
+  "set": {
+   "leak": true
+  },
+  "reason": "Review by the authors, 2026-12-28, follows the check: Duplicate entries were explicitly removed during primary dataset cleaning."
+ },
+ "V4-0553": {
+  "set": {
+   "dist": true
+  },
+  "reason": "Review by the authors, 2026-12-28, follows the check: Table III confusion matrix gives counts for both actual classes."
+ },
+ "V4-0107": {
+  "set": {
+   "leak": true
+  },
+  "reason": "Review by the authors, 2026-12-28, follows the check: Authors checked and rectified duplicate records across the entire dataset."
+ },
+ "V4-0693": {
+  "set": {
+   "fw": "W"
+  },
+  "reason": "Review by the authors, 2026-12-28, follows the check: Proposes an NLP-ensemble NGFW inspecting traffic and blocking malicious sessions."
  }
 }

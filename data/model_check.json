@@ -1,5 +1,5 @@
 {
- "note": "Agreement of models that had not decided the items; not a human audit",
+ "note": "Agreement of models that had not decided the items, measured before the review by the authors; not a human audit",
  "screening": {
   "n": 100,
   "agree": 88,
@@ -301,5 +301,6 @@
    "why": "Proposes an NLP-ensemble NGFW inspecting traffic and blocking malicious sessions.",
    "title": "Integrating NLP and Ensemble Learning into Next-Generation Firewalls for Robust Malware Detection in Edge Computing"
   }
- ]
+ ],
+ "positive_codes_in_sample": 55
 }

@@ -1,0 +1,30 @@
+record_id,level,item,before,check,authors
+V4-0338,screening,decision,include,exclude,exclude
+V6-0142,screening,decision,exclude,include,include
+V6-0294,screening,decision,exclude,include,include
+V6-0074,screening,decision,include,exclude,exclude
+V4-0672,screening,decision,exclude,include,include
+V4-0092,screening,decision,exclude,include,include
+V6-0034,screening,decision,exclude,include,include
+V4-0179,screening,decision,include,exclude,exclude
+V6-0057,screening,decision,exclude,include,include
+V6-0286,screening,decision,exclude,include,include
+V4-0772,screening,decision,exclude,include,include
+V4-0695,screening,decision,exclude,include,include
+V6-0030,indexed text,xai,1,0,0
+V4-0080,indexed text,xai,1,0,0
+V4-0506,indexed text,vs,1,0,0
+V4-0505,indexed text,mn,1,0,0
+V6-0001,indexed text,xai,1,0,0
+V4-0314,indexed text,mn,1,0,0
+V6-0015,indexed text,mn,1,0,0
+V4-0219,indexed text,vs,1,0,0
+V4-0757,indexed text,vs,1,0,0
+V6-0271,indexed text,vs,1,0,0
+V4-0191,indexed text,vs,1,0,0
+V6-0013,indexed text,mn,1,0,0
+V4-0114,indexed text,mn,1,0,0
+V4-0450,full text,leak,0,1,1
+V4-0553,full text,dist,0,1,1
+V4-0107,full text,leak,0,1,1
+V4-0693,full text,fw,T,W,W
