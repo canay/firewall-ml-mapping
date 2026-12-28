@@ -1,0 +1,133 @@
+{
+ "codes": [
+  {
+   "id": "V4-0383",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "?"
+   ],
+   "data_name": "Firewall and HTTP server logs, 21,685 lines, source not named",
+   "models": "Random Forest; Decision Tree, KNN, SVM, Logistic Regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 89.8,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "21685 lines of logs, we have 8891 logs that are actually malicious"
+   },
+   "note": "92.98% is rule mapping to CAPEC, not model accuracy; dist is malicious share only; lat is rule conversion time only."
+  },
+  {
+   "id": "V4-0384",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "UCI Internet Firewall Data (65,532); simulated DDoS-like records",
+   "models": "CART maximum tree; bagging; random forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "dŽƚĂů ϯϳϲϰϬ ϭϰϵϴϳ ϭϮϴϱϭ ϱϰ ϲϱϱϯϮ"
+   },
+   "note": "Sections cut mid-text; class totals in garbled font (37640, 14987, 12851, 54); precision value given for reset-both only."
+  },
+  {
+   "id": "V4-0385",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Historical labeled attack traffic, source not named",
+   "models": "Logistic Regression; Random Forest, XGBoost, Naive Bayes",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Only error metrics such as MAE and R2 reported; response time and resource usage appear as figure captions without values in text."
+  },
+  {
+   "id": "V4-0396",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "FortiGate 101F logs, Turkey Maritime Enterprises, five one-hour windows",
+   "models": "Artificial neural network; MLR and PCA for variable selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 88,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "leak": "after train/test splitting to avoid leakage"
+   },
+   "note": "ANN results section cut; accuracy taken from the conclusions (85% to 88%); latency given only as approximate orders of magnitude."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "fw",
+   "quote": "for anomaly detection, the features used are sourced from server logs, firewall logs",
+   "value": "T",
+   "why": "The ML model learns unauthorized access anomalies from features including firewall logs."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "codes": [
+  {
+   "id": "V6-0067",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Sandbox firewall logs with simulated pre-ransomware attacks",
+   "models": "XGBoost, Random Forest, LSTM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.9,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "xai": "shows the relative importance of features used in the classification process by XGBoost"
+   },
+   "note": "Explanation is global tree importance only, shown under an explainability heading; borderline A/F. Text also gives XGBoost accuracy as 98.8%."
+  },
+  {
+   "id": "V6-0093",
+   "role": "C",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Bank network traffic, source not identified",
+   "models": "Random Forest, SVM, CNN-LSTM (proposed)",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Results are qualitative claims and interface screenshots without numbers; assumptions and implementation sections are cut."
+  },
+  {
+   "id": "V6-0103",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 (wednesday.csv)",
+   "models": "Isolation Forest combined with iptables or nftables rules",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Accuracy, F1, confusion matrix, time and memory values appear only in figures; the text gives only recall of 100%."
+  },
+  {
+   "id": "V6-0104",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "UTEQ university Hillstone firewall logs, 1182 records",
+   "models": "SVM-RBF, SVM-Polynomial, KNN, Decision Tree",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 73.8,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "Normal 74.3% (878 instances), Botnet_Activity 16.4% (194 instances), and Other_Malware 9.3% (110 instances)",
+    "mn": "Table 2 reports per-class Precision, Recall, and F1-score for all four classifiers",
+    "xai": "dest_port is the most discriminating variable (accuracy decrease of ?0.05 when permuted)",
+    "leak": "Feature selection was performed exclusively on the training set to prevent information leakage",
+    "code": "File S1: Python 3.14 source code (KNN, Decision Tree, and SVM-Polynomial classifiers"
+   },
+   "note": "Holdout method not described; R rests on 10-fold cross-validation. Explanation is permutation importance for KNN. Only time value is SVM training, 2-3 minutes."
+  }
+ ]
+}

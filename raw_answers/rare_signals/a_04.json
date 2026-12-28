@@ -1,0 +1,79 @@
+{
+ "studies": [
+  {
+   "id": "V4-0343",
+   "target": "Firewall log actions including allow, deny and drop",
+   "action": "Y",
+   "classes": null,
+   "data": "UCI Internet Firewall Data Set via Kaggle",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "the model’s performance on network logs, using categories like allow, deny, and drop.",
+   "quote_acc": "99.04% 57.03% Accuracy 88.65% 99.01% 56.32% Elapsed Time(Sec)",
+   "note": "Decision Tree achieves 99.01% network accuracy, but the complete class list and test protocol are unspecified."
+  },
+  {
+   "id": "V4-0369",
+   "target": "Firewall action: allow, drop, deny or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data Set, 65,532 instances before duplicate removal",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": null,
+   "shift": "N",
+   "leak": "Y",
+   "quote_target": "By classifying network packets into action categories - Allow, Drop, Deny and ResetBoth",
+   "quote_acc": "Algorithm Precision Recall F1-Score AUC Decision Tree 0.981 0.981 0.981 0.945",
+   "note": "No numerical overall accuracy is reported. Duplicate rows were explicitly removed."
+  },
+  {
+   "id": "V4-0290",
+   "target": "Network activity classification, apparently firewall action",
+   "action": "Y",
+   "classes": null,
+   "data": "UCI Internet Firewall Data",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "fl (Action): This feature represents the action taken for the network activity, such as allowing or blocking the traffic.",
+   "quote_acc": "CART\n99.8459 99.8611 All three classifiers (RF, C4.5, and CART)",
+   "note": "Action is inferred from the dataset and selected predictors. CART achieves 99.8611% with six features, but test protocol and class count are unspecified."
+  },
+  {
+   "id": "V4-0467",
+   "target": "Firewall session action: allow, drop, deny or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data Set, 65,532 sessions, described as organizational firewall logs",
+   "best_acc": 99.89,
+   "best_model": "Decision Tree + Bagging stacking ensemble with Logistic Regression meta-classifier",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "Developed a multi-class machine learning model to categorize firewall log actions into \"Reset-both,\" \"Allow,\" \"Deny,\" or \"Drop.\"",
+   "quote_acc": "The proposed ensemble model achieved a satisfactory level of accuracy (0.9989)",
+   "note": "Section 3.3 describes binary labels inconsistently, but the results explicitly identify four target classes. Dataset provenance is also unclear."
+  },
+  {
+   "id": "V6-0030",
+   "target": "Supervised firewall action classification: allow, deny or drop",
+   "action": "Y",
+   "classes": 3,
+   "data": "UCI Firewall dataset, 65,532 original sessions reduced to 65,478 after removing reset-both",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": "100% for Random Forest on three classes with no resampling, SMOTE and SMOTE-Tomek.",
+   "shift": "N",
+   "leak": "Y",
+   "quote_target": "RF achieves perfect classification across all three classes (allow, deny, drop) under all resampling strategies",
+   "quote_acc": "RF achieves perfect Accuracy = 1.00 / Macro- F1 = 1.00 under all three strategies",
+   "note": "No four-class test accuracy is established. The separate 99.78% RF result specifies full features, without establishing four-class evaluation."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_bench",
+   "quote": "widely utilized public datasets in network intrusion detection research",
+   "value": "Y",
+   "why": "Section III states the study's dataset includes widely utilized public intrusion detection datasets."
+  },
+  {
+   "item": "data_gen",
+   "quote": "consisting of real, simulated, and widely utilized public datasets",
+   "value": "Y",
+   "why": "Section III states the study's input dataset includes simulated network traffic data."
+  },
+  {
+   "item": "cm",
+   "quote": "Fig. 3 Confusion matrix analysis for SVM",
+   "value": "Y",
+   "why": "Results include confusion matrix figures (Figs. 2 and 3) for the authors' models."
+  }
+ ]
+}

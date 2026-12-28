@@ -1,0 +1,123 @@
+Search queries of the systematic mapping
+
+ROUND 2, 27 December 2026 (whole period 2021 to 2026)
+
+## Web of Science, arm 1
+TS=( ( "firewall log*" OR "firewall traffic" OR "firewall rule*" OR "firewall action*" OR "firewall decision*" OR "network security log*" OR "security event log*" OR "security log*" OR "threat log*" OR "SIEM" OR "security information and event management" OR "log-based intrusion detection" OR "log-based anomaly detection" ) AND ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning" OR "reinforcement learning" OR "federated learning" OR "random forest" OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer OR "large language model" ) ) AND PY=(2021-2026) AND LA=(English) AND DT=(Article OR Review OR "Proceedings Paper")
+
+## Web of Science, arm 2
+TS=( ( "firewall packet*" OR "firewall access" OR "firewall data" OR "firewall dataset*" OR "firewall classification" OR "internet firewall" OR "firewall performance" OR "enhanced firewall" OR "intelligent firewall" OR "next-generation firewall" OR "packet filter*" ) AND ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning" OR "reinforcement learning" OR "federated learning" OR "random forest" OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer OR "large language model" ) ) AND PY=(2021-2026) AND LA=(English) AND DT=(Article OR Review OR "Proceedings Paper")
+
+## Scopus, arm 1
+TITLE-ABS-KEY( ( "firewall log*" OR "firewall traffic" OR "firewall rule*" OR "firewall action*" OR "firewall decision*" OR "network security log*" OR "security event log*" OR "security log*" OR "threat log*" OR "SIEM" OR "security information and event management" OR "log-based intrusion detection" OR "log-based anomaly detection" ) AND ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning" OR "reinforcement learning" OR "federated learning" OR "random forest" OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer OR "large language model" ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027 AND LANGUAGE ( english ) AND ( DOCTYPE ( ar ) OR DOCTYPE ( re ) OR DOCTYPE ( cp ) )
+
+## Scopus, arm 2
+TITLE-ABS-KEY( ( "firewall packet*" OR "firewall access" OR "firewall data" OR "firewall dataset*" OR "firewall classification" OR "internet firewall" OR "firewall performance" OR "enhanced firewall" OR "intelligent firewall" OR "next-generation firewall" OR "packet filter*" ) AND ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning" OR "reinforcement learning" OR "federated learning" OR "random forest" OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer OR "large language model" ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027 AND LANGUAGE ( english ) AND ( DOCTYPE ( ar ) OR DOCTYPE ( re ) OR DOCTYPE ( cp ) )
+
+## IEEE Xplore, arm 1
+("All Metadata":"firewall log" OR "All Metadata":"firewall traffic" OR "All Metadata":"firewall rule" OR "All Metadata":"firewall action" OR "All Metadata":"firewall decision" OR "All Metadata":"network security log" OR "All Metadata":"security event log" OR "All Metadata":"security log" OR "All Metadata":"threat log" OR "All Metadata":"SIEM" OR "All Metadata":"security information and event management" OR "All Metadata":"log-based intrusion detection" OR "All Metadata":"log-based anomaly detection") AND ("All Metadata":"machine learning" OR "All Metadata":"deep learning" OR "All Metadata":"neural network" OR "All Metadata":"ensemble learning" OR "All Metadata":"reinforcement learning" OR "All Metadata":"federated learning" OR "All Metadata":"random forest" OR "All Metadata":"gradient boosting" OR "All Metadata":"XGBoost" OR "All Metadata":"support vector machine" OR "All Metadata":"transformer" OR "All Metadata":"large language model")
+ranges=2021_2026_Year; ContentType: Conferences, Journals
+
+## IEEE Xplore, arm 2
+("All Metadata":"firewall packet" OR "All Metadata":"firewall packets" OR "All Metadata":"firewall access" OR "All Metadata":"firewall data" OR "All Metadata":"firewall dataset" OR "All Metadata":"firewall classification" OR "All Metadata":"internet firewall" OR "All Metadata":"firewall performance" OR "All Metadata":"enhanced firewall" OR "All Metadata":"intelligent firewall" OR "All Metadata":"next-generation firewall" OR "All Metadata":"packet filtering") AND ("All Metadata":"machine learning" OR "All Metadata":"deep learning" OR "All Metadata":"neural network" OR "All Metadata":"ensemble learning" OR "All Metadata":"reinforcement learning" OR "All Metadata":"federated learning" OR "All Metadata":"random forest" OR "All Metadata":"gradient boosting" OR "All Metadata":"XGBoost" OR "All Metadata":"support vector machine" OR "All Metadata":"transformer" OR "All Metadata":"large language model")
+ranges=2021_2026_Year; ContentType: Conferences, Journals
+
+
+ROUND 1, May and June 2026
+
+Supplementary S1. Verbatim database search strategies
+Systematic mapping: machine learning for firewall and security logs (2021-2026)
+
+Databases searched: Web of Science Core Collection; Scopus (exports: May 2026);
+IEEE Xplore (export: June 2026).
+Filters (all databases): publication years 2021-2026; English; document types
+Article, Review, Proceedings Paper (IEEE: Conferences and Journals; five
+ineligible book chapters removed at normalization). The ACM Digital Library
+was not searched in this version (manuscript Sections 3.3 and 6, L1).
+
+------------------------------------------------------------------
+Web of Science Core Collection (Advanced Search), as executed:
+
+TS=(
+  ( "firewall log*" OR "firewall traffic" OR "firewall rule*" OR "firewall action*"
+    OR "firewall decision*" OR "network security log*" OR "security event log*"
+    OR "security log*" OR "threat log*" OR "SIEM"
+    OR "security information and event management"
+    OR "log-based intrusion detection" OR "log-based anomaly detection" )
+  AND
+  ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning"
+    OR "reinforcement learning" OR "federated learning" OR "random forest"
+    OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer
+    OR "large language model" )
+)
+AND PY=(2021-2026) AND LA=(English) AND DT=(Article OR Review OR "Proceedings Paper")
+
+------------------------------------------------------------------
+Scopus (Advanced query), as executed:
+
+TITLE-ABS-KEY (
+  ( "firewall log*" OR "firewall traffic" OR "firewall rule*" OR "firewall action*"
+    OR "firewall decision*" OR "network security log*" OR "security event log*"
+    OR "security log*" OR "threat log*" OR "SIEM"
+    OR "security information and event management"
+    OR "log-based intrusion detection" OR "log-based anomaly detection" )
+  AND
+  ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning"
+    OR "reinforcement learning" OR "federated learning" OR "random forest"
+    OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer
+    OR "large language model" )
+)
+AND PUBYEAR > 2020 AND PUBYEAR < 2027
+AND LANGUAGE ( english ) AND ( DOCTYPE ( ar ) OR DOCTYPE ( re ) OR DOCTYPE ( cp ) )
+
+------------------------------------------------------------------
+IEEE Xplore (Command Search), as executed:
+
+("All Metadata":"firewall log" OR "All Metadata":"firewall traffic" OR
+ "All Metadata":"firewall rule" OR "All Metadata":"firewall action" OR
+ "All Metadata":"firewall decision" OR "All Metadata":"network security log" OR
+ "All Metadata":"security event log" OR "All Metadata":"security log" OR
+ "All Metadata":"threat log" OR "All Metadata":"SIEM" OR
+ "All Metadata":"security information and event management" OR
+ "All Metadata":"log-based intrusion detection" OR
+ "All Metadata":"log-based anomaly detection")
+AND
+("All Metadata":"machine learning" OR "All Metadata":"deep learning" OR
+ "All Metadata":"neural network" OR "All Metadata":"ensemble learning" OR
+ "All Metadata":"reinforcement learning" OR "All Metadata":"federated learning" OR
+ "All Metadata":"random forest" OR "All Metadata":"gradient boosting" OR
+ "All Metadata":"XGBoost" OR "All Metadata":"support vector machine" OR
+ "All Metadata":"transformer" OR "All Metadata":"large language model")
+Refinements: 2021-2026; Conferences and Journals; English.
+
+------------------------------------------------------------------
+SECOND WAVE (June 2026): firewall-vocabulary arm, as executed across all
+three databases after an integrity audit showed the first arm missed
+firewall studies titled with packet/access/data/performance phrasing.
+Identification figures in the manuscript include both waves.
+
+Web of Science Core Collection (Advanced Search), as executed:
+
+TS=( ( "firewall packet*" OR "firewall access" OR "firewall data"
+  OR "firewall dataset*" OR "firewall classification" OR "internet firewall"
+  OR "firewall performance" OR "enhanced firewall" OR "intelligent firewall"
+  OR "next-generation firewall" OR "packet filter*" )
+  AND
+  ( "machine learning" OR "deep learning" OR "neural network*" OR "ensemble learning"
+  OR "reinforcement learning" OR "federated learning" OR "random forest"
+  OR "gradient boosting" OR XGBoost OR "support vector machine" OR transformer
+  OR "large language model" ) )
+AND PY=(2021-2026) AND LA=(English) AND DT=(Article OR Review OR "Proceedings Paper")
+
+Scopus (Advanced query), as executed: same two blocks inside
+TITLE-ABS-KEY( (...) AND (...) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027
+AND LANGUAGE ( english ) AND ( DOCTYPE ( ar ) OR DOCTYPE ( re ) OR DOCTYPE ( cp ) )
+
+IEEE Xplore (Command Search, All Metadata), as executed: same two blocks
+with "All Metadata": prefixes ("firewall packet", "firewall packets",
+"firewall access", "firewall data", "firewall dataset", "firewall
+classification", "internet firewall", "firewall performance", "enhanced
+firewall", "intelligent firewall", "next-generation firewall", "packet
+filtering" AND the same machine-learning block); Filters: 2021-2026,
+Conferences and Journals. 21 returned records outside 2021-2026 were
+removed at normalization.

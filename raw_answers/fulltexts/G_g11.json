@@ -1,0 +1,75 @@
+{
+ "codes": [
+  {
+   "id": "V4-0734",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "B",
+    "O"
+   ],
+   "data_name": "NSL-KDD, CICIDS2017, School-Firewall university traffic",
+   "models": "FedParallel (LSTM, Parallel Transformer, MLP), VTT, 1DCNN-BiLSTM, GRU-BWFA",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "The specific traffic categories and data distribution are shown in Table 4.",
+    "mn": "AUC-PR achieves 97.84%, 96.38%, and 72.09%.",
+    "dep": "has been successfully deployed in a university’s campus network"
+   },
+   "note": "The 93% accuracy comes from campus deployment. Dataset experiments report AUC-ROC and AUC-PR."
+  },
+  {
+   "id": "V4-0740",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "Decision tree, SVM, logistic regression with Dragonfly and Bat feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Original training and testing sets were combined before resplitting. MCC appears in the workflow diagram without reported values."
+  }
+ ]
+}

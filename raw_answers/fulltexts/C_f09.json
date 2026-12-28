@@ -1,0 +1,126 @@
+{
+ "codes": [
+  {
+   "id": "V4-0399",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Firat University Internet Firewall Data, 65,532 records",
+   "models": "decision tree, k-NN, neural network (MLP), deep learning",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.85,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Drop 12,851 Deny 14,987 Class (Label, Target) Reset-both 54 Allow 37,640"
+   },
+   "note": "Precision, recall and F1 averaging type is not specified; k-fold cross-validation with k of 2, 5, 10, 20."
+  },
+  {
+   "id": "V4-0403",
+   "role": "C",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "Palo Alto firewall traffic log, origin not stated",
+   "models": "ChatGPT (gpt-3.5-turbo) generating Python/Pandas analysis code",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Prompting demonstration on firewall logs; outputs are illustrated but no model performance is measured."
+  },
+  {
+   "id": "V4-0404",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "authors' prompt-response pairs of attacks with iptables and Snort rules",
+   "models": "fine-tuned Mistral 7B, LLaMA 2 7B; ChatGPT 3.5 baseline",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 89,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Accuracy is the success rate of generated rules; F1 is ROUGE-1 only. Data and method sections are cut in the text."
+  },
+  {
+   "id": "V4-0413",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS 2017 and UNSW-NB15",
+   "models": "Random Forest, KNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Mininet emulation, no emulation results; precision-recall curve without area value; only training time measured; stated limits concern the design."
+  }
+ ]
+}

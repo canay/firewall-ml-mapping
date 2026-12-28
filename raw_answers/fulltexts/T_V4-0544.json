@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "dist",
+   "quote": "The majority class, \"allow,\" was undersampled to 20,000 instances",
+   "value": "Y",
+   "why": "Figs. 2 and 3 plot class distributions; text also reports resampled class counts."
+  },
+  {
+   "item": "cm",
+   "quote": "Fig. 5. Confusion matrices of tuned classifiers: (A) RF, (B) XGBoost",
+   "value": "Y",
+   "why": "Figs. 5 and 6 present confusion matrices for all twelve tuned classifiers."
+  }
+ ]
+}

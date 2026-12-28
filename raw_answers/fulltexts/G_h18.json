@@ -1,0 +1,71 @@
+{
+ "codes": [
+  {
+   "id": "V4-0765",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "leadingindia.ai SDN traffic dataset and OMNeT++ simulations",
+   "models": "Stacked deep autoencoder with SoftMax classifier",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.75,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Abstract reports 99.75% accuracy, whereas the conclusion reports 98.75%. Duplicate removal concerns zero-traffic records."
+  },
+  {
+   "id": "V6-0017",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "Augmented UNSW-NB15 traffic in custom OpenAI Gym simulation",
+   "models": "PPO, Q-learning, DQN, A2C",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "adjusted to approximately 1:1 (Attacks: 100917; Normal: 99083)",
+    "xai": "Action Heatmap (Fig. 7): Displays the frequency distribution of rule-pair swapping actions."
+   },
+   "note": "Interpretability concerns policy action frequencies and training dynamics. The augmented dataset is not explicitly shared."
+  }
+ ]
+}

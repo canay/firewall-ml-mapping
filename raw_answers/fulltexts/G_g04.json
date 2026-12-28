@@ -1,0 +1,83 @@
+{
+ "codes": [
+  {
+   "id": "V4-0299",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "Random Forest, Decision Tree, XGBoost",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 95.92,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Low 0.98 0.97 0.98 6600 Medium 0.99 0.92 0.95 6600",
+    "mn": "values of 0.98 for Low, 0.99 for Medium, and 0.91 for High.",
+    "xai": "These features were ranked based on their contribution to the trained model's decision-making process"
+   },
+   "note": "Live firewall integration is future work. The Streamlit application simulates real-time analysis through batch processing."
+  },
+  {
+   "id": "V4-0313",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "Production AWS WAF, GuardDuty, SOC logs, AbuseIPDB and SANS intelligence",
+   "models": "Random Forest, XGBoost, SVM, logistic regression, KNN, weighted voting ensemble",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.04,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "38,446 benign samples (85%) and 6,785 attacker samples (15%)",
+    "mn": "distribution of F1-Scores of two classes, Not Attacker and Attacker.",
+    "leak": "distribution analysis, and leakage scrutiny to prevent the generation of bias.",
+    "drift": "constant monitoring of model performance measures on a 7-day rolling production data window.",
+    "dep": "Experimental data of our production setup indicate the following latency distribution"
+   },
+   "note": "IP reputation labels derive partly from thresholds on variables also described as predictive features. Production latency is reported, while operational false-positive assessment remains future work."
+  }
+ ]
+}

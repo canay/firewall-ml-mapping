@@ -1,0 +1,127 @@
+{
+ "codes": [
+  {
+   "id": "V6-0054",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "NSL-KDD",
+   "models": "Random Forest; KNN; Logistic Regression; majority-voting ensemble; Isolation Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.58,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Split is the predefined NSL-KDD Train/Test subsets; gains after feedback retraining are expected values, not measured."
+  },
+  {
+   "id": "V6-0055",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (82,332 instances)",
+   "models": "Deep Q-Learning; Transformer; CNN-LSTM; BiLSTM; CNN; DNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 94,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Reinforcement learning in a simulated firewall environment built on UNSW-NB15; parts of the text are cut."
+  },
+  {
+   "id": "V6-0061",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "UCI Internet Firewall Data; 100 constructed candidate rules",
+   "models": "Qwen2.5-Coder-7B small language model with Z3 SMT verifier",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 75.0,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Allow (57.4%), Deny (22.8%), Drop (19.6%), and Reset-Both (0.4%)"
+   },
+   "note": "Accuracy and confusion matrix belong to the symbolic verifier, not a trained model; solver counterexamples shown; language model only piloted."
+  },
+  {
+   "id": "V6-0062",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "not identifiable (text cut)",
+   "models": "LSTM anomaly detection with federated learning",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Text almost entirely cut; only abstract start and table fragments remain (AUC-ROC 0.97, scores out of 100), so negatives are unreliable."
+  }
+ ]
+}

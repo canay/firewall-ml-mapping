@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "cm",
+   "quote": "Figure 4: Accuracy rate of our Machine learning model with the confusion matrix",
+   "value": "Y",
+   "why": "Figure 4 caption shows their model's confusion matrix, and text reports 4357 true positives."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation output, feature importance score, or feature ranking is computed or shown."
+  },
+  {
+   "item": "data_open",
+   "quote": "added the some of the column to rise the efficiency of the model.",
+   "value": "N",
+   "why": "They added custom columns to payloads from an unnamed source and share no link."
+  }
+ ]
+}

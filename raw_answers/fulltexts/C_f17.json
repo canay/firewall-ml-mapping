@@ -1,0 +1,141 @@
+{
+ "codes": [
+  {
+   "id": "V4-0698",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "1,000 ChatGPT-5-generated candidate firewall rules in a simulated system context",
+   "models": "ChatGPT-5 rule generator with formal verifier",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "No training or split; result is verifier pass rate (963 of 1,000 rules), not accuracy. Stated limits mainly concern the framework."
+  },
+  {
+   "id": "V4-0699",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CIC-IDS2017 (Kaggle copy)",
+   "models": "LSTM, CNN, decision tree, SVM",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.0,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "incidents out of 10,000, respectively, the model exhibits a high degree",
+    "mn": "such as F1-score, Accuracy, Precision, Recall, and Macro Averages were employed"
+   },
+   "note": "Class counts are test-set counts from the confusion matrix; macro averages named as used, but no value labelled macro in the text."
+  },
+  {
+   "id": "V4-0703",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "unnamed intrusion detection benchmark datasets",
+   "models": "unspecified supervised and unsupervised ML; rule-based and heuristic firewall baselines",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.7,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Datasets and algorithms never named; accuracy given only per attack type, best value is for DDoS."
+  },
+  {
+   "id": "V4-0704",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "unnamed mix of real-world, simulated, and public network traffic",
+   "models": "SVM, Naive Bayes; CNN claimed best without values",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.29,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "For class 0, with 13,799 instances, the support, recall, and F1 score",
+    "mn": "The macro averages for precision, recall, and F1-score are 97.31%, 97.25%, and 97.28%"
+   },
+   "note": "CNN called best but only Naive Bayes and SVM results are given; NGFW prototype tests claimed without numbers."
+  }
+ ]
+}

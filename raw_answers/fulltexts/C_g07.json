@@ -1,0 +1,77 @@
+{
+ "codes": [
+  {
+   "id": "V4-0467",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, 65,532 records, described as a private organization's log",
+   "models": "Decision Tree + Bagging stacking, Random Forest, AdaBoost, KNN, Logistic Regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.89,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Only 22.86% of the log dataset with over 1,000 items contain instances"
+   },
+   "note": "Text calls the data a private organization's log; size, fields and class counts match the public set, so coded U and P."
+  },
+  {
+   "id": "V4-0588",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Palo Alto 5020 firewall log from earlier study, 65,428 records",
+   "models": "Simple Cart, NB tree, J48, FT tree, BF tree, Random Forest, others",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [
+    "C",
+    "P",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "The total number of instances belonging to each class",
+    "mn": "the highest PRC area values were obtained for the allow and drop classes"
+   },
+   "note": "Dataset reused from reference [3]; fields match the public set though 65,428 records are stated. Class counts are in Figure 4, not in the text."
+  }
+ ]
+}

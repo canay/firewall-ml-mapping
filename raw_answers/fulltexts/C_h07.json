@@ -1,0 +1,78 @@
+{
+ "codes": [
+  {
+   "id": "V4-0350",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "AWS WAF, GuardDuty, SOC logs; AbuseDB, SANS API reputation data",
+   "models": "Hybrid ensemble of Random Forest, SVM, Linear Regression; KNN, XGBoost compared",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "the average F1 scores of not attacker can be observed around zero, 97",
+    "dep": "requests that have been blocked by the IP blacklist during the last three hours"
+   },
+   "note": "Results mostly in figures; only KNN training accuracy (100%) stated, so acc N. Deployment evidence is a proof-of-concept blocking table. Dataset size not given."
+  },
+  {
+   "id": "V4-0384",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "UCI Internet Firewall Data; 1000 simulated DDoS-like log records",
+   "models": "CART maximum decision tree, bagging, random forest, tuned CART",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.86,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "THE FREQUENCY TABLE OF SOURCE PORTS AND ACTIONS",
+    "xai": "in the maximum tree, there is a single branch to predict an observation as"
+   },
+   "note": "Class totals 37640/14987/12851/54 are in garbled tables. Best accuracy is bagging; authors prefer maximum tree. Simulated attack tested on the tree, not a real firewall."
+  }
+ ]
+}

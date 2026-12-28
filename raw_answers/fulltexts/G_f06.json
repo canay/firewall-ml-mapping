@@ -1,0 +1,144 @@
+{
+ "codes": [
+  {
+   "id": "V4-0315",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, Firat University",
+   "models": "Random Forest, KNN, J48, Naïve Bayes, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 84.09,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Features Actions Allow 37640 Deny 14987 Values Drop 12851 Reset -both 54"
+   },
+   "note": "Random Forest achieved the highest accuracy before attack. ANN maintained unchanged accuracy under both attacks."
+  },
+  {
+   "id": "V4-0325",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Enterprise FortiGate flows, dark web messages, Check Point policies, security incidents",
+   "models": "Weighted ensemble, K-Means, LSTM, Gemini LLM",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 94.7,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Net: DDoS Attacks 234 221 - 96.4% - 95.4% Net: Port Scanning 189 183",
+    "mn": "96.4% - 95.4% Net: Port Scanning 189 183 - 97.9% - 97.3%",
+    "dep": "Deployment reduced successful incidents by 73%, analyst workload by 68%"
+   },
+   "note": "The framework reports 94.7% detection accuracy and 95.1% for the ensemble component. Anomaly detection informs automated firewall rule generation."
+  },
+  {
+   "id": "V4-0343",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "X"
+   ],
+   "data_name": "Kaggle Internet Firewall Data, LogHub HDFS and AWS CloudTrail logs",
+   "models": "Decision Tree, LSTM, Random Forest, Gradient Boosting, Logistic Regression",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.01,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "The network confusion matrix names firewall actions but provides no per-class counts in the supplied text. Imbalance discussion concerns cloud logs."
+  },
+  {
+   "id": "V4-0350",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "AWS WAF, Guard Duty, SOC logs and external IP reputation feeds",
+   "models": "Hybrid Random Forest, Linear Regression and SVM ensemble",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "the distribution of F1 scores for two labels Not Attacker and An Attacker"
+   },
+   "note": "Class-specific F1 figures are partially garbled. SMOTE and ENN are proposed for future work. Real-time blocking is described as a proof of concept."
+  }
+ ]
+}

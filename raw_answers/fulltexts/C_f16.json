@@ -1,0 +1,144 @@
+{
+ "codes": [
+  {
+   "id": "V4-0661",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (undersampled to 186,000 instances; 20 and 40 features)",
+   "models": "Deep and shallow feedforward neural networks (deep40, deep20, shallow40, shallow20)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Results text cut. GitHub link is stated for data, not code. Switching NGFW reports 96%; single models reach 0.98."
+  },
+  {
+   "id": "V4-0693",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "X"
+   ],
+   "data_name": "CSE-CIC-IDS2018; Kaggle cyber threat intelligence text dataset",
+   "models": "Soft-voting ensemble (Random Forest + Logistic Regression) on TF-IDF; Decision Tree, Naive Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "the full dataset (~16.23 million records) also has a benign majority (~83%)",
+    "mn": "in classifying traffic, where ‘0’ denotes benign and ‘1’ denotes"
+   },
+   "note": "Results tables cut; per-class metrics inferred from the Table 4 description. Drift update strategy is only proposed."
+  },
+  {
+   "id": "V4-0696",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (68,661 records, 42 features)",
+   "models": "AdaBoost, KNN, Naive Bayes with Dragonfly and Bat feature selection",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "68,661 records of normal (32734 records) and attack (35927 records) network traffic"
+   },
+   "note": "Near-perfect accuracy for all models; no leakage check is reported."
+  },
+  {
+   "id": "V4-0697",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G",
+    "X"
+   ],
+   "data_name": "CSE-CIC-IDS2019; custom Docker attack simulation; replayed StopDDoS PCAP files",
+   "models": "Isolation Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 83.2,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "Different protocols performance metrics of ML model as are depicted in Table II",
+    "split": "Model evaluation is subsequently performed on a custom attack simulation framework"
+   },
+   "note": "Drift mechanism described but not evaluated. Per-class values are per attack protocol; ICMP accuracy is 85.1%. Source of overall metrics is stated inconsistently."
+  }
+ ]
+}

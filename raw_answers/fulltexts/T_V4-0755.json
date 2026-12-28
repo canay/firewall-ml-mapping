@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_bench",
+   "quote": "a widely used public dataset for studying network intrusion detection.",
+   "value": "Y",
+   "why": "The input dataset explicitly includes a widely used public network intrusion detection dataset."
+  },
+  {
+   "item": "data_gen",
+   "quote": "The dataset comprises a real dataset, a synthetic dataset",
+   "value": "Y",
+   "why": "Section III states the experimental input dataset includes a synthetic dataset."
+  },
+  {
+   "item": "cm",
+   "quote": "Fig. 3. Confusion Matrix analysis for naïve bayes classifier",
+   "value": "Y",
+   "why": "Figures 3 and 4 report confusion matrices for their own classifiers."
+  }
+ ]
+}

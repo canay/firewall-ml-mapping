@@ -1,0 +1,140 @@
+{
+ "codes": [
+  {
+   "id": "V4-0661",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "Deep and shallow feedforward neural networks with adaptive model switching",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 96,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "ensuring equal representation of attack and benign classes"
+   },
+   "note": "Adaptive firewall achieved 96% accuracy. Individual models from prior work reached 98%. The 90/5/5 split method is unspecified."
+  },
+  {
+   "id": "V4-0693",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X",
+    "B"
+   ],
+   "data_name": "Kaggle Cyber Threat Intelligence and CSE-CIC-IDS2018",
+   "models": "Soft-voting Random Forest and Logistic Regression with TF-IDF",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "the full dataset (~16.23 million records) also has a benign majority (~83%)"
+   },
+   "note": "Classification occurs in a separate AI analysis plane after firewall filtering. Confusion matrix values and resource profiling results are cut."
+  },
+  {
+   "id": "V4-0696",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15, 68,661 records",
+   "models": "AdaBoost, KNN, Naive Bayes with Dragonfly and Bat feature selection",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "68,661 records of normal (32734 records) and attack (35927 records) network traffic"
+   },
+   "note": ""
+  },
+  {
+   "id": "V4-0697",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G",
+    "X"
+   ],
+   "data_name": "CSE-CIC-IDS2019, Docker attack simulation and StopDDoS public PCAP collections",
+   "models": "Protocol-specific Isolation Forest models",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 83.2,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "X"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "Model evaluation is subsequently performed on a custom attack simulation framework",
+    "drift": "enters learn-mode, dynamically learning attack patterns and proactively initiating mitigation actions"
+   },
+   "note": "Protocol-specific metrics describe separate models. Overall accuracy is 83.2%. Evaluation used a simulated network."
+  }
+ ]
+}

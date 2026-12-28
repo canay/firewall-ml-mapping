@@ -1,0 +1,74 @@
+{
+ "codes": [
+  {
+   "id": "V4-0656",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "O"
+   ],
+   "data_name": "Own web-crawled images, alcohol yes/no, augmented to 4.6 million",
+   "models": "GoogLeNet CNN (Caffe)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 97.6469,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "leak": "trained model may perform false learning towards a certain direction or begin to memorize"
+   },
+   "note": "Data are crawled images, not logs. Accuracy 97.65 is from training; separate 154501-image test gives 94.01. Only training time is measured."
+  },
+  {
+   "id": "V4-0693",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X",
+    "B"
+   ],
+   "data_name": "Kaggle cyber threat intelligence text dataset; CSE-CIC-IDS2018",
+   "models": "RF+LR soft voting with TF-IDF; XGBoost, RF, LR, DT, Naive Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "encompasses both benign traffic (approximately 83% of records) and a variety",
+    "mn": "the model performs poorly, with a precision of 0.22 and a recall"
+   },
+   "note": "Accuracy 0.99 before balancing is called misleading by authors; 98 is CSE-CIC-IDS2018. No real firewall logs; NGFW integration and update strategy only proposed."
+  }
+ ]
+}

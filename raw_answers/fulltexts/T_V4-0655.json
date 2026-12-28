@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "Specifically, 80% of the dataset is allocated for training purposes",
+   "value": "N",
+   "why": "Section 3.3 explicitly specifies an 80% training and 20% testing holdout split."
+  }
+ ]
+}

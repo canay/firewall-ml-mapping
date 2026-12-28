@@ -1,0 +1,142 @@
+{
+ "codes": [
+  {
+   "id": "V4-0247",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Own Fortigate firewall logs with simulated malicious traffic",
+   "models": "Bidirectional LSTM GAN, LSTM autoencoder, ARIMA",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.8,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "million log messages was used for the purpose of testing which contained 10,207 anomalies"
+   },
+   "note": "The stated 20% test split of four million messages conflicts with the reported one-million-message evaluation."
+  },
+  {
+   "id": "V4-0254",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Fortinet FortiGuard live website firewall log sample",
+   "models": "Isolation Forest, voting ensemble, Random Forest, XGBoost, LightGBM, SVC, LOF",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Safe Logs (Normal Data) 289404 Threat Logs (Anomalous Data) 13665",
+    "mn": "Area Under the Precision-Recall Curve",
+    "code": "2GitHub\nRepo Link: https://github.com/asengupta07/Network-Trafﬁc- Anomaly-Detection"
+   },
+   "note": "Results section is partly missing. Discussion reports error margins. Precision-recall AUC is listed among evaluation metrics without visible numerical results."
+  },
+  {
+   "id": "V4-0267",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, 65,532 instances",
+   "models": "LightGBM, Random Forest, KNN, logistic regression, SVM, AdaBoost, MLP, stacking",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "The principal metric is multiclass logarithmic loss. Referenced confusion matrices and class distribution figures lack readable numerical values."
+  },
+  {
+   "id": "V4-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "Kaggle Internet Firewall Data Set and simulated network traffic",
+   "models": "FireRL Deep Q-Network with experience replay",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Kaggle dataset reportedly exceeds one million records, inconsistent with UCI. Extracted figures lack readable model-specific accuracy, latency and throughput values."
+  }
+ ]
+}

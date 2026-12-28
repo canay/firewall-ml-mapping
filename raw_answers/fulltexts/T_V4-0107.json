@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "xai",
+   "quote": "The graph allows the understanding of the most relevant features for the classifier",
+   "value": "Y",
+   "why": "RF feature importance is plotted in Fig. 4 to explain predictions after training."
+  },
+  {
+   "item": "split_none",
+   "quote": "splitting, where a 80%-20% approach was followed.",
+   "value": "N",
+   "why": "Section IV.C and Table III specify an 80%-20% train-test holdout split."
+  },
+  {
+   "item": "lim",
+   "quote": "the test set still has some imbalance in the data.",
+   "value": "Y",
+   "why": "Authors note test set imbalance, using only 10% of data, and offline evaluation."
+  }
+ ]
+}

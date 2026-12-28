@@ -1,0 +1,17 @@
+{
+ "label": "A:z001:late_abstracts",
+ "decisions": [
+  {
+   "id": "R00255",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Hybrid AI web-traffic detection framework; literature-based comparison, own implementation or codable results uncertain"
+  },
+  {
+   "id": "R00327",
+   "d": "include",
+   "code": "INC",
+   "why": "Regression and unsupervised learning on multi-source security alert logs, with ablation experiments"
+  }
+ ]
+}

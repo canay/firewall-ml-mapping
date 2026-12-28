@@ -1,0 +1,134 @@
+record_id,doi,title,full_text
+V4-0002,10.3390/s24082636,Comparative Analysis of Anomaly Detection Approaches in Firewall Logs: Integrating Light-Weight Synthesis of Security Logs and Artificially Generated Attack Detection,read
+V4-0007,10.1109/contel58387.2023.10198912,Detecting Anomalies in Firewall Logs using Artificially Generated Attacks,read
+V4-0008,10.1007/978-3-031-81596-6_5,Computer Network User Profiling Using Firewall Logs and ANFIS-Based Hybrid Systems,not obtained
+V4-0009,10.3390/electronics11121851,Classification of Firewall Log Data Using Multiclass Machine Learning Models,read
+V4-0010,10.14569/ijacsa.2025.0160779,AI-Driven Firewall Log Analysis: Enhancing Threat Detection with Deep Learning Techniques,read
+V4-0024,10.1007/s11227-023-05417-7,Anomaly detection of policies in distributed firewalls using data log analysis,not obtained
+V4-0028,10.1007/978-3-032-15987-8_21,Data Stream Mining to Predict Recommended Actions for Firewall Network Traffic,not obtained
+V4-0030,10.3390/app14114373,AI-Based Approach to Firewall Rule Refinement on High-Performance Computing Service Network,read
+V4-0033,10.1007/s11227-025-07212-y,Machine learning- and deep learning-based anomaly detection in firewalls: a survey,not obtained
+V4-0038,10.1016/j.comnet.2025.111082,A novel hybrid approach combining GCN and GAT for effective anomaly detection from firewall logs in campus networks,not obtained
+V4-0047,10.1109/access.2024.3452168,Comparing Threshold Selection Methods for Network Anomaly Detection,read
+V4-0050,10.1109/tnsm.2021.3050091,Hierarchical Anomaly-Based Detection of Distributed DNS Attacks on Enterprise Networks,read
+V4-0056,10.1007/978-94-024-2174-3_4,Machine Learning Aspects of Internet Firewall Data,not obtained
+V4-0072,10.1007/978-3-031-70807-7_12,Prediction of TCP Firewall Action Using Different Machine Learning Models,not obtained
+V4-0082,10.3390/electronics15081714,Explainable Logic-Driven Firewall Anomaly Detection with Knowledge Graph Visualization and Machine Learning Validation,read
+V4-0107,10.1109/csndsp60683.2024.10636539,Multi-Layer Multi-Technology Firewall Optimisation in Beyond 5G Networks Using Machine Learning Classifiers,read
+V4-0160,10.1109/tsp59544.2023.10197784,Distributed Firewall Traffic Filtering and Intrusion Detection Using Snort on pfSense Firewalls with Random Forest Classification,read
+V4-0243,10.1109/iceamst67459.2025.11335990,Hybrid DL Model-based Effective Intrusion Detection System in IoT Networks,read
+V4-0247,10.1109/ecai52376.2021.9515086,Anomaly Detection using Generative Adversarial Networks on Firewall Log Message Data,read
+V4-0254,10.1109/inocon60754.2024.10511679,An Approach to Detect and Classify Potentially Suspicious Activity from Real-Time Log Data using Anomaly Detection Methods,read
+V4-0267,10.1145/3584376.3584525,Routing network traffic predict based on firewall logs using Machine Learning,read
+V4-0270,10.31449/inf.v49i33.9363,Adaptive Firewall Strategy Generation and Optimization Based on Reinforcement Learning,read
+V4-0284,10.1109/opcs67346.2025.11219367,Development of an AI Assistant for Automatically Creating NGFW Firewall Rules,read
+V4-0285,10.1007/978-981-19-9719-8_15,Machine Learning Based Model to Find Out Firewall Decisions Towards Improving Cyber Defence,not obtained
+V4-0290,10.1109/otcon65728.2025.11070613,Machine Learning Methods for Network Security Optimization: Exploring the Power of Decision Tree Algorithms,read
+V4-0299,10.1109/rmkmate64874.2025.11042779,CyberSentinel: Machine Learning-Driven Attack Severity Prediction & Threat Intelligence Using UNSW_NB15 Dataset,read
+V4-0313,10.12720/jcm.21.3.372-388,Dynamic Threat Prevention in Cloud Firewalls Using Hybrid Machine Learning for IP Reputation Intelligence,read
+V4-0315,10.1109/icbir61386.2024.10875909,Analysis of Classification Models of Firewall Log Data Attacked by Data Poisoning and Evasion Attacks,read
+V4-0325,10.1109/icaisg68699.2025.11452145,Dark Web-Driven Threat Intelligence and Machine Learning-Powered Network Anomaly Detection for Automated Firewall Rule Management,read
+V4-0329,10.1007/978-3-031-95017-9_12,Hybrid Intelligence for Firewall Action Classification Using Ensemble Learning Techniques,not obtained
+V4-0343,10.1109/iceccc65144.2025.11063920,LogInsight: A Tool for Log Analysis and Threat Detection,read
+V4-0350,10.1109/icatc64549.2024.11025257,Hybrid Supervised Machine Learning Driven Novel IP Reputation Validating Techniques for Cloud Firewalls,read
+V4-0352,10.1109/ictaacs69003.2025.11399441,FireAI: A Framework for Dynamic Firewall Policy Generation using Generative Artificial Intelligence,read
+V4-0354,10.1007/978-3-031-88653-9_27,Optimizing Network Traffic Routing Using Firewall Logs and Machine Learning: A Comprehensive Approach with the ELK Stack,not obtained
+V4-0355,10.1109/ccci58712.2023.10290797,Outlier-based Anomaly Detection in Firewall Logs,read
+V4-0363,10.1109/icstsdg61998.2024.11026180,UNAUTHORIZED ACCESS DETECTION SYSTEM USING MACHINE LEARNING WITH HONEYPOT INTEGRATION,read
+V4-0369,10.1109/icecet63943.2025.11472364,Predicting Firewall Actions for Anomaly Detection Using Machine Learning,read
+V4-0383,10.1109/cvmi61877.2024.10782249,Enhancing Cybersecurity Resilience with CYBRANA: A Cyber YARA/YAML-Based Resilience Firewall Solution Applied with Next-Gen AI,read
+V4-0384,10.1109/cisce52179.2021.9445894,Palo Alto 5000 Firewall Classification Pattern Based on Decision Tree and Simulated Firewall Attack,read
+V4-0385,10.1109/isdfs65363.2025.11011964,Dynamic Threat Detection and Mitigation Using AI-Infused Firewalls,read
+V4-0396,10.35377/saucis...1698023,Network Traffic Factors Detection and Prediction Using Artificial Neural Networks,read
+V4-0399,10.1109/icwr61162.2024.10533329,Improving the Performance of Firewalls through Network Traffics Logs' Classification of Firat Dataset Using Decision Tree Algorithm,read
+V4-0403,,AI and LLM Models to Analyze and Identify Сybersecurity Incidents,read
+V4-0404,10.1145/3664476.3670902,Analysis of the Capability and Training of Chat Bots in the Generation of Rules for Firewall or Intrusion Detection Systems,read
+V4-0413,10.1109/iciccs65191.2025.10984995,SDN based Firewall with Real Time Policy Updates,read
+V4-0418,10.1007/978-3-032-06155-3_5,Parameter-Efficient Fine-Tuning of LLMs for Intrusion Detection and Firewall Rule Generation: A Comparative Study,read
+V4-0424,10.1109/cises58720.2023.10183601,Machine Learning Approach on Multiclass Classification of Internet Firewall Log Files,read
+V4-0426,10.1007/978-981-97-2458-1_10,Security on Top of Security: Detecting Malicious Firewall Policy Changes via K-Means Clustering,not obtained
+V4-0439,10.1109/icpcsn65854.2025.11035811,Predictive Modelling for Network Threat Detection using Artificial Intelligence Techniques,read
+V4-0446,10.1109/acoit66109.2025.11436448,ShieldNetMapper: A Predictive Model for Real-Time Network Threat Detection and Response,read
+V4-0449,10.1109/icbctis66509.2025.11387375,BML-WAF: A Framework Based on Blockchain and Machine Learning for Web Application Firewall Log Integrity and Analysis,read
+V4-0450,,THREAT DETECTION IN FIREWALL LOGS USING FEATURE SELECTION AND ENSEMBLE LEARNING,read
+V4-0452,10.1109/aidas67696.2025.11213521,Stacked Ensemble with Tuned Base Learners for Minimizing Classification Errors in Firewall Logs,read
+V4-0467,,An Ensemble Approach for Firewall Log Classification using Stacked Machine Learning Models,read
+V4-0469,10.1063/5.0174750,Classification of firewall logs actions using machine learning techniques and deep neural network,not obtained
+V4-0478,10.1109/usbereit61901.2024.10584028,Implementing Machine Learning in the Context of Web Application Firewalls,read
+V4-0483,10.1109/otcon60325.2024.10687741,Unlocking the Potential of Deep Neural Networks with Tuned Particle Swarm Optimization for Firewall Log Data Analysis: Empowering Network Security Insights,read
+V4-0488,10.1007/978-981-97-7178-3_29,Toward Scalable Security: Intrusion Detection with Spark-Based Classifiers on Hadoop YARN,not obtained
+V4-0492,10.1109/aimv66517.2025.11203416,Adaptive Firewall System to Predict Phishing Websites using Machine Learning Model,read
+V4-0518,10.1109/icetci61221.2024.10594460,CNN-LSTM Based Machine Learning Model to Identify Firewall Decision,read
+V4-0528,10.1109/worldsuas66815.2025.11199175,Enhancing Network Defense through AI Driven Convergence of Load Balancers Firewalls and Zero Trust Architecture,read
+V4-0532,10.18517/ijaseit.11.4.14608,Machine Learning Based Model to Identify Firewall Decisions to Improve Cyber-Defense,not obtained
+V4-0536,10.1109/csnt51715.2021.9509559,Tree based classification of firewall logs to dodge intrusion,read
+V4-0538,10.1109/icacite51222.2021.9404732,Optimized Classification of Firewall Log Data using Heterogeneous Ensemble Techniques,read
+V4-0543,10.1109/icccnt51525.2021.9579836,Kavach: A Machine Learning based approach for enhancing the attack detection capability of firewalls,read
+V4-0544,10.1109/acit68900.2025.11510602,Firewall Action Classification Enhanced by Machine Learning: A Study on Internet Traffic Logs,read
+V4-0553,10.1109/silcon67893.2025.11327363,Enhancing Network Security by Integrating Machine Learning Algorithms with Firewall Systems to Detect Cyber Attacks,read
+V4-0579,10.1109/csnt57126.2023.10134743,Detection of payload injection in Firewall Using Machine Learning,read
+V4-0588,10.13052/jwe1540-9589.2344,Classification of Firewall Log Files with Different Algorithms and Performance Analysis of These Algorithms,read
+V4-0609,10.1109/icbir61386.2024.10875934,Decision Tree for Boosting Firewall Accuracy: Optimizing Action Classification for Enhanced Cybersecurity,read
+V4-0610,10.1109/icfact66887.2026.11518255,A Self-Supervised and Explainable Framework for Zero-Day Attack Detection and Mitigation in Windows Firewall,read
+V4-0626,10.1109/wids-psu57071.2023.00020,Alarm Rationalization for Cybersecurity Monitoring,read
+V4-0655,10.3390/app14167426,Enhancing Firewall Packet Classification through Artificial Neural Networks and Synthetic Minority Over-Sampling Technique: An Innovative Approach with Evaluative Comparison,read
+V4-0656,10.14744/sigma.2024.0009393,Blocking harmful images with a deep learning based next generation firewall,read
+V4-0661,10.1155/dsn/5973480,AI-Driven Adaptive Security for Sensor Networks: Next-Generation Firewalls for Attack Detection,read
+V4-0692,10.1007/978-3-031-92611-2_26,Adaptive Firewall Policies for Cloud Security: A Multi-objective Reinforcement Learning Approach,not obtained
+V4-0693,10.3390/s26020424,Integrating NLP and Ensemble Learning into Next-Generation Firewalls for Robust Malware Detection in Edge Computing,read
+V4-0696,10.11591/eei.v15i2.9887,A firewall model for attack detection using machine learning and metaheuristic feature selection algorithms,read
+V4-0697,10.1109/tcset65181.2026.11461164,SmartGuard: A Machine Learning Based Classification Framework for Automated DoS/DDoS Defense in Next-Generation Firewall Systems,read
+V4-0698,10.1109/bigdata66926.2025.11401967,PACE: Policy Adaptation for Cybersecurity Events Through Formal Verification of LLM-Generated Firewall Policies,read
+V4-0699,10.1109/cscloud66326.2025.00018,"Towards a Serverless Intelligent Firewall: AI-Driven Security, and Zero-Trust Architectures",read
+V4-0703,10.1109/icaiccit68829.2025.11434215,Enhancement of Firewall Performance with Machine Learning: Mechanisms for Intelligent Packet Filtering and Cyber Threat Assessment,read
+V4-0704,10.1109/asiancon62057.2024.10838028,The Future of Cyber Defence: ML and DL Enhanced Firewalls for Intrusion Detection,read
+V4-0711,10.1109/icaiccit64383.2024.10912147,AI-Enhanced Firewalls: Empowering Intrusion Detection with ML and DL,read
+V4-0714,10.1109/access65134.2025.11135660,Blockchain Integrated Intelligent Firewall System for Real Time Intrusion Detection,read
+V4-0722,10.1515/9783112221082-041,Firewall-Z: Leveraging AI Mathematical Modeling for Real-Time Threat Detection,not obtained
+V4-0723,10.1016/j.procs.2024.03.207,DDoS Attack Detection Model using Machine Learning Algorithm in Next Generation Firewall,not obtained
+V4-0725,10.1109/punecon63413.2024.10895282,FLARE: Federated Learning And Resilient Encryption for Firewalls,read
+V4-0726,10.1007/978-3-030-78612-0_17,Firewall Filtering Technology and Application Based on Decision Tree,not obtained
+V4-0732,10.22266/ijies2021.0630.25,Decision Tree for Multiclass Classification of Firewall Access,read
+V4-0734,10.1145/3768801.3768835,FedParallel: A Federated Learning Framework for Campus Network Anomaly Traffic Detection,read
+V4-0735,10.1109/icodse68111.2025.11351565,Virtual Firewall Implementation with eBPF for Distributed Denial of Service Attacks in Cloud-Native Environments,read
+V4-0738,10.1109/elticom57747.2022.10037798,Machine Learning Technique for Classification of Internet Firewall Data Using RapidMiner,read
+V4-0739,10.1109/dsc65356.2025.11260876,Can AI Outsmart Firewall Errors? A Study on LLMs for Anomaly Generation and Detection,read
+V4-0740,10.56979/1001/2025/1156,Intelligent Firewall for Attack Detection: Integrating Dragonfly and Bat Algorithms with Machine Learning,read
+V4-0742,10.1007/978-981-19-8865-3_35,Next-Generation Firewall with Intelligent IPS,not obtained
+V4-0751,10.1109/iceib61477.2024.10602600,Resist Denial-of-service Attack and Enhance Network Security with Protocol-independent Packet Processor-Based Two-Layer Firewall,read
+V4-0752,10.1063/5.0108841,Evaluation of Ensemble Method for Multiclass Classification on Unbalanced Data,not obtained
+V4-0755,10.1109/aece62803.2024.10911850,From Bricks to Bytes: The AI Transformation of Cybersecurity Firewalls,read
+V4-0757,10.1109/icmi65310.2025.11141114,An Adaptive AI-Driven Next-Generation Stateful Firewall System,read
+V4-0760,10.1109/icoei65986.2025.11013563,Machine Learning based Enhanced Firewall for Network Security,read
+V4-0762,10.1109/access.2026.3699458,Performance Analysis of pfSense in Cyber Defense: An Intelligent Firewall Perspective for the Modern Network Landscape,read
+V4-0765,10.1109/icdcece57866.2023.10151396,Firewall for Data Plane for Cyber-Attacks Detection and Prevention by Deep Learning in SDN,read
+V6-0017,10.17559/tv-20250916002994,Adaptive Firewall Policy Optimization Based on Multi-Objective Reinforcement Learning,read
+V6-0018,10.3390/data11080199,"A Data-Centric Network Traffic Dataset for Anomaly Detection: Construction, Reproducible Pipeline, and Technical Validation",read
+V6-0027,10.1109/etcm71070.2026.11831888,A Hybrid Dual-Branch Pipeline for Automated Network Threat Triage in Security Operations Centers,read
+V6-0030,10.1109/sera69989.2026.11618644,A Hybrid Resampling-Ensemble Framework for Detecting Hidden Intrusion Patterns in Permissive Firewall Traffic,read
+V6-0053,10.1109/icssit69151.2026.11656369,An Adaptive and Performance-Aware Firewall Rule Reconfiguration Mechanism for Network Traffic Patterns,read
+V6-0054,10.1109/iccnct68477.2026.11590298,An Adaptive Ensemble based Intelligent Firewall Framework with Continuous Learning Capability,read
+V6-0055,10.1109/infotech71282.2026.11811059,An Adaptive Policy Learning Firewall Model for Reinforcement Learning-Based Firewall Policy Optimization in High-Performance Network Environments,read
+V6-0061,10.1109/icasc71360.2026.11815676,A Neuro-Symbolic Middleware Architecture for Just-In-Time Formal Verification of Edge-Deployed Network Firewall Configurations,read
+V6-0062,10.1038/s41598-026-53470-y,An intelligent cloud firewall framework for multi-cloud security using lstm anomaly detection and federated learning,read
+V6-0067,10.1109/ieecon68065.2026.11706999,Anomaly-Based Detection of Pre-Ransomware Activities Using Machine Learning on Firewall Logs,read
+V6-0074,10.1007/978-3-032-25029-2_11,A Retrieval Augmented Generation-Based Technique to Guide Firewall Configuration with Large Language Models,not obtained
+V6-0093,10.1109/tqcebt67648.2026.11681910,Blockchain Based Firewall System For The Banks: A Hybrid AI-Driven Architecture for Immutable Logging and Adaptive Defense,read
+V6-0103,10.1109/iccmc69250.2026.11624806,Comparative Analysis of Iptables and Nftables using Rule-based Firewall Configuration,read
+V6-0104,10.3390/a19070560,Comparative Analysis of Machine Learning Algorithms for Malicious Network-Traffic Classification,read
+V6-0123,10.1109/acroset70960.2026.11742531,Design and Implementation of an AI-Enhanced Next-Generation Firewall for Real Time Anomaly Detection and Prevention,read
+V6-0141,10.3390/math14162887,Embedded One-Class Classification for Deep Neural Network Representations,read
+V6-0162,10.1109/icsp69961.2026.11540660,Firewall Log-Based Rule Extraction and Passive Anomaly Detection for Tobacco ICS Security,read
+V6-0163,10.5281/zenodo.20253558,FORTIFYING FIREWALLS AGAINST EVOLVING DDOS ATTACKS WITH CONTRASTIVE AI AND LLMS,read
+V6-0190,10.1109/iciccs67901.2026.11502823,Intelligent Anomaly Detection and Prevention Through Adaptive Firewall Optimization Using Reinforcement Learning,read
+V6-0198,10.1109/wincom71292.2026.11818130,Label-Free Multi-Resolution Personalized Federated One-Class Anomaly Localization for Institutional Firewall Traffic,read
+V6-0205,10.1109/tmlcn.2026.3736372,LLM-Driven Alert Correlation and Lifecycle Prediction With Threat Intelligence for Attack Forensics,read
+V6-0207,10.5815/ijwmt.2026.04.18,LLM-WAF: An Intelligent Web Application Firewall Powered by Large Language Models for Advanced Threat Detection,read
+V6-0211,10.5220/0015067500004103,LogSanitizer: Defending LLM-Integrated SOCs against Backdoor Triggers Delivered through Firewall Logs,read
+V6-0214,10.33407/itlt.v114i4.6687,MACHINE LEARNING APPLICATION FOR INTELLIGENT THREAT CLASSIFICATION IN CLOUDFLARE BOT MANAGEMENT FIREWALL LOGS OF UNIVERSITY DIGITAL EDUCATION INFRASTRUCTURE,read
+V6-0233,10.14456/mijet.2026.19,Optimizing Firewall Log File Classification with Multilayer Perceptrons,read
+V6-0254,10.1109/iccvbic71195.2026.11689341,Quantum Reinforcement Learning Agent for Adaptive Firewall Rule Optimization Under Dynamic Attacks,read
+V6-0264,10.23919/edpeecps00009.2026.00011,Research on Intelligent Policy Generation of Next Generation Network Firewall Based on Reinforcement Learning,read
+V6-0270,10.1109/icic71916.2026.11798835,"SDN Firewall Rule Placement Optimization: An Empirical Comparison of ILP, Greedy, and PPO",read
+V6-0289,10.1109/smartcloud69481.2026.00011,"Towards a Serverless Intelligent Firewall: Integrating Cross-Cloud Adaptation, AI-Driven Security, and Zero-Trust Architectures",read
+V6-0296,10.1088/2631-8695/ae9b66,"Unsupervised deep learning for IoT botnet detection in a surveillance VLAN via multi-source traffic, threat intelligence and honeypot corroboration",read

@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Architecture describes concept drift retraining, but experiments never measure or test drift."
+  }
+ ]
+}

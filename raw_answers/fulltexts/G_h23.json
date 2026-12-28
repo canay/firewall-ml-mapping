@@ -1,0 +1,81 @@
+{
+ "codes": [
+  {
+   "id": "V6-0163",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "BCCC-cPacket-Cloud-DDoS-2024 and simulated Urban IoT emulation",
+   "models": "C-LLM-FW contrastive encoder and distilled LLM, DoLLM, XGBoost",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C",
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": [
+     "the Matthews Correlation Coefficient increased from 0.82 (DoLLM) to 0.88",
+     "the area under the PR curve was improved"
+    ],
+    "leak": "Z- scores are statistics derived from a training split"
+   },
+   "note": "The held-out day has no stated chronological relationship to training. PR-AUC improvement is qualitative."
+  },
+  {
+   "id": "V6-0190",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "Merged NSL-KDD and CIC-IDS2017 replayed in Mininet",
+   "models": "ADF-RL with DQN and hybrid LSTM-CNN, CNN, LSTM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "drift": "keeps learning traffic patterns and the feedback continuously and adjusts the firewall rules"
+   },
+   "note": "Accuracy reaches 99% in the 24-hour comparison. The aggregate comparison reports approximately 96–98%."
+  }
+ ]
+}

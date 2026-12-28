@@ -1,0 +1,37 @@
+{
+ "codes": [
+  {
+   "id": "V4-0082",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X"
+   ],
+   "data_name": "Stanford University backbone router configuration and ARP table dataset",
+   "models": "Logistic regression, first-order logic",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "the bar chart summarizes the total number of anomaly instances detected per category",
+    "xai": "Each diagram highlights one or more packets and their anomaly relationships with other packets."
+   },
+   "note": "Logic-derived labels and illustrative detections only. Data availability statement claims both open access and restricted availability upon request."
+  }
+ ]
+}

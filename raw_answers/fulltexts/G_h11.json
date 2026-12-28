@@ -1,0 +1,68 @@
+{
+ "codes": [
+  {
+   "id": "V4-0483",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data",
+   "models": "TPSO-DNN, DNN, Naive Bayes for feature selection",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.29,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "there is no uniform distribution of records for each type of log-file details"
+   },
+   "note": "Conclusion reports 99.29% accuracy, conflicting with 98.29% in Table VI and 98.2985% in Table VII."
+  },
+  {
+   "id": "V4-0538",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data from Firat University",
+   "models": "Random forest stacking, voting, decision tree, KNN, SVM, logistic regression, SGDC",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "A 3:1 training-test split is reported without specifying randomization or stratification."
+  }
+ ]
+}

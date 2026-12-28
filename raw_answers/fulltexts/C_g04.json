@@ -1,0 +1,82 @@
+{
+ "codes": [
+  {
+   "id": "V4-0299",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15, relabelled into Low, Medium, High attack severity",
+   "models": "Random Forest, Decision Tree, XGBoost",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 95.92,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Low 0.98 0.97 0.98 6600 Medium 0.99 0.92 0.95 6600",
+    "mn": "the model achieves 0.97 for Low, 0.92 for Medium, and 0.99 for High",
+    "xai": "Understanding these global feature importances enhances model interpretability and supports future improvements"
+   },
+   "note": "Firewall not studied; live firewall logs are only future work. xai is global feature importance only. Class counts are test-set support."
+  },
+  {
+   "id": "V4-0313",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "Proprietary AWS WAF, GuardDuty, SOC logs with AbuseIPDB and SANS data",
+   "models": "Random Forest, XGBoost, SVM, LR, KNN; weighted voting ensemble",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.04,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "The last distribution of classes is 38,446 benign samples (85%) and 6,785 attacker samples",
+    "mn": "Attackers, however, attain F1-Scores of approximately 0.98",
+    "leak": "distribution analysis, and leakage scrutiny to prevent the generation of bias",
+    "dep": "Experimental data of our production setup indicate the following latency distribution"
+   },
+   "note": "Deployment evidence is latency only. Drift retraining is described without results. Labels use AbuseIPDB, GuardDuty and WAF thresholds that are also feature sources."
+  }
+ ]
+}

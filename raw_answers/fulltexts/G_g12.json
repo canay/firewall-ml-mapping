@@ -1,0 +1,75 @@
+{
+ "codes": [
+  {
+   "id": "V4-0762",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G",
+    "X"
+   ],
+   "data_name": "CICIDS2017, NSL-KDD, TON_IoT, BoT-IoT, CIC-DDoS2019, CTU-13, CIDDS-001, MAWI, testbed traffic",
+   "models": "XGBoost, Random Forest, Isolation Forest, CNN, LSTM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.2,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dep": "first 6 months of operation; Reduce security incidents by 68%"
+   },
+   "note": "SHAP and LIME implementation is claimed without explanation outputs. Overall optimized threat detection accuracy is 97%, with individual model accuracy reaching 98.2%."
+  },
+  {
+   "id": "V6-0018",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Institutional FortiGate 2500E traffic logs, 951,560 bidirectional flows",
+   "models": "EFMS-KMeans, CNN-GRU",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "dist": "The P95 criterion identified 47,578 flows, equivalent to 5.00% of the analyzed records",
+    "leak": "particularly distance_to_centroid, were removed from the supervised input space",
+    "drift": "March and August campaigns exhibited similar proportions of port-443 flows (58.58% and 56.39%, respectively)",
+    "code": "metadata files, preprocessing scripts, and the feature dictionary required to ensure reproducibility"
+   },
+   "note": "Internal clustering validation evaluates behavioral pseudo-labels without verified attacks. CNN-GRU predictive performance is unreported. Sequential windows are explicitly nonchronological."
+  }
+ ]
+}

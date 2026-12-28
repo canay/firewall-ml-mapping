@@ -1,0 +1,140 @@
+{
+ "codes": [
+  {
+   "id": "V6-0190",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "NSL-KDD and CIC-IDS2017 replayed in a Mininet SDN testbed",
+   "models": "DQN with hybrid LSTM-CNN, CNN, LSTM",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "drift": "adjusts the firewall rules based on the changing conditions"
+   },
+   "note": "Only a 3.6% accuracy improvement over LSTM is reported in the supplied text."
+  },
+  {
+   "id": "V6-0198",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Five Moroccan research and education network institutions' firewall traffic",
+   "models": "Personalized FedAvg one-class autoencoder, one-class SVM, PCA, Isolation Forest, LOF",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "A personalized federated one-class autoencoder learns from pre-incident baseline windows",
+    "leak": "This baseline-only fitting does not eliminate score-selection leakage",
+    "drift": "The feature profiles change between the externally reported interval and the subsequent period"
+   },
+   "note": "Window counts describe chronological contexts without verified attack labels. Feature rankings measure marginal deviations. FedProx checkpoints duplicate FedAvg."
+  },
+  {
+   "id": "V6-0205",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "VMware Atomic Red Team replays and CTI-derived ATT&CK lifecycles",
+   "models": "LoRA-tuned Gemma 3-4B, AttackGPT-8B, Llama 3-8B, Bi-LSTM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 76.5,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "Firewall is one of four telemetry sources. Best visible accuracy concerns short lifecycles. GitHub availability is stated, but the URL is absent."
+  },
+  {
+   "id": "V6-0207",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "O",
+    "G"
+   ],
+   "data_name": "CSIC 2010, ECML/PKDD 2007, production HTTP requests, synthetic attacks",
+   "models": "Fine-tuned transformer LLM with adaptive learning",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 96.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "contains over 36,000 normal requests and 25,065 anomalous requests"
+   },
+   "note": ""
+  }
+ ]
+}

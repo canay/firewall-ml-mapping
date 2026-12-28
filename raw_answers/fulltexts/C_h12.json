@@ -1,0 +1,42 @@
+{
+ "codes": [
+  {
+   "id": "V4-0655",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, UCI (Firat University log), 65,532 records",
+   "models": "ANN (MLP) with BorderlineSMOTE, SMOTE, ADASYN, and no balancing",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "is severely underrepresented in the dataset, with only 54 occurrences",
+    "mn": "The weighted and macro averages, both at 85%, reflect a more balanced"
+   },
+   "note": "Accuracy 1.00 is the unbalanced ANN with reset-both recall 0; proposed BorderlineSMOTE model 97. Test supports suggest oversampling before the split."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "codes": [
+  {
+   "id": "V6-0054",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "NSL-KDD",
+   "models": "Random Forest, KNN, logistic regression, voting ensemble, Isolation Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.58,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Recommended NSL-KDD train and test subsets used. Feedback improvements are projections."
+  },
+  {
+   "id": "V6-0055",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 in a simulated network environment",
+   "models": "Deep Q-Learning, Transformer, CNN-LSTM, BiLSTM, CNN, DNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 94,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "The confusion matrix covers 74,000 samples against 82,332 reported dataset instances."
+  },
+  {
+   "id": "V6-0061",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "UCI Internet Firewall Dataset and 100 constructed firewall rules",
+   "models": "Qwen2.5-Coder-7B with Z3 symbolic verification",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 75,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Allow (57.4%), Deny (22.8%), Drop (19.6%), and Reset-Both (0.4%)",
+    "xai": "The counter-example generator serializes this model into an actionable diagnostic payload"
+   },
+   "note": "Accuracy measures symbolic verification against heuristic rule labels. Solver counterexamples explain rejections. The language model pilot reports hallucination rates separately."
+  },
+  {
+   "id": "V6-0062",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Source unidentified in supplied text",
+   "models": "LSTM anomaly detection with federated learning",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Severely truncated text. Detection rate and normalized performance scores are reported, but accuracy and measured latency are unavailable."
+  }
+ ]
+}

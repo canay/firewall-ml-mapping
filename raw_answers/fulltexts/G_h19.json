@@ -1,0 +1,80 @@
+{
+ "codes": [
+  {
+   "id": "V6-0030",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall dataset, three classes after removing reset-both",
+   "models": "Random Forest, Logistic Regression, Isolation Forest, Local Outlier Factor",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "allow = 37,640 (57.4%), deny = 14,987 (22.9%), drop = 12,851 (19.6%)",
+    "mn": "RF achieves Accuracy = 1.00 / Macro-F1 = 1.00 under all three strategies",
+    "leak": "de-biased ablation CV confirms label leakage"
+   },
+   "note": "Supervised accuracy concerns firewall actions. The separate allow-only anomaly detection experiment lacks verified intrusion labels and finds zero consensus anomalies."
+  },
+  {
+   "id": "V6-0053",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G",
+    "B"
+   ],
+   "data_name": "Synthetic Zipf-distributed traffic and CICIDS-2017 mapped rule-hit events",
+   "models": "Deep Q-Network, Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Normal (60%), DDoS (20%, with a tenfold deny-rule spike), and Flash Crowd (20%)",
+    "mn": "Crowd 0.95 0.93 0.94 Unauthorized Access 0.94 0.91 0.92 Macro Avg. 0.96 0.94 0.95",
+    "drift": "When the traffic distribution shifted from Normal Traffic (60%) to DDoS attack conditions"
+   },
+   "note": "The primary task is rule ordering. Table III additionally reports classification metrics for four traffic classes."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "The training data consists of 80 percentage of this entire data set.",
+   "value": "N",
+   "why": "Section VII explicitly specifies an 80% training and 20% testing split ratio."
+  },
+  {
+   "item": "lim",
+   "quote": "",
+   "value": "N",
+   "why": "Authors state no limitations of their evaluation or data, only future continuous learning."
+  }
+ ]
+}

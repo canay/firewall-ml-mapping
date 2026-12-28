@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "Subdividing the data into training (70%) and testing (30%) subgroups",
+   "value": "N",
+   "why": "Section 4.1 explicitly specifies a 70% training and 30% testing data split."
+  }
+ ]
+}

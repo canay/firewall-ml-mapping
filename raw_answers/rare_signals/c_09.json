@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V6-0108",
+   "item": "drift",
+   "value": "Y",
+   "quote": "self-adaptive decision-making in terms of security through continuous learning from dynamic environments"
+  },
+  {
+   "id": "V6-0112",
+   "item": "art",
+   "value": "Y",
+   "quote": "Code and evaluation scripts are available at"
+  },
+  {
+   "id": "V6-0114",
+   "item": "mn",
+   "value": "Y",
+   "quote": "reports class-level F1-scores from 96.3% to 99.8%"
+  },
+  {
+   "id": "V6-0120",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0121",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0122",
+   "item": "xai",
+   "value": "Y",
+   "quote": "Groq Cloud API models generate per-incident explanations, including MITRE ATT&CK mappings"
+  },
+  {
+   "id": "V6-0126",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0127",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0134",
+   "item": "xai",
+   "value": "Y",
+   "quote": "constrains the assistant to generate reports strictly grounded in this evidence"
+  },
+  {
+   "id": "V6-0134",
+   "item": "ext",
+   "value": "Y",
+   "quote": "improves cross-system generalization, with F1-scores above 0.93 under domain shift"
+  },
+  {
+   "id": "V6-0134",
+   "item": "drift",
+   "value": "Y",
+   "quote": "with F1-scores above 0.93 under domain shift"
+  },
+  {
+   "id": "V6-0135",
+   "item": "mn",
+   "value": "Y",
+   "quote": "correctly identifies 98.1% of benign flows (1.9% false positive rate)"
+  },
+  {
+   "id": "V6-0144",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0150",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0151",
+   "item": "mn",
+   "value": "Y",
+   "quote": "Exact McNemar tests were significant overall and for benign records"
+  },
+  {
+   "id": "V6-0151",
+   "item": "leak",
+   "value": "Y",
+   "quote": "Synthetic Minority Over-sampling Technique was restricted to the 40,000-record training set"
+  },
+  {
+   "id": "V6-0153",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0160",
+   "item": "mn",
+   "value": "Y",
+   "quote": "with Port Scan attacks achieving perfect 100% detection accuracy"
+  },
+  {
+   "id": "V6-0170",
+   "item": "mn",
+   "value": "Y",
+   "quote": "precision, recall, and F1-scores above 0.99 across all attack categories"
+  },
+  {
+   "id": "V6-0175",
+   "item": "art",
+   "value": "Y",
+   "quote": "Code and dataset are released under MIT License and CC BY 4.0"
+  }
+ ]
+}

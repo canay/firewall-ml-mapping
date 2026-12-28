@@ -1,0 +1,151 @@
+{
+ "codes": [
+  {
+   "id": "V6-0018",
+   "role": "C",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "FortiGate forward-traffic logs, university network, 951,560 records, Mendeley Data",
+   "models": "EFMS-KMeans pseudo-labeling; CNN-GRU (no results shown)",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "dist": "63.75% and 36.25% of the total records, respectively",
+    "leak": "whereas the testing partition preserved its original class distribution without synthetic observations",
+    "code": "metadata files, preprocessing scripts, and the feature dictionary required to ensure reproducibility"
+   },
+   "note": "Dataset paper; sections truncated. Labels are clustering pseudo-labels. CNN-GRU results not in text; scripts stated in repository, but no link visible."
+  },
+  {
+   "id": "V6-0027",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "600 real firewall logs, origin unstated; malicious destinations from URLhaus",
+   "models": "Multi-agent LLM pipeline (DeepSeek, Qwen, Gemma, GLM) with threat-intelligence scoring",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 93.2,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "600 real firewall log entries: 300 malicious and 300 clean",
+    "mn": "Both classes achieved 100% precision: no clean log was classified as malicious",
+    "leak": "URLhaus was used both to select malicious samples and as one of"
+   },
+   "note": "No training or split; pretrained LLMs. Accuracy counts suspicious verdicts as not definitive. Rationales are stored but none is shown."
+  },
+  {
+   "id": "V6-0030",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, reset-both removed, 65,478 sessions",
+   "models": "Random Forest, Logistic Regression; Isolation Forest and LOF",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "allow = 37,640 (57.4%), deny = 14,987 (22.9%), drop = 12,851 (19.6%)",
+    "mn": "RF achieves perfect Macro-F1 = 1.00",
+    "leak": "Its sole purpose is to quantify label leakage"
+   },
+   "note": "Three-class task without reset-both. Also unsupervised anomaly detection on allow sessions. RF accuracy inconsistent in text (0.9978 and 1.00)."
+  },
+  {
+   "id": "V6-0053",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G",
+    "B"
+   ],
+   "data_name": "Simulated traffic in FirewallEnv and mapped CICIDS-2017",
+   "models": "Deep Q-Network (DQN-Shield); GA, PSO, SA baselines",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "Unauthorized Access 0.94 0.91 0.92 Macro Avg. 0.96 0.94 0.95",
+    "drift": "faster adaptation to dynamic traffic changes, and stable optimization performance under Normal Traffic"
+   },
+   "note": "Main task is rule ordering (rule comparison cost); per-class traffic metrics appear only in a table. Some sections truncated."
+  }
+ ]
+}

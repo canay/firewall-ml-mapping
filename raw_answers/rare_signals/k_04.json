@@ -1,0 +1,454 @@
+{
+ "reads": [
+  {
+   "id": "V4-0221",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0090",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0103",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0728",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0147",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "EIRA provides interpretable risk scores for human-in-the-loop decision-making"
+   }
+  },
+  {
+   "id": "V6-0272",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "Y",
+   "ev": {
+    "art": "SecureNet DFIR, an AI-supported, open-source DFIR system"
+   }
+  },
+  {
+   "id": "V6-0287",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0222",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "A Streamlit analyst interface with SHAP-based explanations was implemented to support triage"
+   }
+  },
+  {
+   "id": "V4-0663",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0735",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0028",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "MINAS combines incremental learning with novelty detection"
+   }
+  },
+  {
+   "id": "V6-0198",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "Y",
+   "temp": "Y",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "leak": "fitted preprocessing and anomaly-score calibration are baseline-only",
+    "temp": "A personalized federated one-class autoencoder learns from pre-incident baseline windows"
+   }
+  },
+  {
+   "id": "V4-0750",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0274",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0609",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0267",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0018",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "Y",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "Y",
+   "ev": {
+    "art": "The dataset is publicly available through the Mendeley Data repository"
+   }
+  },
+  {
+   "id": "V6-0043",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "Y",
+   "leak": "Y",
+   "temp": "N",
+   "ext": "Y",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "XGBoost reaches a macro-averaged F1 of 0.92",
+    "leak": "a sample-level split leaks temporal structure between training and test",
+    "ext": "an independently collected fourth campaign of the same testbed"
+   }
+  },
+  {
+   "id": "V4-0527",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "reinforcement learning is introduced to achieve continuous updating of security policies"
+   }
+  },
+  {
+   "id": "V4-0163",
+   "type": "E",
+   "sec": "N",
+   "xai": "N",
+   "mn": "N",
+   "imb": "Y",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0173",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0732",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "offers interpretation ability by presenting the classification model into a tree representation"
+   }
+  },
+  {
+   "id": "V4-0402",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0246",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0441",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "converting structured features and importance vectors into textual templates enriched with contextual information"
+   }
+  },
+  {
+   "id": "V6-0013",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "exhibiting particularly strong recall performance for zeroday attack detection"
+   }
+  },
+  {
+   "id": "V6-0249",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0004",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0564",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "the LLM-generated explanations, mapped to the MITRE ATT&CK framework"
+   }
+  },
+  {
+   "id": "V4-0634",
+   "type": "E",
+   "sec": "N",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "Y",
+   "drift": "N",
+   "art": "Y",
+   "ev": {
+    "ext": "using only 5000 labeled log sequences from the new system",
+    "art": "The code of LogSynergy has been open-sourced at https://github.com/DDUtian/LogSynergy"
+   }
+  }
+ ]
+}

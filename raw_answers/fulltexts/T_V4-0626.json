@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "dist",
+   "quote": "SIEM alerts dataset had 46 critical alerts, 84 high alerts, 73 medium alerts",
+   "value": "Y",
+   "why": "Reports exact alert counts per severity class in the experimental SIEM dataset."
+  },
+  {
+   "item": "lim",
+   "quote": "The study could be further enhanced by using larger and more complex datasets.",
+   "value": "Y",
+   "why": "Conclusion acknowledges study dataset size and complexity limits, plus unexamined alternative NLP models."
+  }
+ ]
+}

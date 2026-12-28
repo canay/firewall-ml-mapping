@@ -1,0 +1,140 @@
+{
+ "codes": [
+  {
+   "id": "V4-0711",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "unnamed mix of real, simulated and public network traffic",
+   "models": "SVM, Naive Bayes (CNN, RNN, Random Forest claimed without values)",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.29,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "For class 0, which had 13,799 instances, the recall was 0.936",
+    "mn": "the macro averages for precision, recall, and F1 score were 0.915"
+   },
+   "note": "CNN superiority, NGFW prototype and real-world testing are claimed without numbers; only Naive Bayes and SVM results are reported."
+  },
+  {
+   "id": "V4-0714",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CICIDS2017; simulated real-time network environment",
+   "models": "Random Forest; XGBoost, Isolation Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.66,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Accuracy is inconsistent within the paper: 95% in implementation, 91-94% in Table 1, 99.66% in results."
+  },
+  {
+   "id": "V4-0725",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "?",
+    "B"
+   ],
+   "data_name": "Firewall/server logs, ISRO IISF dataset named; KDD Cup 1999",
+   "models": "Random Forest; Decision Tree, SVM, KNN, Logistic Regression; federated learning",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "leak": "were removed to avoid potential leakage of information that could correlate"
+   },
+   "note": "Tables I and II are missing from the text; accuracy values not visible, only some confusion-matrix counts. Origin of the logs is unclear."
+  },
+  {
+   "id": "V4-0732",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, Firat University, Palo Alto 5020, 65,532 instances",
+   "models": "Decision Tree (C4.5); Multi class classifier, ANN, SVM, OneR, PSO, ZeroR",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.839,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Allow Authorize internet traffic 37640 2 Drop"
+   },
+   "note": "Tree interpretability is claimed and Fig. 1 illustrates tree learning, but no extracted rules are presented in the results."
+  }
+ ]
+}

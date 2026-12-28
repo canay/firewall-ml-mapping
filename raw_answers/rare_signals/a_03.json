@@ -1,0 +1,79 @@
+{
+ "studies": [
+  {
+   "id": "V4-0396",
+   "target": "Firewall traffic permission, either allowed or blocked",
+   "action": "Y",
+   "classes": 2,
+   "data": "Five one-hour FortiGate 101F firewall logs from Turkey Maritime Enterprises",
+   "best_acc": 88,
+   "best_model": "Artificial Neural Network (ANN)",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "Y",
+   "quote_target": "the accept-reject status of traffic on the network will be estimated using an ANN.",
+   "quote_acc": "the ANN demonstrated an accuracy range of 85% to 88%",
+   "note": "88% is the reported upper bound for reduced-feature datasets. Scaling followed train/test splitting to avoid leakage."
+  },
+  {
+   "id": "V4-0609",
+   "target": "Firewall action: allow, deny, drop, or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, 65,532 original instances, 57,161 after preprocessing",
+   "best_acc": 99.86,
+   "best_model": "Random Forest (RF)",
+   "other_acc": "99.98% with Decision Tree after merging four actions into two classes",
+   "shift": "N",
+   "leak": "Y",
+   "quote_target": "The \"action\" feature functions as the class variable, consisting of four separate classes: \"allow,\" \"deny,\" \"drop\" and \"reset-both\".",
+   "quote_acc": "RF and DT models had 99.86% and 99.85% accuracy, respectively.",
+   "note": "The original four-class model comparison used 10-fold cross-validation. Duplicate entries were removed."
+  },
+  {
+   "id": "V4-0424",
+   "target": "Firewall action: allow, deny, drop, or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, 65,532 instances, also reported as 65,478",
+   "best_acc": 99,
+   "best_model": "Random Forest (RF) and K-Nearest Neighbor (KNN)",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "Attribute” Action” is used as a class with four classes named allow, drop, deny, and reset-both.",
+   "quote_acc": "Random Forest (RF) and K- Nearest Neighbor (KNN) algorithms have the highest accuracy (99%)",
+   "note": "The paper inconsistently reports sample counts and describes both a 70/30 split and 10-fold cross-validation. All models show zero reset-both recall."
+  },
+  {
+   "id": "V4-0383",
+   "target": "Firewall action: allow, deny, or drop",
+   "action": "Y",
+   "classes": 3,
+   "data": "Historical firewall and HTTP server logs with IDS decisions",
+   "best_acc": 89.8,
+   "best_model": "Random Forest (RF)",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "classifying the logs into three categories, namely Allow, Deny and Drop.",
+   "quote_acc": "Random Forest Recall 0.891 0.882 0.880 0.886 0.898 Accuracy 0.891 0.882 0.880 0.886 0.898",
+   "note": "Methods mention four actions including Reset, but evaluation describes three. The 92.98% accuracy concerns attack-method mapping. The test split is unspecified."
+  },
+  {
+   "id": "V4-0267",
+   "target": "Four firewall action classes",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, 65,532 university firewall log instances",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "This is a multi-class categorization task because the Action class is a member of four different classes.",
+   "quote_acc": "Basic accuracy, or AUC, cannot be used as a result because it disregards category imbalances.",
+   "note": "LightGBM achieved the best reported test log loss of 0.0083. No numerical overall action accuracy is reported."
+  }
+ ]
+}

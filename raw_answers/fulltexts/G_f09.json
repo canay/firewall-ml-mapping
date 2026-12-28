@@ -1,0 +1,127 @@
+{
+ "codes": [
+  {
+   "id": "V4-0399",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Firat University Internet Firewall Data",
+   "models": "Decision tree, k-nearest neighbors, neural network, deep learning",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.85,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Drop 12,851 Deny 14,987 Class (Label, Target) Reset-both 54 Allow 37,640"
+   },
+   "note": ""
+  },
+  {
+   "id": "V4-0403",
+   "role": "C",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "Palo Alto production firewall traffic logs",
+   "models": "ChatGPT, GPT-3.5",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Demonstrates ChatGPT-generated Python code for incident investigation without evaluating a threat detection model."
+  },
+  {
+   "id": "V4-0404",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "Author-created iptables and Snort prompt-response datasets",
+   "models": "Mistral 7B, LLaMA 2 7B, ChatGPT 3.5",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 89,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "Accuracy represents the reported percentage of correctly generated rules across firewall and IDS prompts."
+  },
+  {
+   "id": "V4-0413",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CICIDS 2017, UNSW-NB15, Mininet simulated traffic",
+   "models": "Random Forest, K-nearest neighbors",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Model training and testing use public benchmarks. Mininet provides the emulated firewall environment."
+  }
+ ]
+}

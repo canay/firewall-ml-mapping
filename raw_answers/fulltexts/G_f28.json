@@ -1,0 +1,145 @@
+{
+ "codes": [
+  {
+   "id": "V6-0264",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CIC-IDS2017 attacks injected into simulated Mininet traffic",
+   "models": "PPO-Attention, PPO-NoAttention, DQN",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "split": "a brand-new attack, a slow DDoS attack, was injected after the",
+    "drift": "Dynamic response to unknown Slowloris attack"
+   },
+   "note": "Attack blocking rate is reported instead of classification accuracy. A novel attack was introduced after training."
+  },
+  {
+   "id": "V6-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X"
+   ],
+   "data_name": "Internet Topology Zoo NSFNET, Abvt, Geant2001 and Snort 3 Community Ruleset",
+   "models": "PPO+C6, unconstrained PPO, ILP, Greedy heuristics",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Rule placement optimization uses node counts and constraint satisfaction as performance measures."
+  },
+  {
+   "id": "V6-0289",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CIC-IDS2017 from Kaggle",
+   "models": "XGBoost-BiGRU ensemble, LSTM, CNN, XGBoost, Random Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "randomly undersampling the majority class to 50,000 instances",
+    "dep": "Cross-cloud trials on AWS, Azure, and Google Cloud confirm average inference latency"
+   },
+   "note": "Majority-class count and equalisation are reported. Duplicate removal is justified by integrity and computational cost without explicit evaluation-leakage concerns."
+  },
+  {
+   "id": "V6-0296",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "Enterprise VLAN firewall logs, Wireshark, T-Pot, AbuseIPDB and AlienVault OTX",
+   "models": "Isolation Forest, CNN-AE, CNN-LSTM-AE, LSTM-AE, dense AE, One-Class SVM, Random Forest",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "the 65 IPs split into 0 Very-High, 2 High, 26 Medium, and 37 Low",
+    "mn": "the proposed model attains ROC-AUC 0.9981 and PR-AUC 0.9991",
+    "split": "including without the firewall features and under a temporal holdout",
+    "leak": "All headline results exclude the firewall’s own threat-assessment features (crscore, crlevel, action)",
+    "drift": "degrading consistently, indicating measured late-window drift",
+    "dep": "under the deployed quarantine policy with FPR ≈1% on unseen benign devices"
+   },
+   "note": "Risk-tier counts are device-level. Isolation Forest performs best under realistic evaluation. Ground truth relies on honeypot contact and suspicion policy."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "data_own",
+   "quote": "",
+   "value": "N",
+   "why": "Uses local en0 packet capture and Cisco Packet Tracer emulation, not organizational logs."
+  },
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation method is applied; model explainability is deferred to future work."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "Paper shows no computed explanation output, feature importance, or feature ranking."
+  },
+  {
+   "item": "lim",
+   "quote": "",
+   "value": "N",
+   "why": "Only LLM flaws and generic field challenges appear, not evaluation or data limits."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "codes": [
+  {
+   "id": "V6-0141",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "G",
+    "X"
+   ],
+   "data_name": "UCI Internet Firewall Data, ELEC2, SINE1, Gaussian simulations",
+   "models": "ELS-SVDD, ESVDD, KDEOS, LOF, Deep SVDD, DLS-SVDD, OC-NN, Isolation Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "80 observations, equally divided between Class 1 and Class 2",
+    "split": "most recent 3836 observations before the test day are used as the training window",
+    "leak": "Shifted test observations were not used to estimate the threshold.",
+    "drift": "a controlled concept drift was introduced into the real Firewall data"
+   },
+   "note": "Firewall evaluation monitors induced action-label drift. Class counts and classification accuracies concern simulations. Temporal splitting is demonstrated on ELEC2 and SINE1."
+  },
+  {
+   "id": "V6-0205",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Atomic Red Team testbed telemetry and MITREtrieval-derived ATT&CK lifecycles",
+   "models": "Gemma 3-4B, AttackGPT-8B, Llama 3-8B, LoRA, Bi-LSTM, AttackBERT, LCS",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 83.15,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "among 58,157 telemetry windows, only 3,512 (about 6%) correspond to conﬁrmed ATT&CK techniques",
+    "xai": "Similarity analysis shows that the corresponding input window closely resembles a benign training example",
+    "leak": "even though some lifecycles in the corpus share identical sequences",
+    "code": "The implementation of LANCE is publicly available as open-source code on GitHub."
+   },
+   "note": "Firewall telemetry is one of four sensor sources. Best accuracy is top-five alert correlation, compared with 64.76% for top-one."
+  }
+ ]
+}

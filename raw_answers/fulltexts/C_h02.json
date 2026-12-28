@@ -1,0 +1,39 @@
+{
+ "codes": [
+  {
+   "id": "V4-0009",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Private organization firewall log, May 2021, 1,048,576 records",
+   "models": "RF, KNN, J48, NB, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.64,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dist": "only 2.68% of which were sessions in which the action taken was",
+    "leak": "session end reason and flag features were also overlooked as they cause target leakage"
+   },
+   "note": "Classes balanced by undersampling (28,133 each) before 10-fold CV; text describes folds reversed (one trains, nine validate). Data stated as not providable."
+  }
+ ]
+}

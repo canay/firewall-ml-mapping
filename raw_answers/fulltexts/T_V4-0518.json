@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "data_own",
+   "quote": "The dataset was collected from Internet traffic logs on the University's firewall.",
+   "value": "Y",
+   "why": "Section III.A states logs came from the University's firewall, the author's institution."
+  },
+  {
+   "item": "data_none",
+   "quote": "The dataset was collected from Internet traffic logs on the University's firewall.",
+   "value": "N",
+   "why": "Section III.A identifies the source as Internet traffic logs on the University's firewall."
+  },
+  {
+   "item": "cm",
+   "quote": "The confusion matrix results and ROC curve are shown in Fig.4 and Fig.5.",
+   "value": "Y",
+   "why": "Section IV explicitly reports the model's confusion matrix results in Fig. 4."
+  },
+  {
+   "item": "split_none",
+   "quote": "the training set and test set are divided, taking 70 %",
+   "value": "N",
+   "why": "Section III.A explicitly specifies a 70% training and 30% test data split."
+  }
+ ]
+}

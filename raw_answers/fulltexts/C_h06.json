@@ -1,0 +1,43 @@
+{
+ "codes": [
+  {
+   "id": "V4-0313",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Proprietary AWS WAF, GuardDuty, SOC logs with AbuseIPDB/SANS features; 45,231 IPs",
+   "models": "RF, XGBoost, SVM, LR, KNN, weighted-voting ensemble",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.04,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "38,446 benign samples (85%) and 6,785 attacker samples (15%)",
+    "mn": "Attackers, however, attain F1-Scores of approximately 0.98",
+    "leak": "distribution analysis, and leakage scrutiny to prevent the generation of bias",
+    "dep": "Experimental data of our production setup indicate the following latency distribution"
+   },
+   "note": "Deployment evidence is latency only; drift retraining described without results; feature importance claimed, not shown; label thresholds overlap input features; ensemble accuracy not separately reported."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "Only training metrics and action frequency heatmaps appear; no explanation method is applied."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation output, feature importance, or feature ranking is computed or shown."
+  },
+  {
+   "item": "data_open",
+   "quote": "Building upon the original UNSW-NB15 dataset containing 175341 records",
+   "value": "Y",
+   "why": "All main data come from the public UNSW-NB15 dataset, with preprocessing and augmentation."
+  }
+ ]
+}

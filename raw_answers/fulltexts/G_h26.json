@@ -1,0 +1,34 @@
+{
+ "codes": [
+  {
+   "id": "V6-0254",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "NSL-KDD (KDDTest+ and KDDTest-21)",
+   "models": "Quantum-inspired Deep Q-Network (QDQN)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 54.0,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Firewall responses were mapped from attack categories. The separate 20-sample inference evaluation achieved 65% accuracy."
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+record_id,signal,first_reading,second_reading,final,quote_second_reading
+V4-0018,leak,0,1,1,"A heterogeneous corpus from 49 sources was cleaned, deduplicated, and transformed"
+V4-0028,drift,0,1,1,MINAS combines incremental learning with novelty detection
+V4-0036,art,1,1,1,release reproducible scripts for the community
+V4-0039,xai,1,0,0,
+V4-0040,mn,0,1,1,achieving an average precision of 0.0410
+V4-0042,xai,1,1,1,our work elucidates the decision making process of the proposed model
+V4-0047,mn,1,1,1,boxplots of the Matthews correlation coefficient for nine datasets
+V4-0055,mn,0,1,0,successfully detects 100% of the potentially compromised assets
+V4-0060,xai,1,0,0,
+V4-0060,drift,1,1,1,integrates Graph Neural Networks (GNNs) with rehearsal-based continual learning
+V4-0063,xai,1,0,0,
+V4-0064,mn,0,1,1,"doing better than other systems, especially with less common attack types"
+V4-0064,drift,0,1,0,automatic learning of threat traits as they change
+V4-0071,mn,1,1,1,"recall approximate to 0.30 (PR-AUC = 0.468, ROC-AUC = 0.949)"
+V4-0071,art,1,0,0,
+V4-0076,mn,0,1,1,an average precision of 95%
+V4-0078,xai,1,0,0,
+V4-0080,xai,0,1,1,an anomaly score for each attribute of the analyzed events
+V4-0082,xai,1,1,1,providing intuitive visual insights into rule relationships and anomaly causes
+V4-0084,xai,1,0,0,
+V4-0093,xai,1,1,1,combining SHAP-based attributions and CVSS-aligned pair plots
+V4-0093,mn,1,1,1,"precision, recall, AUPRC, MCC, and calibration"
+V4-0093,ext,0,1,1,used strictly as a benign baseline for false positive estimation
+V4-0106,xai,0,1,1,the model's logic is used to gain rules to be included in Suricata signatures
+V4-0110,drift,0,1,1,DRL provides autonomous learning and adaptation to changing network settings
+V4-0113,drift,0,1,0,dynamically adapting to evolving threat landscapes
+V4-0114,mn,0,1,1,identifies 84–89% of anomalies in the top 10% of the data
+V4-0116,xai,1,1,1,SHapley Additive exPlanations and Scoped Rules
+V4-0116,mn,1,1,1,"balanced accuracy, and Matthews Correlation Coefficient"
+V4-0118,xai,1,1,1,mine applicable rules from a fully trained Random Forest
+V4-0122,xai,1,1,1,"validated via redundancy inspection, model explainability (SHAP/TabNet), and training data correlation analysis"
+V4-0126,xai,1,1,1,SHAP values capture global feature importance and LIME values provide instance-level explanations
+V4-0131,xai,1,1,1,"this study incorporates Explainable AI (XAI) methods, specifically LIME"
+V4-0136,xai,1,1,1,"uses attention weights to calculate anomaly scores, enabling interpretable visualizations"
+V4-0140,xai,0,1,1,eases alert analysis by assessing which rules were evaded
+V4-0140,mn,0,1,0,AMIDES successfully detects a majority of these evasions without any false alerts
+V4-0140,art,1,1,1,"we present AMIDES, an open-source proof-of-concept adaptive misuse detection system"
+V4-0143,drift,0,1,1,"WDLog exhibits robustness to evolving logs, achieving F1-scores of over 90%"
+V4-0147,drift,0,1,1,thereby circumventing the effects of unstable sequences
+V4-0148,xai,1,0,0,
+V4-0148,art,1,1,1,"This paper introduces ZenGuard, an open-source framework"
+V4-0150,xai,1,1,1,explainable artificial intelligence is employed in the proposed framework to provide transparent results
+V4-0151,art,1,1,1,Our source code and experimental data are publicly available at https://github.com/Fridaywjy/VCRLog.
+V4-0153,drift,0,1,1,"for evolutionary logs, the small model’s predictions and intermediate results help enhance the LLM"
+V4-0154,art,1,1,1,Because of its open-source propagation and modular form factor
+V4-0157,drift,0,1,1,HilBERT outperforms other baseline techniques on unstable log data
+V4-0166,xai,1,0,0,
+V4-0170,mn,0,1,1,the best model among those tested is SVM (MaF1 0.9323 - 0.9737)
+V4-0170,ext,0,1,1,using SIEVE and testing them on both the same SIEVE logs and real logs
+V4-0170,drift,0,1,0,"maintains its performance with slight degradation, even in tests on real logs"
+V4-0171,ext,0,1,1,We comprehensively evaluate HEART in intra-system and cross-system scenarios
+V4-0172,ext,1,1,1,demonstrating excellent adaptability on both source and target systems
+V4-0172,drift,0,1,1,adjusts the classification boundary to fit the newly deployed system log distribution
+V4-0174,xai,1,1,1,Feature importance analysis indicates that blackhole-related features contribute to the detection
+V4-0175,xai,1,1,1,"an expert to detect anomalies, offer explanations, and refine the SDM"
+V4-0183,xai,0,1,1,learned multivariate representations and feature-salience analysis
+V4-0186,mn,1,1,1,"We report PR–AUC (primary), AUROC, F1"
+V4-0186,ext,1,1,1,degradation often persists under strict cross-dataset transfer
+V4-0186,drift,1,1,1,"representation choice can meaningfully influence detection performance, particularly under distribution shift"
+V4-0190,xai,1,1,1,"We adapt and develop explainability, clustering and cluster validation algorithms to FL settings"
+V4-0191,temp,0,1,1,which serves as a baseline to classify future scores
+V4-0195,ext,0,1,1,from source system to enrich feature representations so that data instances from target system
+V4-0197,mn,0,1,0,"it surpasses the baseline in average Precision, F-value, and Recall"
+V4-0201,art,1,1,1,We also provide the implementation of CoLog at https://github.com/NasirzadehMoh/CoLog.
+V4-0210,art,1,1,1,"we present the AMiner, an open-source tool in the AECID toolbox"
+V4-0211,xai,0,1,1,attention-based root cause localization and event perturbation
+V4-0212,xai,1,1,1,ALPHA also supports interpretable analysis through LLM-driven root cause explanations in the post-detection stage
+V4-0212,art,1,1,1,The source code of our proposed ALPHA framework is available at https://github.com/Xuanhao-Luo/ALPHA.
+V4-0215,ext,0,1,1,Further testing on 10 external datasets with over 37 million domains
+V4-0219,drift,0,1,1,QLLog can adapt to new log states and log patterns
+V4-0232,drift,0,1,1,This selectively re-integrates benign template drift into the efficient ID-based prediction path
+V4-0235,art,1,1,1,The implementation is available at https://github.com/nulog/nulog.
+V4-0236,drift,0,1,1,uses the original log semantic vectors to adapt to changing log content
+V4-0241,drift,0,1,1,deviating with respect to some characteristics while dynamically adapting to changes
+V4-0244,drift,0,1,1,effectively reduces the impact induced by processing and evolution noise
+V4-0257,art,0,1,1,The script accompanying this paper demonstrates the practical implementation of the framework
+V4-0261,xai,1,0,0,
+V4-0261,leak,1,1,1,principle to avoid data leakage and ensure data reliability
+V4-0269,drift,0,1,0,evasive tactics such as ever lengthier URLs and more diverse domain names
+V4-0275,leak,0,1,1,a common data leak associated with a random train-test split
+V4-0280,xai,1,1,1,Explainable AI (XAI) analysis using SHAP
+V4-0289,xai,1,1,1,Retrieval-Augmented Generation (RAG) to enhance explainability and threat intelligence retrieval
+V4-0293,mn,0,1,1,With an average precision of 99.61%
+V4-0299,xai,1,1,1,"attack incident logs with timestamps, and feature importance visualizations"
+V4-0306,xai,0,1,1,utilize attention weights to help with building workflow to diagnose the abnormal points
+V4-0308,xai,1,0,0,
+V4-0311,xai,1,1,1,generates semantically coherent and contextually relevant log explanations
+V4-0312,xai,0,1,1,the quality in generation of log anomaly analysis
+V4-0313,mn,0,1,1,"benign traffic classification and attacker detection is 0.97 and 0.98, respectively"
+V4-0313,leak,0,1,1,(SMOTE) methodology would only be used on training data
+V4-0314,mn,0,1,1,"identify most benign events, yet sophisticated malicious traces still evade detection"
+V4-0316,xai,1,0,0,
+V4-0316,mn,1,1,1,"uniform precision, recall, and F1-scores across all classes"
+V4-0318,xai,1,0,0,
+V4-0326,ext,0,1,1,the learned representations are further generalized to the target system without any target labels
+V4-0326,drift,0,1,1,unsupervised domain adaptation to perform adversarial training between the source and target domains
+V4-0327,drift,0,1,1,enforcing a quicker and easier response to emergent threat alerts
+V4-0332,mn,0,1,1,"99.5% of denial-of-service attacks, 98.6% of SQL injections, and 97.8% of phishing attempts"
+V4-0338,art,1,1,1,Project code is publicly available at: https://github.com/AA-cityu/FedLAD.
+V4-0341,xai,0,1,1,step-by-step explanations linking the natural language description of a detection rule
+V4-0351,xai,1,1,1,generates human-readable analyses and device specific countermeasures
+V4-0352,drift,0,1,1,dynamically adapt security postures in response to network changes
+V4-0354,xai,1,0,0,
+V4-0357,drift,0,1,1,can be impacted by noise and changes within the software systems
+V4-0358,xai,1,1,1,the system engages the use of visualizations for facilitating better interpretation
+V4-0360,xai,1,0,0,
+V4-0362,ext,0,1,1,adapt from mature systems with abundant labeled data to new systems with limited labeled logs
+V4-0372,xai,1,1,1,z-score statistical analysis allows dynamic threshold adjustment and explainable confidence estimates
+V4-0372,ext,0,1,1,Real-world deployment testing across three operation environments
+V4-0372,drift,0,1,1,Prolonged monitoring for 18 months demonstrates sustained detection effectiveness with minimal performance degradation
+V4-0376,mn,0,1,0,identified cyber threats with a detection rate of 98.3%
+V4-0376,drift,0,1,1,continuously learning from device interactions and evolving threat patterns
+V4-0380,art,1,1,1,Code for this project is available at
+V4-0381,mn,1,1,1,We measure their performances based on some metrics like Matthews Correlation Coefficient
+V4-0384,mn,0,1,1,99% of attacked data has been allowed by the firewall
+V4-0385,drift,0,1,0,dynamically adapting firewall rules based on real-time network traffic analysis
+V4-0386,xai,1,1,1,translating WAF rules into interpretable RNNs for fine-grained confidence scoring
+V4-0393,mn,0,1,0,especially for the case of detecting zero-day exploits and advanced persistent threats
+V4-0393,drift,0,1,1,canarness new threat vectors through the continuous learning strategy
+V4-0396,xai,1,0,0,
+V4-0397,mn,0,1,1,"elevated precision, recall, and F1-scores for each class"
+V4-0399,xai,1,0,0,
+V4-0402,xai,1,0,0,
+V4-0406,xai,1,1,1,"feature-importance analysis is used to show flow duration, packet statistics, and protocol anomalies"
+V4-0419,xai,1,0,0,
+V4-0422,xai,0,1,1,automate interpretation and generate contextual diagnostics from diverse logs
+V4-0427,xai,1,1,1,generate explainable risk scores and reveal most likely threat vectors
+V4-0441,xai,1,1,1,converting structured features and importance vectors into textual templates enriched with contextual information
+V4-0445,xai,1,0,0,
+V4-0446,xai,1,1,1,"with explainable outputs, rapid inference and low false positive rates"
+V4-0447,xai,0,1,1,specific attributes on browser fingerprints that contribute most significantly to differentiating
+V4-0450,xai,1,0,0,
+V4-0452,ext,0,1,1,testing the model's generalization ability to external data
+V4-0459,xai,1,1,1,enriched with SnAP-based attri-bution to enhance analyst trust and explainability
+V4-0459,drift,1,1,1,the framework includes an entropy-based drift detection mechanism and a continual learning module
+V4-0465,mn,1,1,1,a PR-AUC of 98.1
+V4-0474,drift,0,1,1,enabling the learning and continuous adjustment of controls
+V4-0475,xai,0,1,1,The use of LLMs for both structured explanations and chain-of-thought reporting
+V4-0477,xai,0,1,1,Modification of the Berlekamp-Massey algorithm for explicable knowledge extraction by SIEM-agents
+V4-0482,xai,1,1,1,"Explainable AI methods, specifically SHAP and LIME, were integrated"
+V4-0498,xai,1,1,1,LLM-based anomaly detection with semantic explanation
+V4-0500,xai,1,1,1,SHAP analysis enhance model efficiency by determining important factors that drive attack predictions
+V4-0505,mn,0,1,1,a 94% true positive rate for high-risk use cases like unauthorized access
+V4-0506,drift,0,1,1,train itself better for future threats and keep itself updated
+V4-0508,drift,0,1,1,the number of changed log templates in the newly emerging logs exceeds a predefined proportion
+V4-0510,drift,0,1,1,leverages incremental learning to update models in real time
+V4-0512,xai,1,1,1,Local Interpretable Model-Agnostic Explanations (LIME) are incorporated
+V4-0523,xai,1,0,0,
+V4-0526,xai,1,1,1,"Local Interpretable Model-agnostic Explanations (LIME), provide justifications of the model predictions"
+V4-0527,drift,0,1,1,reinforcement learning is introduced to achieve continuous updating of security policies
+V4-0529,ext,0,1,1,"Isolation Forest achieved the highest recall (0.93 internal, 0.91 external)"
+V4-0529,art,1,0,0,
+V4-0530,drift,0,1,1,improving adaptability to evolving log formats with minimal additional training
+V4-0545,xai,1,0,0,
+V4-0550,mn,1,0,0,
+V4-0564,xai,1,1,1,"the LLM-generated explanations, mapped to the MITRE ATT&CK framework"
+V4-0570,xai,0,1,1,translate complex logs into human-understandable security insights
+V4-0585,ext,0,1,1,CroSysLog can efficiently adapt to target systems Thunderbird and Spirit
+V4-0585,drift,0,1,1,capturing the evolving nature of the logs in each system
+V4-0588,mn,1,1,1,the Matthews correlation coefficient was also used as a performance metric
+V4-0592,xai,1,0,0,
+V4-0603,drift,0,1,1,semantic features have strong adaptability to constantly evolving logs
+V4-0606,xai,0,1,1,learns probabilistic correlation rules from enterprise logs and assigns risk scores
+V4-0610,xai,1,1,1,SHAP-based feature attribution provides interpretable explanations for blocking decisions
+V4-0617,drift,1,1,1,An online drift detection module based on the ADWIN algorithm monitors the model’s performance
+V4-0634,ext,0,1,1,using only 5000 labeled log sequences from the new system
+V4-0634,art,1,1,1,The code of LogSynergy has been open-sourced at https://github.com/DDUtian/LogSynergy
+V4-0635,mn,0,1,0,the proposed semi-supervised framework reduces this recall drop
+V4-0635,temp,0,1,1,We used temporally split network flow data from the CI-CIDS2017 dataset
+V4-0635,drift,1,1,1,supervised models lose a large amount of recall when the data shift over time
+V4-0642,drift,0,1,1,LogOnline can learn the normal sequence patterns continuously as new log sequences emerge
+V4-0645,drift,0,1,1,A dynamic weight calculation module adapts to topology changes
+V4-0655,mn,1,1,1,"perfect precision, recall, and F1-Scores for the ‘allow’, ‘deny’, and ‘drop’ classes"
+V4-0668,art,1,1,1,The experimental code is available at the GitHub repository link
+V4-0674,xai,0,1,0,rule learning through itemset mining to analyze user behavior and generate system call control lists
+V4-0687,xai,0,1,0,rule learning through itemset mining to analyze user behavior and generate system call control lists
+V4-0690,mn,0,1,1,G-means scores are 91.21% and 92.09%
+V4-0692,drift,0,1,1,autonomously adjust to evolving network conditions and threats
+V4-0693,mn,1,1,1,drastically improving the minority class (malicious traffic) detection
+V4-0697,mn,0,1,1,"protocol-specific detection rates of 85.1% for ICMP floods, 82.8% for UDP floods"
+V4-0697,drift,1,1,1,a dynamic concept drift handling mechanism that enables continuous model adaptation
+V4-0703,drift,0,1,1,incremental learning techniques to adapt model weights with changing traffic patterns
+V4-0704,mn,0,1,1,"precision, recall, and F1-scores exceeding 97% in each category"
+V4-0708,art,0,1,1,This research not only provides a valuable public dataset
+V4-0711,mn,0,1,1,"high precision, recall, and F1-scores above 97 percent across all categories"
+V4-0720,xai,0,1,1,in comparison with machine learning models can be interpreted and adjected by specialist
+V4-0722,drift,0,1,1,This enables it to quickly adapt to emerging cyberattack tactics
+V4-0725,drift,0,1,0,thereby adapting to emerging threats in real-time
+V4-0732,xai,0,1,1,offers interpretation ability by presenting the classification model into a tree representation
+V4-0734,mn,0,1,1,"AUC-PR achieves 97.84%, 96.38%, and 72.09%"
+V4-0743,drift,0,1,0,investigate the impact of Non-IID data with different skew levels on FL
+V4-0751,drift,0,1,0,dynamically adapts to changing threats
+V4-0752,mn,1,1,1,"produced a better sensitivity, especially in the minority class"
+V4-0755,mn,0,1,1,"Each class achieved precision, recall, and F1-scores exceeding 97%"
+V4-0757,drift,0,1,1,adapts dynamically to emerging threats through real-time traffic analysis and continuous rule updates
+V4-0760,mn,0,1,1,a 99% F1-score on both classes
+V4-0762,xai,1,0,0,
+V4-0762,mn,0,1,1,detect zero-day attacks and found that it improved by 17.3%
+V6-0001,xai,1,1,1,captures feature interactions among log information fields selectively and dynamically for effective and interpretable
+V6-0001,drift,1,1,1,learning the environment invariant representations that can generalize across different runtime environments
+V6-0008,xai,1,1,1,Detection decisions were explained using SHAP and the most influential features were highlighted
+V6-0013,mn,0,1,1,exhibiting particularly strong recall performance for zeroday attack detection
+V6-0015,xai,1,0,0,
+V6-0015,mn,0,1,1,correctly preserving 121 of 125 genuine alerts
+V6-0017,xai,1,1,1,"reward curves, clip fraction, and action heatmaps enhance interpretability"
+V6-0018,art,1,1,1,The dataset is publicly available through the Mendeley Data repository
+V6-0020,drift,0,1,1,enables the model to adapt to changing and previously unseen adversarial threats
+V6-0021,xai,1,0,0,
+V6-0022,ext,1,1,1,Cross-dataset evaluation on UNSW-NB15 and CIC-IDS2017
+V6-0023,mn,0,1,1,11 of 15 techniques at 100%
+V6-0027,xai,0,1,1,ensuring attribution of each verdict to its evidence sources
+V6-0027,mn,0,1,1,100% precision and 98.7% recall on malicious traffic
+V6-0028,xai,1,1,1,explains decisions via SHAP and LIME
+V6-0028,ext,0,1,1,Live-fire experiments using Wazuh confirmed real-time operational readiness
+V6-0030,xai,1,1,1,A three-rule deterministic classifier achieves 99.71% accuracy
+V6-0030,mn,1,1,1,while Logistic Regression (LR) achieves Macro-F1=0.98
+V6-0030,leak,1,1,1,100% of deny sessions have zero elapsed time and zero NAT ports
+V6-0037,drift,0,1,1,learn from the new log patterns
+V6-0038,xai,1,0,0,
+V6-0039,xai,1,1,1,The XAI module produces interpretable risk scores
+V6-0040,mn,1,1,1,"97.09% Recall, 99.93% ROC-AUC, and 98.53% PR-AUC"
+V6-0041,xai,1,1,1,"SHAP-based explainability, MITRE ATT&CK mapping, and dynamic SOAR playbooks enhance threat analysis"
+V6-0043,mn,1,1,1,XGBoost reaches a macro-averaged F1 of 0.92
+V6-0043,leak,0,1,1,a sample-level split leaks temporal structure between training and test
+V6-0043,ext,0,1,0,an independently collected fourth campaign of the same testbed
+V6-0046,xai,1,1,1,SHAP-based explanations and locally deployed Llama 3.2 summaries support analyst investigation
+V6-0046,drift,0,1,0,continuously updates analyst reliability metrics and improves model performance over time
+V6-0049,mn,0,1,0,identify DDoS attacks correctly 98.84% of the time
+V6-0052,drift,0,1,1,allowing the traffic baseline to adapt continuously to changing network conditions
+V6-0053,drift,0,1,1,Our framework is better in changing traffic dynamics
+V6-0054,drift,0,1,1,feedback-driven retraining loop wherein it collects validated anomalous traffic to a centralized database
+V6-0060,xai,1,1,1,LLM-based semantic backtracking generates structured security reports
+V6-0061,xai,0,1,0,the solver produces a concrete counter-example packet that serves as both an audit record
+V6-0067,xai,1,0,0,
+V6-0068,art,0,1,0,presents and evaluates an open-source SOC framework
+V6-0069,mn,0,1,1,0.997 at the 99.5th-percentile threshold on a 9997-flow held-out attack partition
+V6-0078,drift,1,0,0,
+V6-0083,xai,1,1,1,each decision can be traced to the rules and semantic relationships that produced it
+V6-0083,ext,0,1,1,The paper further examines transferability across additional datasets
+V6-0085,art,1,0,0,
+V6-0088,xai,1,1,1,converts explainable decision logic into deployable IDS rules using generative AI
+V6-0095,ext,1,1,1,Extensive experiments across six cross-system scenarios demonstrate that BridgeLog
+V6-0095,drift,1,1,1,"extracting pure, system-invariant features to bridge the semantic gap between domains"
+V6-0098,xai,1,1,1,"Attention visualization reveals successful capture of local component interactions, regional patterns, and global cascading pathways"
+V6-0099,mn,0,1,1,Its absolute laterexploit recall is 48.27%
+V6-0099,ext,0,1,1,A separately implemented 1356831-window generator reproduces both findings without model retraining or controller retuning
+V6-0099,drift,1,1,1,Statistical drift and a matching organizational change record open a role-scoped shadow baseline
+V6-0100,xai,1,1,1,the reasoning behind its priority and assignment
+V6-0104,mn,1,0,0,
+V6-0106,mn,0,1,1,The stock proxy lifts injection recall from 25.0% to 94.5%
+V6-0106,art,0,1,1,a SOC-specific adversarial corpus we release
+V6-0108,drift,0,1,1,through continuous learning from dynamic environments
+V6-0112,mn,1,1,1,CyberFuse-CI achieves 94.7% macro-averaged F1-score under normal conditions
+V6-0112,art,0,1,1,Code and evaluation scripts are available at [7].
+V6-0114,mn,0,1,1,reports class-level F1-scores from 96.3% to 99.8%
+V6-0119,xai,1,1,1,rule extraction mechanism based on attention weights and gradient contributions
+V6-0120,drift,1,0,0,
+V6-0121,mn,0,1,0,95% for known attacks and 88% for zero-day attacks
+V6-0122,xai,0,1,1,"Groq Cloud API models generate per-incident explanations, including MITRE ATT&CK mappings"
+V6-0126,mn,0,1,0,Every attack instance in the evaluated threat model was blocked
+V6-0127,mn,0,1,0,reduces the Attack Success Rate (ASR) to 19.0%
+V6-0129,xai,1,1,1,SHAP for global feature attribution and LIME for instance-level explanations
+V6-0130,drift,1,1,1,DARLA monitors the divergence between incoming log streams and historical distributions
+V6-0134,xai,0,1,1,constrains the assistant to generate reports strictly grounded in this evidence
+V6-0134,ext,0,1,1,"improves cross-system generalization, with F1-scores above 0.93 under domain shift"
+V6-0134,drift,0,1,1,with F1-scores above 0.93 under domain shift
+V6-0135,xai,1,1,1,We provide per-instrumentation-layer feature importance analysis
+V6-0135,mn,0,1,1,correctly identifies 98.1% of benign flows
+V6-0141,drift,1,1,1,"classification and regression simulations involving mean, covariance, and mixed distributional shifts"
+V6-0144,xai,1,1,1,SHAP-based explainability provides feature-level interpretation of AI decisions
+V6-0144,mn,0,1,0,without false positives during benign operation
+V6-0146,xai,1,1,1,SHAP-based feature selection is applied to enhance feature relevance
+V6-0147,xai,1,1,1,EIRA provides interpretable risk scores for human-in-the-loop decision-making
+V6-0148,xai,1,1,1,SHAP analysis yields 92% feature-importance consistency across implementations
+V6-0150,mn,1,1,1,Logistic Regression has the best macro-F1 (0.556)
+V6-0150,drift,0,1,0,17 attack types (29% of the test attacks) never occur in training
+V6-0151,mn,0,1,1,Exact McNemar tests were significant overall and for benign records
+V6-0151,leak,0,1,1,"Synthetic Minority Over-sampling Technique was restricted to the 40,000-record training set"
+V6-0152,xai,1,1,1,"Every autonomous decision emits a traceable, human-readable explanation"
+V6-0153,xai,1,0,0,
+V6-0153,art,1,1,1,all experimental artifacts are publicly released to ensure reproducible deployment and transparent validation
+V6-0160,xai,1,1,1,"providing interpretable, MITRE-aligned threat intelligence for modern SIEM deployments"
+V6-0160,mn,0,1,1,Port Scan attacks achieving perfect 100% detection accuracy
+V6-0162,xai,1,1,1,frequent communication patterns are extracted to construct behavior models representing normal device interactions
+V6-0169,mn,1,1,1,a precision–recall area under the curve (PR-AUC) of 0.225
+V6-0170,xai,1,1,1,gives short and human-readable explanations for the network threats detected
+V6-0170,mn,0,1,1,"precision, recall, and F1-scores above 0.99 across all attack categories"
+V6-0175,art,0,1,1,Code and dataset are released under MIT License and CC BY 4.0
+V6-0176,xai,1,1,1,binary alert classification and natural-language justification
+V6-0177,mn,1,1,1,"using F1, AUROC, and AUPRC"
+V6-0178,xai,1,1,1,SHAP-based explainability was used to identify high-impact features
+V6-0178,ext,1,1,1,Cross-dataset validation demonstrated that the trained models generalize well across heterogeneous traffic profiles
+V6-0179,xai,1,1,1,"ablation studies, SHAP explainability, and edge deployment analysis"
+V6-0179,drift,1,1,1,ADWIN-based adaptive learning is used for continuous model adaptation
+V6-0181,mn,1,1,1,the most balanced performance with a Macro F1-score of 0.98
+V6-0183,xai,0,1,0,"pinpointing which specific rule(s) an adversary attempted to bypass, thereby supporting attack diagnostics"
+V6-0186,art,1,1,1,open-source semantic SIEM software called INQUISITOR
+V6-0192,xai,1,1,1,generating plain-language threat narratives suitable for diverse stakeholders
+V6-0192,mn,0,1,1,84.2% detection accuracy (96.8% on real attacks)
+V6-0193,ext,0,1,0,"Live packets are captured using Scapy, and essential features are extracted"
+V6-0195,drift,0,1,1,it uses adaptive algorithms to learn new attack behaviors without full retraining
+V6-0196,mn,0,1,1,timely privilege escalation detection falling from 78.6% (static) and 82.8% (Elasticsearch)
+V6-0196,ext,0,1,1,evaluated transfer of an offline trained policy from static detection to the Elasticsearch pipeline
+V6-0198,leak,0,1,1,fitted preprocessing and anomaly-score calibration are baseline-only
+V6-0198,temp,0,1,1,A personalized federated one-class autoencoder learns from pre-incident baseline windows
+V6-0200,xai,1,1,1,"affected asset, supporting evidence, potential root cause, confidence score, and recommended response actions"
+V6-0202,xai,1,0,0,
+V6-0206,mn,0,1,1,detection rates of 98.5 and 92.7 respectively
+V6-0207,drift,0,1,1,using reinforcement signals from detected attacks to adapt to emerging threat vectors automatically
+V6-0208,drift,1,1,1,all methods experience substantial F1-score degradation under distribution shift
+V6-0209,xai,1,1,1,support for interpretability of decisions through SHAP and LIME modules
+V6-0211,drift,0,1,1,Out-of-Distribution (OOD) failures from type-altering transformations
+V6-0214,xai,1,1,1,The Decision Tree model produced an interpretable threshold rule
+V6-0214,leak,0,1,0,the same group of WAF indicators was also used among the input features
+V6-0215,art,1,1,1,"a machine learning-based, open-source framework designed for real-time detection"
+V6-0220,ext,0,1,1,MeCoLog consistently outperforms state-of-the-art baselines under few-shot cross-system settings
+V6-0220,drift,0,1,1,This method aligns normal behaviors across different systems while strictly isolating anomalies.
+V6-0222,xai,1,1,1,A Streamlit analyst interface with SHAP-based explanations was implemented to support triage
+V6-0222,art,1,0,0,
+V6-0223,xai,1,1,1,"The MCP explainer transforms those machine-learning outputs into structured, analyst-ready narratives"
+V6-0223,art,1,0,0,
+V6-0224,xai,1,1,1,detects suspicious deviations using explainable rule-based and statistical techniques
+V6-0231,mn,1,1,1,with a post-reduction macro F1-score of 97%
+V6-0233,mn,0,1,1,improving the detection accuracy of the minority reset-both class
+V6-0234,xai,1,0,0,
+V6-0247,xai,1,1,1,XGBoost is used to train the proposed model and evaluate feature importance
+V6-0248,xai,1,1,1,SHAP attribution has explained XGBoost predictions
+V6-0249,art,1,0,0,
+V6-0250,xai,0,1,0,It correlates abnormalities that were detected with the MITRE ATT&CK knowledge base
+V6-0253,xai,1,0,0,
+V6-0257,drift,0,1,0,Generalization to unseen attack types is limited (average performance drop of 65.8%
+V6-0259,drift,0,1,1,dynamically identifies the most discriminative traffic characteristics under evolving attacks
+V6-0260,xai,0,1,1,permutation-feature-importance to explain why measured accuracy exceeds 99.9% for several models
+V6-0260,mn,0,1,1,per-attack-category recall to expose class-level weaknesses hidden by aggregate accuracy
+V6-0260,leak,1,1,1,re-running the identical pipeline with a leaky (fit-before-split) preprocessing order
+V6-0262,xai,0,1,1,thereby endowing machine-generated anomalies with human-understandable attack intent
+V6-0264,mn,0,1,0,adaptively block unknown Slowloris attacks within 10 minutes
+V6-0264,drift,0,1,1,It can adaptively block unknown Slowloris attacks within 10 minutes
+V6-0265,mn,1,1,1,"this method achieves 97.84% Accuracy, 97.41% Macro-F1 and 98.62% AUC"
+V6-0266,mn,0,1,0,RiskCast anticipates 83% of these events prior to peak escalation
+V6-0266,drift,0,1,1,a long-horizon recurrent encoder for slow behavioral drift
+V6-0271,mn,0,1,1,(F1 0.9297) for incident-leading behaviour and 0.9995 (F1 0.9987) for early weak signals
+V6-0271,leak,0,1,1,"a strict per-scenario split, based on two attack scenarios never observed during training"
+V6-0272,art,1,1,1,"SecureNet DFIR, an AI-supported, open-source DFIR system"
+V6-0273,xai,1,1,1,provides a simple English rationale behind the classification
+V6-0277,mn,0,1,1,"strong recall for critical attack categories including DDoS, botnet, and brute force attacks"
+V6-0283,xai,0,1,0,distinct agents propose and verify investigation traces against raw evidence
+V6-0292,ext,0,1,1,evaluated on both NSL-KDD test set and a curated enterprise dataset of network requests
+V6-0295,xai,1,0,0,
+V6-0296,xai,1,0,0,
+V6-0296,mn,0,1,0,approximately 1% false positives on benign devices
+V6-0296,leak,1,1,1,"feature-leakage ablation, multiple seed runs, temporal holdouts"
+V6-0296,temp,1,1,1,"multiple seed runs, temporal holdouts, and clean-device testing-suggest"
+V6-0296,art,1,0,0,

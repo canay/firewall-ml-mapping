@@ -1,0 +1,78 @@
+{
+ "codes": [
+  {
+   "id": "V4-0030",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "O"
+   ],
+   "data_name": "KISTI Nurion supercomputer firewall event logs, 2018-2021, human-error policy labels",
+   "models": "Feed-forward NN, J48 decision tree, KNN, SVM, logistic regression, NB, OneR",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "adding firewall rule policy data, we created training datasets in equal proportions"
+   },
+   "note": "Label is human-error versus correct DROP policy, from PASS-DROP-PASS patterns; accuracy reported as 'F1-score average accuracy'; times cover log parsing and extraction only."
+  },
+  {
+   "id": "V4-0047",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Check Point firewall logs, electricity operator, with injected Nmap and pentest anomalies",
+   "models": "ECOD anomaly scores with POT, ECDF, k-sigma, MAD, other thresholds",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "dist": "about 99.95% of the scores come from normal data and 0.05% of",
+    "mn": "Both methods yielded an average MCC value of about 0.6",
+    "code": "the scripts used to test these methods are publicly available in a GitHub repository"
+   },
+   "note": "Compares threshold selection methods on one detector (ECOD); 70:30 split only in scenario two, randomness not stated; scenario one fits and scores the same data."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "codes": [
+  {
+   "id": "V6-0123",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Simulated pfSense filter logs from a VMware testbed with Kali attacks",
+   "models": "Isolation Forest, DBSCAN",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "AUC-PR of 1.000 is a key metric showing the effectiveness of the model"
+   },
+   "note": "F1 reported inconsistently (0.997 in text, 0.957 in table); trained on normal baseline logs, tested on mixed traffic; no ground-truth class counts."
+  },
+  {
+   "id": "V6-0141",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "G"
+   ],
+   "data_name": "Simulated multivariate normal data for classification and regression",
+   "models": "ELS-SVDD, ESVDD on neural network embeddings; Deep SVDD, OC-NN, Isolation Forest",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "drift": "classification and regression simulations involving mean, covariance, and mixed distributional shifts"
+   },
+   "note": "Text cut within the simulation results; no firewall content visible; metric is Type II error; drift is simulated distribution shift."
+  },
+  {
+   "id": "V6-0162",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Tobacco plant firewall logs, plus 500 injected simulated anomalies",
+   "models": "Apriori association rule mining with sequence rules, rule matcher",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.4,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "1,000 normal firewall log entries collected from the plant",
+    "xai": "the matched rule is highlighted in red in the upper-left table",
+    "split": "we construct a test stream based on real plant logs from June 3, 2025"
+   },
+   "note": "Mined rules are themselves the model; prototype tested on collected plant logs, no operational deployment results."
+  },
+  {
+   "id": "V6-0163",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "BCCC-cPacket-Cloud-DDoS-2024; Urban IoT DDoS emulation",
+   "models": "C-LLM-FW (contrastive encoder plus distilled LLM encoder), DoLLM, XGBoost",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "mn": "Detection metrics are Precision, Recall, F1, ROC-AUC and Matthews Correlation Coefficient (MCC)"
+   },
+   "note": "Best F1 93.5%, no accuracy; per-attack-family F1 only in a figure; primary dataset public, IoT emulation data not stated as shared."
+  }
+ ]
+}

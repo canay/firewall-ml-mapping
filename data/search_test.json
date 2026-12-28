@@ -1,0 +1,61 @@
+{
+ "citing": 96,
+ "found": 31,
+ "indexed_relevant": 34,
+ "missed": [
+  [
+   "W4283687502",
+   "Detecting network applications using firewall logs"
+  ],
+  [
+   "W4388405219",
+   "Effective Classification for Logs of Routers Based on MLP Neural Networks"
+  ],
+  [
+   "W4416923780",
+   "Intelligent Log Message Generation: Enhancing System Monitoring with Transformer-Based Models"
+  ]
+ ],
+ "not_indexed": 8,
+ "sensitivity": 91.2,
+ "interval": [
+  77.0,
+  97.0
+ ],
+ "missed_firewall_log": 1,
+ "further_versions": 2,
+ "off_topic_or_ineligible": 52,
+ "found_records": [
+  "V4-0002",
+  "V4-0009",
+  "V4-0010",
+  "V4-0028",
+  "V4-0030",
+  "V4-0082",
+  "V4-0236",
+  "V4-0254",
+  "V4-0290",
+  "V4-0315",
+  "V4-0329",
+  "V4-0396",
+  "V4-0399",
+  "V4-0424",
+  "V4-0450",
+  "V4-0452",
+  "V4-0467",
+  "V4-0469",
+  "V4-0483",
+  "V4-0532",
+  "V4-0536",
+  "V4-0538",
+  "V4-0553",
+  "V4-0588",
+  "V4-0609",
+  "V4-0655",
+  "V4-0701",
+  "V4-0725",
+  "V4-0732",
+  "V4-0738",
+  "V6-0233"
+ ]
+}

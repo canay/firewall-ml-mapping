@@ -1,0 +1,58 @@
+{
+ "V6-0141": {
+  "set": {
+   "fw": "T"
+  },
+  "reason": "Check of the target variable: an action network only supplies embeddings; the evaluated task is one-class detection of change."
+ },
+ "V4-0609": {
+  "set": {
+   "acc_best": [
+    99.86
+   ],
+   "models": [
+    "Random forest",
+    "Random forest"
+   ]
+  },
+  "reason": "99.98 percent belongs to a decision tree after the four actions were merged into two classes; best four-class accuracy is 99.86 percent."
+ },
+ "V4-0483": {
+  "set": {
+   "acc_best": [
+    98.29
+   ]
+  },
+  "reason": "Test results and comparison table give 98.29 percent; 99.29 percent appears only in the conclusion."
+ },
+ "V6-0027": {
+  "set": {
+   "leak": false
+  },
+  "reason": "The paper only names a possible source-selection bias as a limitation; no check is made."
+ },
+ "V6-0214": {
+  "set": {
+   "leak": false
+  },
+  "reason": "The paper only states that the label is derived from input features; nothing is checked or removed."
+ },
+ "V4-0725": {
+  "set": {
+   "data_none": false
+  },
+  "reason": "The data sources are named (ISRO IISF data set and KDD Cup 1999)."
+ },
+ "V4-0384": {
+  "set": {
+   "acc_best": [
+    99.86
+   ],
+   "models": [
+    "Bagging",
+    "Bagging"
+   ]
+  },
+  "reason": "The highest accuracy, 0.9986, belongs to the bagging model; the maximum decision tree, which the authors prefer, reaches 0.9984. Read from the page images because the text layer is damaged."
+ }
+}

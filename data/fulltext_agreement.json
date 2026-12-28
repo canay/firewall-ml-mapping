@@ -1,0 +1,184 @@
+{
+ "role": {
+  "n": 112,
+  "agree": 0.982,
+  "kappa": 0.79,
+  "pos_G": 0,
+  "pos_C": 0
+ },
+ "fw": {
+  "n": 112,
+  "agree": 0.955,
+  "kappa": 0.94,
+  "pos_G": 0,
+  "pos_C": 0
+ },
+ "data_uci": {
+  "n": 112,
+  "agree": 0.991,
+  "kappa": 0.97,
+  "pos_G": 24,
+  "pos_C": 25
+ },
+ "data_own": {
+  "n": 112,
+  "agree": 0.946,
+  "kappa": 0.85,
+  "pos_G": 29,
+  "pos_C": 25
+ },
+ "data_bench": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.94,
+  "pos_G": 34,
+  "pos_C": 31
+ },
+ "data_gen": {
+  "n": 112,
+  "agree": 0.938,
+  "kappa": 0.87,
+  "pos_G": 47,
+  "pos_C": 40
+ },
+ "data_none": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.87,
+  "pos_G": 14,
+  "pos_C": 13
+ },
+ "dist": {
+  "n": 112,
+  "agree": 0.964,
+  "kappa": 0.93,
+  "pos_G": 53,
+  "pos_C": 49
+ },
+ "acc": {
+  "n": 112,
+  "agree": 0.982,
+  "kappa": 0.96,
+  "pos_G": 79,
+  "pos_C": 79
+ },
+ "mn_sum": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.91,
+  "pos_G": 22,
+  "pos_C": 19
+ },
+ "mn_class": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.92,
+  "pos_G": 23,
+  "pos_C": 26
+ },
+ "cm": {
+  "n": 112,
+  "agree": 0.866,
+  "kappa": 0.7,
+  "pos_G": 29,
+  "pos_C": 44
+ },
+ "imb": {
+  "n": 112,
+  "agree": 0.991,
+  "kappa": 0.98,
+  "pos_G": 32,
+  "pos_C": 31
+ },
+ "xai": {
+  "n": 112,
+  "agree": 0.929,
+  "kappa": 0.56,
+  "pos_G": 13,
+  "pos_C": 7
+ },
+ "xai_rank": {
+  "n": 112,
+  "agree": 0.857,
+  "kappa": 0.71,
+  "pos_G": 54,
+  "pos_C": 40
+ },
+ "xai_use": {
+  "n": 112,
+  "agree": 1.0,
+  "kappa": null,
+  "pos_G": 0,
+  "pos_C": 0
+ },
+ "split_time": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.79,
+  "pos_G": 9,
+  "pos_C": 6
+ },
+ "split_ext": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.65,
+  "pos_G": 6,
+  "pos_C": 3
+ },
+ "split_none": {
+  "n": 112,
+  "agree": 0.768,
+  "kappa": 0.54,
+  "pos_G": 56,
+  "pos_C": 38
+ },
+ "leak": {
+  "n": 112,
+  "agree": 0.955,
+  "kappa": 0.82,
+  "pos_G": 18,
+  "pos_C": 15
+ },
+ "drift": {
+  "n": 112,
+  "agree": 0.92,
+  "kappa": 0.49,
+  "pos_G": 14,
+  "pos_C": 5
+ },
+ "lat": {
+  "n": 112,
+  "agree": 0.973,
+  "kappa": 0.95,
+  "pos_G": 52,
+  "pos_C": 53
+ },
+ "dep": {
+  "n": 112,
+  "agree": 0.982,
+  "kappa": 0.88,
+  "pos_G": 10,
+  "pos_C": 8
+ },
+ "code": {
+  "n": 112,
+  "agree": 0.982,
+  "kappa": 0.85,
+  "pos_G": 6,
+  "pos_C": 8
+ },
+ "data_open": {
+  "n": 112,
+  "agree": 0.902,
+  "kappa": 0.8,
+  "pos_G": 46,
+  "pos_C": 57
+ },
+ "lim": {
+  "n": 112,
+  "agree": 0.848,
+  "kappa": 0.7,
+  "pos_G": 71,
+  "pos_C": 54
+ }
+}

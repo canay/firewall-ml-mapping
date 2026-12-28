@@ -1,0 +1,130 @@
+{
+ "codes": [
+  {
+   "id": "V4-0352",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "GNS3 simulated LAN with virtual pfSense firewall",
+   "models": "GPT-4 Turbo",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "drift": "The change was detected in the data collection phase."
+   },
+   "note": "Qualitative proof of concept demonstrates rule generation following a network service change. No numerical success rate is reported."
+  },
+  {
+   "id": "V4-0355",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Customer firewall connection logs collected through SIEM platforms",
+   "models": "Autoencoder, Z-score outlier detection",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "The 99% normal share describes typical real data. The experimental subset distribution is unspecified. The autoencoder learns exclusively from normal connections."
+  },
+  {
+   "id": "V4-0363",
+   "role": "C",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "Server, firewall, network traffic and authentication logs of unspecified provenance",
+   "models": "Decision tree, AdaBoost",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Proposed multisource unauthorized access detector. The performance matrix caption appears without results in the supplied text."
+  },
+  {
+   "id": "V4-0369",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, 65,532 instances",
+   "models": "Random forest, KNN, decision tree, SVM, logistic regression",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Action Count allow 37,640 deny 14,987 drop 12,851 reset-both 54"
+   },
+   "note": "Results report precision, recall, F1 and AUC. The 90% accuracy figure is an objective. Duplicate removal is described as data quality preprocessing."
+  }
+ ]
+}

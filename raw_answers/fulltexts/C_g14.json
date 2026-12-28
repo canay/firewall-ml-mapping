@@ -1,0 +1,76 @@
+{
+ "codes": [
+  {
+   "id": "V6-0141",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "G",
+    "X"
+   ],
+   "data_name": "Internet Firewall Data (UCI), ELEC2, SINE1, simulated Gaussian data",
+   "models": "ELS-SVDD, ESVDD on neural network embeddings; KDEOS, LOF, Deep SVDD, Isolation Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "equally divided between Class 1 and Class 2, with n1 = n2 = 40",
+    "split": "3836 observations before the test day are used as the training window",
+    "drift": "controlled concept drift was introduced into the real Firewall data"
+   },
+   "note": "Drift monitoring by Type II error; firewall data is one demonstration. Class counts and accuracy (90.66) concern simulated data only; T split is ELEC2, SINE1."
+  },
+  {
+   "id": "V6-0205",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "600 replayed ATT&CK lifecycles; testbed firewall, IDS, NDR, EDR logs",
+   "models": "Gemma 3-4B with LoRA, AttackGPT-8B, Llama 3-8B, Bi-LSTM, LCS, AttackBERT",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 64.76,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "among 58,157 telemetry windows, only 3,512 (about 6%) correspond to",
+    "leak": "the lifecycle alignment and prediction tasks cannot be solved by memorizing public ART materials",
+    "code": "The implementation of LANCE is publicly available as open-source code on GitHub"
+   },
+   "note": "Firewall is one of four alert sources, with ablation. acc_best is top-1 alert correlation; top-5 reaches 83.15. Holdout 450/150 lifecycles, randomness not stated."
+  }
+ ]
+}

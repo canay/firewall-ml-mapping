@@ -1,0 +1,82 @@
+{
+ "codes": [
+  {
+   "id": "V4-0107",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "IW-IB-5GNET, emulated B5G network, 10% subset (7708 real rows)",
+   "models": "Random Forest, XGBoost, SVM, KNN; CopulaGAN for augmentation",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.1,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "OVS represents the 90% of the rows while TC and iptables 6%",
+    "mn": "correctly predict 99% of OVS instances and 98% of TC"
+   },
+   "note": "Predicts optimal datapath technology per rule. Averages are unweighted class means but never named macro; K rests on per-class recall from confusion matrix."
+  },
+  {
+   "id": "V4-0254",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Fortinet FortiGuard firewall log sample, 380,837 lines, Bhuvan hackathon link",
+   "models": "Isolation Forest (detection); Voting of RF, XGBoost, LightGBM (threat levels)",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 95.83,
+   "mn": [
+    "M",
+    "P",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "5 level 3 threats, 10576 level 2 threats and 6500 level 1 threats",
+    "mn": "performance for each distinct label",
+    "xai": "we generated a SHapley Additive exPlanations (SHAP) graph",
+    "code": "2GitHub Repo Link: https://github.com/asengupta07/Network-Traffic- Anomaly-Detection"
+   },
+   "note": "Accuracy is for anomaly detection; threat-level voting reaches 99.98. Labels derive from crscore, service, proto, which stay as inputs. PR-AUC only as curves."
+  }
+ ]
+}

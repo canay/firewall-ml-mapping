@@ -1,0 +1,75 @@
+{
+ "codes": [
+  {
+   "id": "V4-0734",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O",
+    "B"
+   ],
+   "data_name": "School-Firewall (university firewall logs, own), NSL-KDD, CICIDS2017",
+   "models": "FedParallel (federated LSTM + Parallel Transformer); VTT, 1DCNN-BiLSTM, GRU-BWFA",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Normal Traffic 555640 59.9000% Deny tcp src cernet 295636 31.8297%",
+    "mn": "the area under the precision-recall curve",
+    "dep": "blocking of malicious traffic at the firewall, significantly improving detection accuracy to 93%"
+   },
+   "note": "Firewall anomaly class equals the Deny categories, but framed as anomaly detection (fw could be T). Accuracy 93 is only a deployment claim; benchmarks use AUC."
+  },
+  {
+   "id": "V4-0740",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (training and testing sets combined, 257,673 records)",
+   "models": "Decision Tree, SVM, Logistic Regression; Dragonfly and Bat feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "MCC is named in the workflow figure but no value is reported. Imbalance appears only in general metric remarks. No real firewall data."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "answers": [
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation output, feature importance, or feature ranking is computed or shown."
+  },
+  {
+   "item": "split_time",
+   "quote": "learn the features of normal connection behavior based on past known normal reports",
+   "value": "Y",
+   "why": "Models train on past 30 days and past normal reports before analyzing latest data."
+  },
+  {
+   "item": "split_none",
+   "quote": "The analysis period is one day, and data from the previous 30 days",
+   "value": "N",
+   "why": "Time order is given: models use past 30 days and past normal reports."
+  },
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Only unmeasured claims of threshold adaptation and feedback appear; no temporal change is measured."
+  },
+  {
+   "item": "lim",
+   "quote": "",
+   "value": "N",
+   "why": "Only generic future work appears; no limits of their evaluation or data are stated."
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "codes": [
+  {
+   "id": "V4-0284",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "Self-captured PCAP traffic (tcpdump) and Cisco Packet Tracer simulated topology",
+   "models": "DeepSeek-R1, GPT-4, GPT-2 (prompted LLMs)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 92,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Rule accuracy is reported without a definition, ground truth, or test-set size; output weaknesses are stated, limits of the evaluation are not."
+  },
+  {
+   "id": "V4-0290",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data",
+   "models": "CART, Random Forest, C4.5 with Information Gain feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.8611,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Only accuracy and kappa are reported; precision, recall, and F1 are named but no values are given."
+  },
+  {
+   "id": "V4-0299",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "Random Forest, Decision Tree, XGBoost",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 95.92,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Low 0.98 0.96 0.97 6600 Medium 0.97 0.92 0.94 6600",
+    "mn": "values of 0.98 for Low, 0.99 for Medium, and 0.91 for High",
+    "xai": "Understanding these global feature importances enhances model interpretability"
+   },
+   "note": "Firewall not studied. Class counts are test support only (6600 each). Explanation is global feature importance only."
+  },
+  {
+   "id": "V4-0313",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "AWS WAF, GuardDuty, SOC alert logs; AbuseIPDB, SANS ISC feeds",
+   "models": "Random Forest, XGBoost, SVM, Logistic Regression, KNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.04,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "The last distribution of classes is 38,446 benign samples (85%) and 6,785",
+    "mn": "Attackers, however, attain F1-Scores of approximately 0.98.",
+    "leak": "not close scores of perfections that would show data leakage"
+   },
+   "note": "Text is cut in the data, results, and discussion sections; negative codes for latency, confusion matrix, and limits may reflect the cuts."
+  }
+ ]
+}

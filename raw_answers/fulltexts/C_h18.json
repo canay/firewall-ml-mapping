@@ -1,0 +1,69 @@
+{
+ "codes": [
+  {
+   "id": "V4-0765",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X"
+   ],
+   "data_name": "SDN DDoS traffic dataset from leadingindia.ai, 22 features",
+   "models": "Stacked deep autoencoder (SAE) with softmax classifier",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.75,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Abstract gives 99.75% accuracy, conclusion 98.75%. Task is attack versus benign SDN traffic; firewall role is only loosely described. Duplicates removed without validity reason."
+  },
+  {
+   "id": "V6-0017",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "UNSW-NB15 expanded to 200000 samples; custom OpenAI Gym simulation",
+   "models": "PPO reinforcement learning (MLP policy); Q-learning, DQN, A2C",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "adjusted to approximately 1:1 (Attacks: 100917; Normal: 99083)"
+   },
+   "note": "Rule ordering by RL; latency and throughput come from simulation. Interpretability claim rests on training curves and action-frequency heatmap, not an explanation method."
+  }
+ ]
+}

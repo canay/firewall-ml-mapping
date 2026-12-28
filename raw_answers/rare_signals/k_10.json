@@ -1,0 +1,453 @@
+{
+ "reads": [
+  {
+   "id": "V4-0698",
+   "type": "C",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0047",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "boxplots of the Matthews correlation coefficient for nine datasets"
+   }
+  },
+  {
+   "id": "V6-0036",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0274",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0419",
+   "type": "S",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0064",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "Y",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "mn": "doing better than other systems, especially with less common attack types",
+    "drift": "automatic learning of threat traits as they change"
+   }
+  },
+  {
+   "id": "V6-0291",
+   "type": "S",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0228",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0176",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "binary alert classification and natural-language justification"
+   }
+  },
+  {
+   "id": "V6-0122",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "Groq Cloud API models generate per-incident explanations, including MITRE ATT&CK mappings"
+   }
+  },
+  {
+   "id": "V4-0486",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0661",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0743",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "Y",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "investigate the impact of Non-IID data with different skew levels on FL"
+   }
+  },
+  {
+   "id": "V4-0570",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "translate complex logs into human-understandable security insights"
+   }
+  },
+  {
+   "id": "V4-0381",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "We measure their performances based on some metrics like Matthews Correlation Coefficient"
+   }
+  },
+  {
+   "id": "V6-0212",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0444",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0049",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "Y",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "mn": "identify DDoS attacks correctly 98.84% of the time"
+   }
+  },
+  {
+   "id": "V4-0254",
+   "type": "C",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0041",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "SHAP-based explainability, MITRE ATT&CK mapping, and dynamic SOAR playbooks enhance threat analysis"
+   }
+  },
+  {
+   "id": "V4-0506",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "train itself better for future threats and keep itself updated"
+   }
+  },
+  {
+   "id": "V4-0106",
+   "type": "E",
+   "sec": "Y",
+   "xai": "Y",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "xai": "the model's logic is used to gain rules to be included in Suricata signatures"
+   }
+  },
+  {
+   "id": "V4-0003",
+   "type": "C",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0272",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0292",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "Y",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "ext": "evaluated on both NSL-KDD test set and a curated enterprise dataset of network requests"
+   }
+  },
+  {
+   "id": "V4-0155",
+   "type": "E",
+   "sec": "N",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0191",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "Y",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {
+    "temp": "which serves as a baseline to classify future scores"
+   }
+  },
+  {
+   "id": "V4-0066",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0641",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V6-0195",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "it uses adaptive algorithms to learn new attack behaviors without full retraining"
+   }
+  }
+ ]
+}

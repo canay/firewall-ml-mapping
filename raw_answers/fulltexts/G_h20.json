@@ -1,0 +1,42 @@
+{
+ "codes": [
+  {
+   "id": "V6-0062",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G",
+    "O"
+   ],
+   "data_name": "CICIDS-2017/2018, CloudTrafficGen synthetic traffic, organizational hybrid-cloud pilot",
+   "models": "Federated LSTM, Isolation Forest, random forest, CNN, Transformer, GAN",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "X"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "split": "the framework identified 3 attack vectors that were not found in the training data",
+    "drift": "MLAF dynamically adjusts its threshold upwards during periods of high volume traffic",
+    "dep": "we ran a pilot deployment on a hybrid cloud system"
+   },
+   "note": "The limitations describe simulation-only evaluation despite reported production pilot results. The main 94.7% metric is detection rate, not classification accuracy."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "codes": [
+  {
+   "id": "V4-0315",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data (Ertam, Firat University), 65,532 instances, 11 features",
+   "models": "Random Forest, KNN, Decision Tree (J48), Naive Bayes, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 84.09,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Allow 37640 Deny 14987 Values Drop 12851 Reset -both 54"
+   },
+   "note": "Best accuracy is before attack; under poisoning and evasion RF gives 81.82 and 75.00. Undersampled data size not stated."
+  },
+  {
+   "id": "V4-0355",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Customer firewall logs from the company's SOC/SIEM platform (172 customers)",
+   "models": "Autoencoder, Z-score outlier detection",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dep": "we issued a warning notification to a specific agency based on an abnormal number"
+   },
+   "note": "Results are only reconstruction-loss histograms for three real cases and qualitative claims; no detection metrics. Deployment evidence is anecdotal."
+  }
+ ]
+}

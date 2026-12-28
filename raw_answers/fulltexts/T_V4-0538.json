@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "The processed data was split into 3:1 for training and testing.",
+   "value": "N",
+   "why": "Section IV explicitly specifies a 3:1 training and testing split ratio."
+  }
+ ]
+}

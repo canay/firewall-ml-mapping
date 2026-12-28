@@ -1,0 +1,80 @@
+{
+ "codes": [
+  {
+   "id": "V6-0104",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "UTEQ Hillstone Networks firewall logs, 1182 records, three classes",
+   "models": "SVM-RBF, SVM-Polynomial, KNN, Decision Tree",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 73.8,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "Normal 74.3% (878 instances), Botnet_Activity 16.4% (194 instances), and Other_Malware 9.3% (110 instances)",
+    "mn": "Table 2 reports per-class Precision, Recall, and F1-score for all four classifiers",
+    "leak": "Feature selection was performed exclusively on the training set to prevent information leakage",
+    "code": "File S1: Python 3.14 source code (KNN, Decision Tree, and SVM-Polynomial classifiers"
+   },
+   "note": "Macro averages appear only as Table 2 cells; permutation importance is a global ranking only; lat rests on a rough training time (2-3 minutes)."
+  },
+  {
+   "id": "V6-0162",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Tobacco plant CPS firewall logs plus 500 injected anomalies",
+   "models": "Apriori association rules, PrefixSpan sequence rules",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.4,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "1,000 normal firewall log entries collected from the plant, (ii) 500 real anomalous entries",
+    "xai": "This rule indicates that such ICMP communication patterns are almost always benign",
+    "split": "we construct a test stream based on real plant logs from June 3, 2025"
+   },
+   "note": "Rule mining, interpretable by design; rules mined on May 30 logs, tested on June 3 logs; prototype tested on a constructed stream, no deployment results."
+  }
+ ]
+}

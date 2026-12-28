@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_ext",
+   "quote": "replayed the dataset of each organization on our system with the corresponding models",
+   "value": "N",
+   "why": "Each enterprise trains and tests its own model; lab testbed only synthesizes attacks."
+  }
+ ]
+}

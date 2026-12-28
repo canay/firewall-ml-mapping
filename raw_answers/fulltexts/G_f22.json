@@ -1,0 +1,151 @@
+{
+ "codes": [
+  {
+   "id": "V6-0018",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Institutional FortiGate firewall logs collected February–August 2025",
+   "models": "EFMS-KMeans, CNN-GRU",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "201,090 instances corresponding to anomalous traffic, representing 63.75% and 36.25%",
+    "leak": "Class balancing was subsequently performed exclusively on the training partition"
+   },
+   "note": "Dataset validation uses behavioral pseudo-labels without verified attacks. CNN-GRU predictive performance is absent from the supplied text."
+  },
+  {
+   "id": "V6-0027",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "600 real firewall logs labeled using URLhaus and legitimate infrastructure",
+   "models": "SPECTRAX AI multi-agent LLM ensemble with weighted threat intelligence",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 93.2,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "600 real firewall log entries: 300 malicious and 300 clean",
+    "mn": "Both classes achieved 100% precision: no clean log was classified as malicious",
+    "leak": "potential source-selection bias because URLhaus was used both to select malicious samples"
+   },
+   "note": "Reported accuracy equals definitive verdict coverage. URLhaus informed both malicious sample selection and inference. Generated rationales are described but no example is shown."
+  },
+  {
+   "id": "V6-0030",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall dataset, reduced to three action classes",
+   "models": "Random Forest, logistic regression, Isolation Forest, Local Outlier Factor",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "allow = 37,640 (57.4%), deny = 14,987 (22.9%), drop = 12,851 (19.6%)",
+    "mn": "RF achieves perfect Macro-F1 = 1.00",
+    "xai": "confirming port-445\ndrives drop classification rather than behavioral content",
+    "leak": "Its sole purpose is to quantify label leakage"
+   },
+   "note": "Perfect accuracy concerns three-class action prediction after removing reset-both. The separate allow-only anomaly analysis lacks verified intrusion labels."
+  },
+  {
+   "id": "V6-0053",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G",
+    "B"
+   ],
+   "data_name": "FirewallEnv simulated traffic and mapped CICIDS-2017 data",
+   "models": "DQN-Shield, genetic algorithm, particle swarm optimization, simulated annealing",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "Flash Crowd 0.95 0.93 0.94 Unauthorized Access 0.94 0.91 0.92 Macro Avg. 0.96 0.94",
+    "drift": "faster adaptation to dynamic traffic changes, and stable optimization performance"
+   },
+   "note": "Primary task is firewall rule ordering. Traffic classification metrics are also reported, alongside measured adaptation time under changing traffic."
+  }
+ ]
+}

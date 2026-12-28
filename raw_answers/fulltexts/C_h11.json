@@ -1,0 +1,68 @@
+{
+ "codes": [
+  {
+   "id": "V4-0483",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall log data set, 65532 instances, 11 features",
+   "models": "TPSO-DNN (PSO feature selection with Naive Bayes wrapper), DNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.29,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Allow 37640 Explicitly allows traffic that matches the rule to pass"
+   },
+   "note": "Conclusion states 99.29% accuracy, but results text and tables give 98.29%. Precision, recall and F1 averaging unspecified."
+  },
+  {
+   "id": "V4-0538",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI firewall log data, Firat University, 65532 instances",
+   "models": "Stacking ensemble (random forest meta), decision tree, KNN, voting, SVM, LR, SGD",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Holdout 3:1, randomization not stated. Averaging of precision 91%, recall 82%, F-score 85% unspecified. Feature selection method not described."
+  }
+ ]
+}

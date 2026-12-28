@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_gen",
+   "quote": "",
+   "value": "N",
+   "why": "Only Kaggle URL data are used; the simulated LAN is a test environment."
+  },
+  {
+   "item": "cm",
+   "quote": "The confusion matrix shows the distribution of the test data predictions",
+   "value": "Y",
+   "why": "Fig. 3 and Results present the confusion matrix of their model's test predictions."
+  },
+  {
+   "item": "split_none",
+   "quote": "Splitting the dataset into 70% training and 30% testing subsets",
+   "value": "N",
+   "why": "The paper explicitly reports a 70% training and 30% testing split ratio."
+  }
+ ]
+}

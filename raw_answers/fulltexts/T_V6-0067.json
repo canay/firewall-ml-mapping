@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "Only tree feature importance is shown; no XAI explanation method is applied."
+  }
+ ]
+}

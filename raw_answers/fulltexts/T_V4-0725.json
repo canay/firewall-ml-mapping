@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "Only manual column exclusion is described; no explanation, feature importance, or ranking is shown."
+  }
+ ]
+}

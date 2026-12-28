@@ -1,0 +1,145 @@
+{
+ "codes": [
+  {
+   "id": "V4-0553",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G",
+    "?"
+   ],
+   "data_name": "KDD Cup 99, NSL-KDD, UNSW-NB15, SCAPY, Wireshark captures",
+   "models": "Random Forest–XGBoost ensemble, Isolation Forest, Random Forest, XGBoost",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.7,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "split": "also evaluated using real- time data captured with the Wireshark tool"
+   },
+   "note": "The highest accuracy belongs to RF plus XGBoost without Isolation Forest. Resampling was evaluated but subsequently avoided."
+  },
+  {
+   "id": "V4-0579",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X"
+   ],
+   "data_name": "Freely sourced XSS payloads with author-added attributes",
+   "models": "Decision tree, Naive Bayes",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "All 4,357 payloads are reported as true positives. Results describe XSS and decision trees, while the conclusion describes SQLI and Naive Bayes."
+  },
+  {
+   "id": "V4-0588",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "?"
+   ],
+   "data_name": "Palo Alto 5020 firewall logs from reference [3], 65,428 records",
+   "models": "Simple CART, NB tree, BF tree, J48, random forest, SVM, KNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [
+    "C",
+    "P"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": [
+     "the highest average MCC values were achieved",
+     "The average PRC area value varied between 0.782 and 1"
+    ]
+   },
+   "note": "The dataset resembles Internet Firewall Data, but its reported size differs and the source is not explicitly identified. Class counts are absent from the supplied text."
+  },
+  {
+   "id": "V4-0609",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, 57,161 records after preprocessing",
+   "models": "Decision tree, random forest, KNN, Naive Bayes, deep learning",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "comprising merely 54 instances, constituting a mere 0.095% of the dataset"
+   },
+   "note": "The highest accuracy uses two consolidated action classes. Four-class decision tree accuracy was 99.85%. Deduplication was described as data preparation."
+  }
+ ]
+}

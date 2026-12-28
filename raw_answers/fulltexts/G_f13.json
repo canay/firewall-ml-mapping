@@ -1,0 +1,128 @@
+{
+ "codes": [
+  {
+   "id": "V4-0536",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall dataset",
+   "models": "Decision Tree, Naive Bayes, Logistic Regression",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.75,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "A 70/30 split is reported without specifying the sampling method."
+  },
+  {
+   "id": "V4-0538",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall dataset, Firat University",
+   "models": "Stacking ensemble, voting ensemble, Decision Tree, KNN, SVM, Logistic Regression, SGD",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "A 3:1 split is reported without specifying the sampling method."
+  },
+  {
+   "id": "V4-0543",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "Wallarm Kaggle SQL injection dataset and NSL-KDD",
+   "models": "Logistic Regression, Convolutional Neural Network",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.86,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "SQL injection cross-validation yielded 99.86% accuracy. The separate network traffic CNN achieved approximately 75%. Confusion matrix values are absent from supplied text."
+  },
+  {
+   "id": "V4-0544",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Kaggle Internet Firewall dataset",
+   "models": "Random Forest, CatBoost, Bagging, Extra Trees, voting, boosting, MLP, KNN, SVC",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.85,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "undersampled to 20,000 instances, while the minority class, \"reset-both,\" was oversampled to 500 instances."
+   },
+   "note": "Only resampled counts for two classes are explicit. Confusion matrix values are absent from supplied text. Macro averaging is specified only for ROC-AUC."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "lim",
+   "quote": "can be largely attributed to the simplicity of the dataset and its features.",
+   "value": "Y",
+   "why": "Authors attribute high metrics to dataset simplicity, noting richer data gives reliable conclusions."
+  }
+ ]
+}

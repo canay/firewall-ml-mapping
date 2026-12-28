@@ -1,0 +1,79 @@
+{
+ "codes": [
+  {
+   "id": "V4-0030",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "O"
+   ],
+   "data_name": "KISTI Nurion supercomputer firewall event logs, 2018–2021",
+   "models": "NN, J48, KNN, SVM, naïve Bayes, OneR, logistic regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "we created training datasets in equal proportions"
+   },
+   "note": "The target is human error in firewall policies. The authors call the 0.98 result F1-score average accuracy and report 97.7% validation accuracy."
+  },
+  {
+   "id": "V4-0047",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Electricity transmission operator firewall logs with injected Nmap and pentest anomalies",
+   "models": "ECOD with PR, Youden, POT, ECDF and sliding-window k-sigma thresholds",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "dist": "0.05% of the scores come from anomalous records",
+    "mn": "we chose to use the MCC metric",
+    "drift": "the idea is to update the threshold as new data arrives",
+    "code": "scripts for testing these methods are available in the public GitHub repository [105]"
+   },
+   "note": "The second scenario uses a 70:30 split without specifying allocation order. The public GitHub repository is identified by reference [105]."
+  }
+ ]
+}

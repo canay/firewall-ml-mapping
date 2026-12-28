@@ -1,0 +1,81 @@
+{
+ "codes": [
+  {
+   "id": "V4-0734",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "B"
+   ],
+   "data_name": "School-Firewall (university firewall traffic), NSL-KDD, CICIDS2017",
+   "models": "FedParallel (federated LSTM + Parallel Transformer), VTT, 1DCNN-BiLSTM, GRU-BWFA",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Detailed traffic category composition and data distribution",
+    "mn": "AUC-PR achieves 97.84%, 96.38%, and 72.09%",
+    "dep": "significantly improving detection accuracy to 93% (a 15 percentage-point increase"
+   },
+   "note": "Accuracy 93% is only a deployment claim in the conclusion; experiments report AUC-ROC and AUC-PR. Duplicates deleted as routine cleaning, no validity reason."
+  },
+  {
+   "id": "V4-0760",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic network traffic, balanced normal and malicious; live Scapy packet capture",
+   "models": "Random Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "support values of 5010 for normal traffic and 4990 for malicious traffic",
+    "mn": "precision, recall and F1-score have a macro average and weighted average of 0.99"
+   },
+   "note": "Autoencoder, Isolation Forest, SVM and clustering named without results; k-fold mentioned only for tuning; real-time tests described without numbers."
+  }
+ ]
+}

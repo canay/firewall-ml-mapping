@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0385",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evolving threats are background; dynamic firewall rules do not handle drift."
+ },
+ {
+  "id": "V4-0393",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain accuracy, precision, and recall; no qualifying metric."
+ },
+ {
+  "id": "V4-0419",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Comparative review only; uses no explanation method or explained output."
+ },
+ {
+  "id": "V4-0635",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain binary recall and benign closure; no qualifying metric."
+ },
+ {
+  "id": "V4-0674",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Itemset rule mining generates syscall ACLs, not model explanations or interpretability."
+ },
+ {
+  "id": "V4-0687",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Itemset rule mining generates syscall ACLs, not model explanations or interpretability."
+ },
+ {
+  "id": "V4-0725",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evolving malware is background; no concept drift or shift is handled."
+ },
+ {
+  "id": "V4-0743",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Handles Non-IID federated client skew, not concept drift or shift."
+ },
+ {
+  "id": "V4-0751",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Changing threats are generic background; no drift is measured or handled."
+ },
+ {
+  "id": "V4-0762",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Only discusses how SHAP and LIME can be implemented; never used."
+ },
+ {
+  "id": "V6-0043",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Fourth campaign comes from the same testbed, not another system."
+ }
+]

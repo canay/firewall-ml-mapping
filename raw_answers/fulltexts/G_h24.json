@@ -1,0 +1,76 @@
+{
+ "codes": [
+  {
+   "id": "V6-0207",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "O",
+    "G"
+   ],
+   "data_name": "CSIC 2010, ECML/PKDD 2007, production HTTP requests, synthetic traffic",
+   "models": "Fine-tuned BERT-base transformer",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 96.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "contains over 36,000 normal requests and 25,065 anomalous requests"
+   },
+   "note": ""
+  },
+  {
+   "id": "V6-0214",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "University Cloudflare Bot Management firewall logs",
+   "models": "Random Forest, Gradient Boosting, Decision Tree, SVM, KNN, Gaussian Naive Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "P"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "This procedure yields 360 benign entries (72.0%) and 140 threat entries (28.0%).",
+    "mn": "precision-recall curves with average precision scores are generated for all six classifiers.",
+    "xai": "The DT model generated a single interpretable rule (BLOCK if wafMlAttackScore > 0.20)"
+   },
+   "note": "Threat labels were constructed from WAF scores retained as inputs. Authors acknowledge circularity without performing a leakage-control experiment."
+  }
+ ]
+}

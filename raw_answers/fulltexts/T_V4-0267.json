@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "cm",
+   "quote": "display the obfuscate matrix on top of it. As shown in Figure 6",
+   "value": "Y",
+   "why": "Figure 6 shows their classifier confusion matrix, mistranslated as obfuscate matrix, reporting results."
+  }
+ ]
+}

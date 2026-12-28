@@ -1,0 +1,17 @@
+{
+ "label": "B:z001:late_abstracts",
+ "decisions": [
+  {
+   "id": "R00255",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI web-traffic detection framework proposed; literature-based comparison, own implementation or evaluation not stated"
+  },
+  {
+   "id": "R00327",
+   "d": "include",
+   "code": "INC",
+   "why": "Regression and unsupervised learning on web alert logs, with ablation and algorithm comparison"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "codes": [
+  {
+   "id": "V4-0449",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Public cybersecurity alarm dataset, 65,134 WAF alerts",
+   "models": "Rule-calibrated logistic regression with TF-IDF and feature fusion, Random Forest",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "with false positives accounting for 99.55% of the samples",
+    "mn": "with the average precision reaching 0.9839."
+   },
+   "note": "The reported 99.8% accuracy concerns blockchain tamper detection, not the learned attack classifier."
+  },
+  {
+   "id": "V4-0450",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Indonesian government Palo Alto logs and UCI Internet Firewall Data",
+   "models": "Stacking ensemble with XGBoost meta-learner, ID3, Random Forest, XGBoost, SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.97,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {},
+   "note": "Primary labels combine severity, action and application risk, all retained as predictors. Secondary UCI task predicts firewall actions with separate training."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "leak",
+   "quote": "",
+   "value": "N",
+   "why": "Paper only notes separate splits; it never addresses leakage, duplicates, or label encoding."
+  }
+ ]
+}

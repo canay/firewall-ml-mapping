@@ -1,0 +1,78 @@
+{
+ "reads": [
+  {
+   "id": "V4-0474",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "enabling the learning and continuous adjustment of controls"
+   }
+  },
+  {
+   "id": "V6-0029",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0084",
+   "type": "E",
+   "sec": "N",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  },
+  {
+   "id": "V4-0157",
+   "type": "E",
+   "sec": "N",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "Y",
+   "art": "N",
+   "ev": {
+    "drift": "HilBERT outperforms other baseline techniques on unstable log data"
+   }
+  },
+  {
+   "id": "V6-0205",
+   "type": "E",
+   "sec": "Y",
+   "xai": "N",
+   "mn": "N",
+   "imb": "N",
+   "leak": "N",
+   "temp": "N",
+   "ext": "N",
+   "drift": "N",
+   "art": "N",
+   "ev": {}
+  }
+ ]
+}

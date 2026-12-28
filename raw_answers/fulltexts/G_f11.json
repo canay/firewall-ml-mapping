@@ -1,0 +1,137 @@
+{
+ "codes": [
+  {
+   "id": "V4-0450",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Indonesian government Palo Alto logs and UCI Internet Firewall Data",
+   "models": "Stacking ensemble, ID3, Random Forest, XGBoost, SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.97,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {},
+   "note": "Primary threat labels incorporate features retained as predictors. Secondary action classification uses separately trained models. Confusion matrix figures lack readable values."
+  },
+  {
+   "id": "V4-0452",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Indonesian Ministry of Public Works logs and UCI Internet Firewall Data",
+   "models": "Tuned stacking ensemble, ID3, Random Forest, XGBoost",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "N",
+   "ev": {},
+   "note": "Primary labels combine severity, action and application risk. Secondary labels collapse firewall actions into binary classes. The 70/30 split method is unspecified."
+  },
+  {
+   "id": "V4-0467",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, 65,532 sessions with four action classes",
+   "models": "Decision Tree and Bagging stack, Random Forest, KNN, AdaBoost, Logistic Regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.89,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Action Allow 37640 Drop 14987 Value Deny 12851 Reset-Both 54"
+   },
+   "note": "Dataset identified by size, feature schema and class counts despite private-source wording. Sampling description and Deny/Drop frequencies are inconsistent."
+  },
+  {
+   "id": "V4-0478",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CSIC 2010 and generated WordPress testbed HTTP requests",
+   "models": "Random Forest, autoencoder, gradient boosting, one-class SVM, word2vec",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "Attack SQL injection PHP injection XSS injection Random Forest Precision 0.78 0.55 1.00"
+   },
+   "note": "Separate metrics cover three attack types. Cross-application portability concerns embeddings only. Classifier and autoencoder require application-specific training."
+  }
+ ]
+}

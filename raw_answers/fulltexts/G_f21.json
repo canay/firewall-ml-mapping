@@ -1,0 +1,144 @@
+{
+ "codes": [
+  {
+   "id": "V4-0760",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Scapy live packet captures and balanced synthetic network traffic",
+   "models": "Random Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "support values of 5010 for normal traffic and 4990 for malicious traffic",
+    "mn": "both precision, recall and F1-score have a macro average and weighted average of 0.99",
+    "split": "through thorough validation of the system against real life situations"
+   },
+   "note": "Training is described as synthetic only. Real-time testing is reported, but the source of the 10,000 evaluation packets is unclear."
+  },
+  {
+   "id": "V4-0762",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "University network traffic and simulated enterprise testbed attacks",
+   "models": "Hybrid ensemble, XGBoost, Random Forest",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dep": "was deployed as an AI enhanced solution to a medium sized university"
+   },
+   "note": "Extensive text cuts omit detailed results and appendix tables. SHAP and LIME use is stated without visible explanation outputs."
+  },
+  {
+   "id": "V4-0765",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "LeadingIndia.ai SDN DDoS dataset and OMNeT++ simulation",
+   "models": "Stacked deep autoencoder with Softmax classifier",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.75,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Abstract reports 99.75% accuracy, while the conclusion reports 98.75%. Duplicate removal concerns records without data exchange."
+  },
+  {
+   "id": "V6-0017",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "Augmented UNSW-NB15 traffic in a custom OpenAI Gym simulation",
+   "models": "PPO, Q-learning, DQN, A2C",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "approximately 1:1 (Attacks: 100917; Normal: 99083), mitigating class imbalance",
+    "xai": "Under the PPO policy, the action selection is relatively balanced"
+   },
+   "note": "Action-frequency heatmaps interpret policy behavior. The augmented dataset is derived from UNSW-NB15, with no sharing statement for the modified data."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "codes": [
+  {
+   "id": "V4-0626",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "SIEM alerts and penetration-test findings from local company; MITRE ATT&CK relationships",
+   "models": "Doc2Vec (PV-DM averaging best; PV-DBOW, PV-DM concatenation)",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Firewall not studied, only named as SIEM log source. Result is 60% fewer critical/high alerts; no model metrics. Counts given per alert severity, not model class."
+  },
+  {
+   "id": "V4-0655",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data (65,532 sessions, four actions)",
+   "models": "ANN + BorderlineSMOTE, ANN + SMOTE, ANN + ADASYN, plain ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "‘allow’ at 37.640 instances, ‘deny’ at 14.987, ‘drop’ at 12.851",
+    "mn": "The weighted and macro averages, both at 85%, reflect a more balanced"
+   },
+   "note": "Accuracy 1.00 (rounded) is plain ANN with reset-both recall 0; authors' preferred BorderlineSMOTE model has 97. Test supports suggest oversampling before the 80/20 split."
+  }
+ ]
+}

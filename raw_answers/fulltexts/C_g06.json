@@ -1,0 +1,74 @@
+{
+ "codes": [
+  {
+   "id": "V4-0449",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Public cybersecurity alarm dataset of WAF alert logs, 65,134 samples",
+   "models": "TF-IDF logistic regression with rule calibration and feature fusion; Random Forest",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "with false positives accounting for 99.55% of the samples and genuine attacks",
+    "mn": "achieving an FPR of 0.0005, a Precision of 0.9016, and an AP of 0.9749"
+   },
+   "note": "The 99.8% accuracy is for blockchain hash tamper detection, not a learned model; the public dataset is not named in the text."
+  },
+  {
+   "id": "V4-0450",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Palo Alto 5220 logs, Indonesian government agency (160,743); UCI firewall logs (65,532)",
+   "models": "Stacking ensemble (ID3, RF, XGBoost; XGBoost meta-learner); XGBoost; RF; ID3; SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.97,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {},
+   "note": "Primary labels derive from severity, action and app risk, which stay as input features; UCI part classifies the action (99.87%); confusion matrices are figures."
+  }
+ ]
+}

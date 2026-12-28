@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "data_gen",
+   "quote": "serves as the platform for OMNeT++'s simulation capabilities.",
+   "value": "Y",
+   "why": "Section V runs SDN experiments using an OMNeT++ simulation setup (Fig. 2)."
+  },
+  {
+   "item": "data_open",
+   "quote": "",
+   "value": "N",
+   "why": "No data link is provided, and not all main data are confirmed public."
+  }
+ ]
+}

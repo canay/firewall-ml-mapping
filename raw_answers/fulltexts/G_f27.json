@@ -1,0 +1,132 @@
+{
+ "codes": [
+  {
+   "id": "V6-0211",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic iptables/netfilter logs and simulated SIEM traffic",
+   "models": "Foundation-Sec-8B with LoRA fine-tuning",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "75 containing attacks, 5 containing only benign traffic"
+   },
+   "note": "Evaluates backdoor activation and sanitization in firewall log analysis. Task utility retention is reported separately from classification accuracy."
+  },
+  {
+   "id": "V6-0214",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "University Cloudflare Bot Management firewall logs",
+   "models": "Random Forest, Gradient Boosting, Decision Tree, SVM, KNN, Gaussian NB",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "This procedure yields 360 benign entries (72.0%) and 140 threat entries (28.0%).",
+    "xai": "The DT model generated a single interpretable rule (BLOCK if wafMlAttackScore > 0.20)",
+    "leak": "WAF score variables were also included among the model inputs."
+   },
+   "note": "Threat labels were constructed from WAF scores retained as predictors. Perfect accuracy reflects recovery of the labelling rule."
+  },
+  {
+   "id": "V6-0233",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "Unspecified firewall log files",
+   "models": "Multilayer perceptron",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Abstract cuts off during the authors’ qualitative performance claim. Dataset, exact classification target and numerical results are unavailable."
+  },
+  {
+   "id": "V6-0254",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "NSL-KDD, KDDTest+ and KDDTest-21",
+   "models": "Quantum-inspired Deep Q-Network",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 54,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Main test decision accuracies were 54% and 44.2%. A separate 20-sample inference exercise achieved 65%, and training accuracy reached 67.8%."
+  }
+ ]
+}

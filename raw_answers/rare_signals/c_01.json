@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V4-0018",
+   "item": "leak",
+   "value": "Y",
+   "quote": "A heterogeneous corpus from 49 sources was cleaned, deduplicated"
+  },
+  {
+   "id": "V4-0028",
+   "item": "drift",
+   "value": "Y",
+   "quote": "MINAS combines incremental learning with novelty detection"
+  },
+  {
+   "id": "V4-0039",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0040",
+   "item": "mn",
+   "value": "Y",
+   "quote": "achieving an average precision of 0.0410"
+  },
+  {
+   "id": "V4-0055",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0060",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0063",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0064",
+   "item": "mn",
+   "value": "Y",
+   "quote": "doing better than other systems, especially with less common attack types"
+  },
+  {
+   "id": "V4-0064",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0071",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0076",
+   "item": "mn",
+   "value": "Y",
+   "quote": "detect log point anomalies with an average precision of 95%"
+  },
+  {
+   "id": "V4-0078",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0080",
+   "item": "xai",
+   "value": "Y",
+   "quote": "provide the analyst with the information of the difference between normal learned events"
+  },
+  {
+   "id": "V4-0084",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0093",
+   "item": "ext",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0106",
+   "item": "xai",
+   "value": "Y",
+   "quote": "the model's logic is used to gain rules"
+  },
+  {
+   "id": "V4-0110",
+   "item": "drift",
+   "value": "Y",
+   "quote": "DRL provides autonomous learning and adaptation to changing network settings"
+  },
+  {
+   "id": "V4-0113",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0114",
+   "item": "mn",
+   "value": "Y",
+   "quote": "of anomalies in the top 10% of the data"
+  },
+  {
+   "id": "V4-0140",
+   "item": "xai",
+   "value": "Y",
+   "quote": "AMIDES eases alert analysis by assessing which rules were evaded"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "lim",
+   "quote": "",
+   "value": "N",
+   "why": "Authors state model protocol scope and retraining needs, not evaluation or data limits."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "codes": [
+  {
+   "id": "V4-0107",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "IW-IB-5GNET emulated B5G network data and CopulaGAN synthetic samples",
+   "models": "Random Forest, XGBoost, SVM, KNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.1,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "OVS represents the 90% of the rows while TC and iptables 6% and 4%",
+    "mn": "correctly predict 99% of OVS instances and 98% of TC",
+    "xai": "The graph allows the understanding of the most relevant features for the classifier"
+   },
+   "note": "Predicts optimal firewall rule implementation technology. Training includes synthetic samples and testing uses exclusively real samples from the same dataset."
+  },
+  {
+   "id": "V4-0254",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Fortinet FortiGuard live website firewall log sample dataset",
+   "models": "Voting ensemble, Isolation Forest, Random Forest, XGBoost, LightGBM, SVC, LOF, Elliptic Envelope",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [
+    "M",
+    "P",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "5 level 3 threats, 10576 level 2 threats and 6500 level 1 threats",
+    "mn": "Macro Avg 0.8889 0.9999 0.9333 5979",
+    "xai": "we generated a SHapley Additive exPlanations (SHAP) graph",
+    "code": "2GitHub\nRepo Link: https://github.com/asengupta07/Network-Trafﬁc- Anomaly-Detection"
+   },
+   "note": "Best accuracy concerns threat priority classification. Isolation Forest anomaly detection achieved 95.83%. Resampling applied only to threat classification."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "codes": [
+  {
+   "id": "V6-0264",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G",
+    "B"
+   ],
+   "data_name": "Mininet/Ryu simulated traffic with injected CIC-IDS2017 attacks",
+   "models": "PPO with attention; PPO without attention, DQN, static Snort firewall",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "drift": "a brand-new attack, a slow DDoS attack, was injected after the"
+   },
+   "note": "Reports attack blocking rate 95.8% and false alarm rate 1.3%, not accuracy; drift rests on one unseen attack injected after training."
+  },
+  {
+   "id": "V6-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X"
+   ],
+   "data_name": "Internet Topology Zoo (NSFNET, Abvt, Geant2001); Snort 3 Community Ruleset",
+   "models": "PPO+C6 (constrained), PPO MLP, ILP, Greedy heuristics",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Rule placement optimization, not classification; metrics are active nodes, constraint compliance and time. Parts of the results text are cut."
+  },
+  {
+   "id": "V6-0289",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CIC-IDS2017 (Kaggle copy)",
+   "models": "XGBoost + BiGRU fusion; LSTM, CNN, XGBoost, Random Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.0,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Duplicates removed for integrity and computation, not evaluation validity; cloud trials report latency and cost only. Setup text partly cut."
+  },
+  {
+   "id": "V6-0296",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Fifteen-day enterprise VLAN firewall logs, Wireshark captures, T-Pot honeypot events",
+   "models": "CNN-AE, CNN-LSTM-AE, dense AE, LSTM-AE, Isolation Forest, One-Class SVM",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "under the deployed quarantine policy it is ≈4%",
+    "mn": "the proposed model attains ROC-AUC 0.9981 and PR-AUC 0.9991",
+    "split": "A temporal split of the realistic-regime window shows all eight evaluated",
+    "leak": "to avoid echoing the firewall’s own decision",
+    "drift": "indicating measured late-window drift; we recommend periodic recalibration"
+   },
+   "note": "Main split is by source IP; pseudo-labels. Realistic ROC-AUC 0.72-0.78. Text mentions a deployed system, but evaluation appears retrospective. Text partly cut."
+  }
+ ]
+}

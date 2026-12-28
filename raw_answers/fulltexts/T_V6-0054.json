@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "By using the recommended ‘Train’ and ‘Test’ subsets",
+   "value": "N",
+   "why": "Paper explicitly specifies using the dataset's recommended Train and Test holdout subsets."
+  }
+ ]
+}

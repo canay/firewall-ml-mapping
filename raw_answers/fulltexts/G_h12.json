@@ -1,0 +1,42 @@
+{
+ "codes": [
+  {
+   "id": "V4-0655",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, Firat University",
+   "models": "ANN with BorderlineSMOTE, SMOTE, ADASYN, and baseline ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "‘allow’ at 37.640 instances, ‘deny’ at 14.987, ‘drop’ at 12.851",
+    "mn": "The weighted and macro averages, both at 85%, reflect a more balanced"
+   },
+   "note": "Baseline reports 100% accuracy despite missing all reset-both cases. Preferred BorderlineSMOTE achieves 97%. The 80/20 split lacks explicit randomization or stratification."
+  }
+ ]
+}

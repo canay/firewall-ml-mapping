@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "mn_class",
+   "quote": "Figure 2 Grouped Horizontal Bar (Per-Attack-Family F1)",
+   "value": "Y",
+   "why": "Figure 2 plots per-attack-family F1 separately across multiple attack classes."
+  },
+  {
+   "item": "leak",
+   "quote": "",
+   "value": "N",
+   "why": "Paper never mentions data leakage, duplicate records, or label-encoding input fields."
+  },
+  {
+   "item": "data_open",
+   "quote": "One primary public corpus and one simulated one were used",
+   "value": "N",
+   "why": "Experiments also use a simulated Urban IoT dataset with no sharing link."
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "codes": [
+  {
+   "id": "V4-0760",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic balanced network traffic; Scapy packet capture for real-time use",
+   "models": "Random Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "support values of 5010 for normal traffic and 4990 for malicious traffic",
+    "mn": "both precision, recall and F1-score have a macro average and weighted average"
+   },
+   "note": "Split coded from a brief k-fold mention; real-time testing and mitigation claimed without measured values."
+  },
+  {
+   "id": "V4-0762",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "G"
+   ],
+   "data_name": "pfSense testbed with simulated attacks; university network deployment",
+   "models": "XGBoost, Random Forest (hybrid ensemble)",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dep": "deployed as an AI enhanced solution to a medium sized university"
+   },
+   "note": "Text heavily cut; result tables and deployment figures not visible. SHAP and LIME stated as used, but no output visible."
+  },
+  {
+   "id": "V4-0765",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "SDN attack dataset from leadingindia.ai (22 features); OMNeT++ simulation",
+   "models": "Stacked deep autoencoder (SAE)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.75,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Abstract reports 99.75% accuracy, conclusion 98.75%. Duplicates removed without a validity reason. Introduction discusses unrelated cardiac devices."
+  },
+  {
+   "id": "V6-0017",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "UNSW-NB15 augmented to 200,000 samples; custom Gym firewall simulation",
+   "models": "PPO, A2C, DQN, Q-learning",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "approximately 1:1 (Attacks: 100917; Normal: 99083), mitigating class imbalance"
+   },
+   "note": "Reinforcement learning of rule order; reports reward, latency, throughput, FPR. Interpretability claim rests on training plots and action heatmaps, not an explanation method."
+  }
+ ]
+}

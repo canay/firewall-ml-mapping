@@ -1,0 +1,34 @@
+{
+ "answers": [
+  {
+   "item": "data_own",
+   "quote": "",
+   "value": "N",
+   "why": "No organizational or partner logs are used; experiments use crawled web images."
+  },
+  {
+   "item": "data_gen",
+   "quote": "sv represents the amount of synthetic data produced",
+   "value": "Y",
+   "why": "Augmentor generated synthetic images that form most of the 4.6 million image dataset."
+  },
+  {
+   "item": "split_none",
+   "quote": "the data set was arranged as 20% test, 60% train, and 20% validation",
+   "value": "N",
+   "why": "The paper reports a 60% train, 20% validation, and 20% test split."
+  },
+  {
+   "item": "dep",
+   "quote": "",
+   "value": "N",
+   "why": "Firewall was only tested locally on a laptop; no operational deployment results."
+  },
+  {
+   "item": "lim",
+   "quote": "the data set may have to be updated periodically",
+   "value": "Y",
+   "why": "Authors note imperfect accuracy, single-category data needing periodic updates, and classification slowdown."
+  }
+ ]
+}

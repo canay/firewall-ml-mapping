@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No feature importance, ranking, or explanation output is shown anywhere in the paper."
+  },
+  {
+   "item": "split_none",
+   "quote": "missing-value impu- tation before an 80:20 train-test split.",
+   "value": "N",
+   "why": "Section IV.A explicitly specifies an 80:20 train-test split ratio for CIC-IDS2017."
+  }
+ ]
+}

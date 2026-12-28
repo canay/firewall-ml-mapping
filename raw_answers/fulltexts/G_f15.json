@@ -1,0 +1,141 @@
+{
+ "codes": [
+  {
+   "id": "V4-0610",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Windows Defender Firewall host logs with injected synthetic anomalies",
+   "models": "Local Outlier Factor with self-supervised contrastive and masked feature learning",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "xai": "SHAP-based feature importance that can be used to interpret the decisions concerning anomaly detection"
+   },
+   "note": "Validation used injected synthetic anomalies. The 80:20 split method is unspecified."
+  },
+  {
+   "id": "V4-0626",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "Company SIEM alerts, penetration testing findings and MITRE ATT&CK relationships",
+   "models": "Doc2Vec PV-DM averaging, PV-DBOW, PV-DM concatenation",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "The original SIEM alerts dataset had 46 critical alerts, 84 high alerts"
+   },
+   "note": "Firewall logs are contextual. The reported 60% reduction concerns high-priority alerts, not model accuracy."
+  },
+  {
+   "id": "V4-0655",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data",
+   "models": "ANN with BorderlineSMOTE, SMOTE, ADASYN and unbalanced ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "‘allow’ at 37.640 instances, ‘deny’ at 14.987, ‘drop’ at 12.851",
+    "mn": [
+     "macro avg 1.00 1.00 1.00 13,107",
+     "“allow”, “deny”, and “drop” classes, the model achieved perfect precision, recall, and F1-Score values"
+    ]
+   },
+   "note": "Baseline accuracy rounds to 1.00 despite zero reset-both recall. Authors favor BorderlineSMOTE at 97%. Reported macro and weighted averages appear reversed."
+  },
+  {
+   "id": "V4-0656",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X"
+   ],
+   "data_name": "Web-crawled images with and without alcoholic drinks",
+   "models": "GoogLeNet convolutional neural network",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 94.0065113,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {},
+   "note": "Training accuracy was 97.6469%. Test accuracy was 94.0065113%. The supplied text omits confusion matrix counts."
+  }
+ ]
+}

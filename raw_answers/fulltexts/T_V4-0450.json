@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "cm",
+   "quote": "Figure 7: Confusion Matrix - Ensemble Learning on Primary Dataset",
+   "value": "Y",
+   "why": "Figures 7 and 8 report confusion matrices for their stacking ensemble model."
+  }
+ ]
+}

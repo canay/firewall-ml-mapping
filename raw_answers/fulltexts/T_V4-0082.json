@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "role",
+   "quote": "the proposed approach does not require training data and guarantees formal correctness",
+   "value": "C",
+   "why": "Proposes a formal logic framework; logistic regression section reports no model evaluation metrics."
+  },
+  {
+   "item": "dist",
+   "quote": "",
+   "value": "N",
+   "why": "No class counts or shares appear in text; Figure 7 only plots detected anomalies."
+  },
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "Uses manual logic rules and Neo4j graphs; no explanation method applied to any model."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No computed explanation output, feature importance, or feature ranking is shown anywhere."
+  }
+ ]
+}

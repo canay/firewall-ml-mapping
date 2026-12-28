@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V4-0341",
+   "item": "xai",
+   "value": "Y",
+   "quote": "augmentation of each training example with chain-of-thought (CoT) rationales"
+  },
+  {
+   "id": "V4-0352",
+   "item": "drift",
+   "value": "Y",
+   "quote": "dynamically adapt security postures in response to network changes"
+  },
+  {
+   "id": "V4-0354",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0357",
+   "item": "drift",
+   "value": "Y",
+   "quote": "impacted by noise and changes within the software systems"
+  },
+  {
+   "id": "V4-0360",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0362",
+   "item": "ext",
+   "value": "Y",
+   "quote": "adapt from mature systems with abundant labeled data to new systems"
+  },
+  {
+   "id": "V4-0372",
+   "item": "ext",
+   "value": "Y",
+   "quote": "Real-world deployment testing across three operation environments"
+  },
+  {
+   "id": "V4-0372",
+   "item": "drift",
+   "value": "Y",
+   "quote": "sustained detection effectiveness with minimal performance degradation over time"
+  },
+  {
+   "id": "V4-0376",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0376",
+   "item": "drift",
+   "value": "Y",
+   "quote": "continuously learning from device interactions and evolving threat patterns"
+  },
+  {
+   "id": "V4-0384",
+   "item": "mn",
+   "value": "Y",
+   "quote": "to increase the reset-both class's precision"
+  },
+  {
+   "id": "V4-0385",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0393",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0393",
+   "item": "drift",
+   "value": "Y",
+   "quote": "new threat vectors through the continuous learning strategy"
+  },
+  {
+   "id": "V4-0396",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0397",
+   "item": "mn",
+   "value": "Y",
+   "quote": "precision, recall, and F1-scores for each class"
+  },
+  {
+   "id": "V4-0399",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0402",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0419",
+   "item": "xai",
+   "value": "Y",
+   "quote": "thorough comparison of explainable AI-driven approaches with traditional approaches"
+  },
+  {
+   "id": "V4-0422",
+   "item": "xai",
+   "value": "Y",
+   "quote": "automate interpretation and generate contextual diagnostics from diverse logs"
+  }
+ ]
+}

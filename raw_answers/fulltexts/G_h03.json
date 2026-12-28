@@ -1,0 +1,42 @@
+{
+ "codes": [
+  {
+   "id": "V4-0050",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "University and research institute DNS traffic plus synthetic laboratory attacks",
+   "models": "Isolation Forest, one-class SVM, expectation-maximization clustering",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.76,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Using cleaned data, we generated 32.4M, 24.5M, 11.1M benign instances",
+    "mn": "99.81% TN and 97.21% TP at the host level",
+    "split": "while the attack trafﬁc traces were collected from a lab testbed"
+   },
+   "note": "Models learn from DNS traffic captured outside the firewall. Commercial firewall logs serve only as a comparison."
+  }
+ ]
+}

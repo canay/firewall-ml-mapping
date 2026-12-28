@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V6-0183",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0192",
+   "item": "mn",
+   "value": "Y",
+   "quote": "84.2% detection accuracy (96.8% on real attacks)"
+  },
+  {
+   "id": "V6-0193",
+   "item": "ext",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0195",
+   "item": "drift",
+   "value": "Y",
+   "quote": "uses adaptive algorithms to learn new attack behaviors without full retraining"
+  },
+  {
+   "id": "V6-0196",
+   "item": "mn",
+   "value": "Y",
+   "quote": "timely privilege escalation detection falling from 78.6% (static) and 82.8% (Elasticsearch)"
+  },
+  {
+   "id": "V6-0196",
+   "item": "ext",
+   "value": "Y",
+   "quote": "evaluated transfer of an offline trained policy from static detection to the Elasticsearch pipeline"
+  },
+  {
+   "id": "V6-0198",
+   "item": "leak",
+   "value": "Y",
+   "quote": "fitted preprocessing and anomaly-score calibration are baseline-only"
+  },
+  {
+   "id": "V6-0198",
+   "item": "temp",
+   "value": "Y",
+   "quote": "learns from pre-incident baseline windows"
+  },
+  {
+   "id": "V6-0202",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0206",
+   "item": "mn",
+   "value": "Y",
+   "quote": "detection rates of 98.5 and 92.7 respectively"
+  },
+  {
+   "id": "V6-0207",
+   "item": "drift",
+   "value": "Y",
+   "quote": "adapt to emerging threat vectors automatically"
+  },
+  {
+   "id": "V6-0211",
+   "item": "drift",
+   "value": "Y",
+   "quote": "Out-of-Distribution (OOD) failures from type-altering transformations"
+  },
+  {
+   "id": "V6-0214",
+   "item": "leak",
+   "value": "Y",
+   "quote": "the target variable was derived from WAF score aggregation"
+  },
+  {
+   "id": "V6-0220",
+   "item": "ext",
+   "value": "Y",
+   "quote": "consistently outperforms state-of-the-art baselines under few-shot cross-system settings"
+  },
+  {
+   "id": "V6-0220",
+   "item": "drift",
+   "value": "Y",
+   "quote": "aligns normal behaviors across different systems while strictly isolating anomalies"
+  },
+  {
+   "id": "V6-0222",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0223",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0233",
+   "item": "mn",
+   "value": "Y",
+   "quote": "improving the detection accuracy of the minority reset-both class"
+  },
+  {
+   "id": "V6-0234",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0249",
+   "item": "art",
+   "value": "Y",
+   "quote": "The system and the evaluation harnesses are packaged as a single Helm-deployable artifact"
+  }
+ ]
+}

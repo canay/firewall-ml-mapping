@@ -1,0 +1,135 @@
+{
+ "codes": [
+  {
+   "id": "V4-0082",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X"
+   ],
+   "data_name": "Stanford backbone configuration dataset (Header Space Analysis), firewall rules inferred",
+   "models": "Logistic regression on rule pairs; first-order logic rules generate labels",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {},
+   "note": "Machine learning sections cut before results; labels come from the logic rules; data statement says both openly available and on request."
+  },
+  {
+   "id": "V4-0107",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "IW-IB-5GNET, emulated B5G network, plus CopulaGAN synthetic samples",
+   "models": "Random Forest, XGBoost, SVM, KNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.1,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "OVS represents the 90% of the rows while TC and iptables 6%"
+   },
+   "note": "Label is optimal datapath technology per firewall rule; holdout given by sizes only, randomness not stated; F1 averaging unspecified."
+  },
+  {
+   "id": "V4-0160",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "intrusion_detection_data.csv, labelled packet features, origin not stated",
+   "models": "Random Forest (proposed), neural network, logistic regression, SVM, decision tree",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "93 is the best single Random Forest session; average accuracy is 0.90, neural network 0.91, with comparison values described as estimated."
+  },
+  {
+   "id": "V4-0243",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "G"
+   ],
+   "data_name": "System call traces of benign and malicious programs, sandbox collected",
+   "models": "GraphSAGE GNN + TCN hybrid, GCN, LSTM variants, SVM, Random Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.4,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "summarizing the precision, recall, and F1-scores for both benign and malicious classes"
+   },
+   "note": "Firewall not studied; abstract mentions firewall logs, but experiments classify malware system call traces. Table 1 claims 98.2, Table 3 gives 96.4."
+  }
+ ]
+}

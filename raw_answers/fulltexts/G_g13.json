@@ -1,0 +1,72 @@
+{
+ "codes": [
+  {
+   "id": "V6-0030",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall dataset",
+   "models": "Random Forest, Logistic Regression, Isolation Forest, Local Outlier Factor",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "The original four-class distribution is: allow = 37,640 (57.4%), deny = 14,987 (22.9%)",
+    "mn": "RF achieves perfect Macro-F1 = 1.00",
+    "leak": "Its sole purpose is to quantify label leakage"
+   },
+   "note": "Supervised classification excludes reset-both. Separate unsupervised analysis examines allowed traffic without verified intrusion labels. RF accuracy differs between ablation and classification results."
+  },
+  {
+   "id": "V6-0055",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "Deep Q-Learning, Transformer, CNN-LSTM, BiLSTM, CNN, DNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 94,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "The simulated environment uses UNSW-NB15. Confusion matrix counts imply 37,000 samples per class, but class totals are not explicitly reported."
+  }
+ ]
+}

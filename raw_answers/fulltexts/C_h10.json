@@ -1,0 +1,68 @@
+{
+ "codes": [
+  {
+   "id": "V4-0439",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "Kaggle Cybersecurity Attacks (40,000 records); simulated network traffic scenarios",
+   "models": "Decision tree, random forest, SVM, neural network; best model not named",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Firewall logs are only one input field; results are system-level, not tied to a named model; split and feature selection described only generically."
+  },
+  {
+   "id": "V4-0452",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Indonesian Ministry of Public Works firewall logs (160,743); UCI firewall logs",
+   "models": "Stacking (ID3, random forest, XGBoost; XGBoost meta-learner), ID3, random forest, XGBoost",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "N",
+   "ev": {},
+   "note": "Primary threat/benign label built from severity, action, app risk; UCI label is binarized action. UCI models appear trained separately, so not cross-source testing."
+  }
+ ]
+}

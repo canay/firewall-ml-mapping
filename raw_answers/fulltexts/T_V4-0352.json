@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "role",
+   "quote": "we remark a lack of metrics and valid datasets",
+   "value": "C",
+   "why": "Prototype framework calling an LLM API without datasets, metrics, or formal model evaluation."
+  },
+  {
+   "item": "split_none",
+   "quote": "used to train a specialized, local AI model in the future",
+   "value": "Y",
+   "why": "No model is trained or split; dataset training is deferred to future work."
+  },
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Claims dynamic adaptation to a new service, without measuring data change over time."
+  },
+  {
+   "item": "lim",
+   "quote": "",
+   "value": "N",
+   "why": "Only notes the new field lacks metrics and datasets, not own evaluation limits."
+  }
+ ]
+}

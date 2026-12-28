@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation method is applied; natural language explanations remain unimplemented future work."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation output, feature importance, or feature ranking is computed or shown."
+  },
+  {
+   "item": "lat",
+   "quote": "Figure 2 plots verification latency versus the number of rules",
+   "value": "Y",
+   "why": "Section 6.3 measures verification latency for PACE and plots results in Figure 2."
+  }
+ ]
+}

@@ -1,0 +1,4118 @@
+[
+ {
+  "id": "V4-0002",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "Check Point firewall logs, electricity transmission operator, with injected simulated attacks",
+  "models": "Kernel Naive Bayes, Random Forest, Decision Tree, Gradient Boosted Trees, CBLOF, HBOS",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "P"
+  ],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R",
+   "T"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "there are, on average, only about 0.028% anomalies in the datasets",
+   "mn": "with an average AUC PR of 0.11 without any type of aggregation",
+   "split": "On the second day of the firewall logs, the anomaly score was calculated",
+   "code": "A script available in [77] was developed and used to convert"
+  },
+  "note": "Code is only a log conversion script. IP features dropped for overfitting, not named leakage. T holds for unsupervised tests; R is six-fold model selection.",
+  "qok": {
+   "dist": true,
+   "code": true,
+   "mn": true,
+   "split": true
+  }
+ },
+ {
+  "id": "V4-0007",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "Check Point firewall logs, electricity transmission operator, plus generated nmap scan anomalies",
+  "models": "Kernel Naive Bayes, Random Forest, Decision Tree, Gradient Boosted Trees; unsupervised PyOD models",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R",
+   "T"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "split": "On the second day of the firewall logs, the anomaly score for each record"
+  },
+  "note": "Best F1 0.9654, no accuracy. IP addresses dropped for overfitting, not named leakage. Day order explicit only for unsupervised tests; supervised used 6-fold CV.",
+  "qok": {
+   "split": true
+  }
+ },
+ {
+  "id": "V4-0009",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "O"
+  ],
+  "data_name": "Private organization firewall log, May 2021, 1,048,576 records",
+  "models": "RF, KNN, J48, NB, ANN",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.64,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "R",
+  "lim": "N",
+  "ev": {
+   "dist": "only 2.68% of which were sessions in which the action taken was",
+   "leak": "session end reason and flag features were also overlooked as they cause target leakage"
+  },
+  "note": "Classes balanced by undersampling (28,133 each) before 10-fold CV; text describes folds reversed (one trains, nine validate). Data stated as not providable.",
+  "qok": {
+   "dist": true,
+   "leak": true
+  }
+ },
+ {
+  "id": "V4-0010",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15",
+  "models": "CNN-LSTM, MLP, LSTM, CNN",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 86.34,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "W"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "mn": "the macro average F1- score was 0.86, confirming well-balanced detection",
+   "leak": "Dropping categorical and ID-based features: id, proto, service, state, attack cat"
+  },
+  "note": "Claims real SOC firewall logs, but only UNSW-NB15 is described and reported; the conclusion names LSTM best, contradicting the results table.",
+  "qok": {
+   "leak": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0030",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "O"
+  ],
+  "data_name": "KISTI Nurion supercomputer firewall event logs, 2018-2021, human-error policy labels",
+  "models": "Feed-forward NN, J48 decision tree, KNN, SVM, logistic regression, NB, OneR",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 98,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S",
+   "W"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "adding firewall rule policy data, we created training datasets in equal proportions"
+  },
+  "note": "Label is human-error versus correct DROP policy, from PASS-DROP-PASS patterns; accuracy reported as 'F1-score average accuracy'; times cover log parsing and extraction only.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0047",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "Check Point firewall logs, electricity operator, with injected Nmap and pentest anomalies",
+  "models": "ECOD anomaly scores with POT, ECDF, k-sigma, MAD, other thresholds",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "C"
+  ],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "L",
+  "lim": "Y",
+  "ev": {
+   "dist": "about 99.95% of the scores come from normal data and 0.05% of",
+   "mn": "Both methods yielded an average MCC value of about 0.6",
+   "code": "the scripts used to test these methods are publicly available in a GitHub repository"
+  },
+  "note": "Compares threshold selection methods on one detector (ECOD); 70:30 split only in scenario two, randomness not stated; scenario one fits and scores the same data.",
+  "qok": {
+   "dist": true,
+   "code": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0050",
+  "role": "E",
+  "fw": "N",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "DNS traffic of two enterprise networks (May 2018); lab-testbed DNS attacks",
+  "models": "isolation forest, one-class SVM; hierarchical host/subnet/AS graph",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.76,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "and generated 556,258 instances at host- level and 13,904 instances",
+   "mn": "our anomaly detection model gives 99.81% TN and 97.21% TP at the host"
+  },
+  "note": "Firewall is only a comparison baseline; K rests on TP and TN rates (per-class recall); month-long test is a lab replay, not deployment.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0082",
+  "role": "C",
+  "fw": "R",
+  "data": [
+   "X"
+  ],
+  "data_name": "Stanford University backbone router configuration dataset (Header Space Analysis)",
+  "models": "Logistic regression trained on labels from first-order logic rules",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "R",
+  "lim": "Y",
+  "ev": {},
+  "note": "Logistic regression only reproduces logic-derived labels; no performance metric given, only snapshots of detected rules. Data statement contradictory: openly available, yet on request.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0107",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G"
+  ],
+  "data_name": "IW-IB-5GNET, emulated B5G network, 10% subset (7708 real rows)",
+  "models": "Random Forest, XGBoost, SVM, KNN; CopulaGAN for augmentation",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 97.1,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "OVS represents the 90% of the rows while TC and iptables 6%",
+   "mn": "correctly predict 99% of OVS instances and 98% of TC"
+  },
+  "note": "Predicts optimal datapath technology per rule. Averages are unweighted class means but never named macro; K rests on per-class recall from confusion matrix.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0160",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "?"
+  ],
+  "data_name": "intrusion_detection_data.csv, labelled packet features, origin not stated",
+  "models": "Random Forest (proposed), neural network, logistic regression, SVM, decision tree",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 93,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "93 is the best single Random Forest session; average accuracy is 0.90, neural network 0.91, with comparison values described as estimated.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0243",
+  "role": "E",
+  "fw": "N",
+  "data": [
+   "G"
+  ],
+  "data_name": "System call traces of benign and malicious programs, sandbox collected",
+  "models": "GraphSAGE GNN + TCN hybrid, GCN, LSTM variants, SVM, Random Forest",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 96.4,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "mn": "summarizing the precision, recall, and F1-scores for both benign and malicious classes"
+  },
+  "note": "Firewall not studied; abstract mentions firewall logs, but experiments classify malware system call traces. Table 1 claims 98.2, Table 3 gives 96.4.",
+  "qok": {
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0247",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "Own Fortigate firewall logs, 4 million messages; simulated anomalies in test",
+  "models": "GAN (bidirectional LSTM, Doc2Vec or binary encoding); LSTM-Autoencoder; ARIMA",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.8,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "log messages was used for the purpose of testing which contained 10,207 anomalies"
+  },
+  "note": "80/20 split, method not stated. Confusion counts only in running text. Time value is training time only. Anomalies were injected by the authors.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0254",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "X"
+  ],
+  "data_name": "Fortinet FortiGuard firewall log sample, 380,837 lines, Bhuvan hackathon link",
+  "models": "Isolation Forest (detection); Voting of RF, XGBoost, LightGBM (threat levels)",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 95.83,
+  "mn": [
+   "M",
+   "P",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "5 level 3 threats, 10576 level 2 threats and 6500 level 1 threats",
+   "mn": "performance for each distinct label",
+   "xai": "we generated a SHapley Additive exPlanations (SHAP) graph",
+   "code": "2GitHub Repo Link: https://github.com/asengupta07/Network-Traffic- Anomaly-Detection"
+  },
+  "note": "Accuracy is for anomaly detection; threat-level voting reaches 99.98. Labels derive from crscore, service, proto, which stay as inputs. PR-AUC only as curves.",
+  "qok": {
+   "dist": true,
+   "code": true,
+   "mn": true,
+   "xai": true
+  }
+ },
+ {
+  "id": "V4-0267",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "UCI Internet Firewall Data, 65,532 instances",
+  "models": "LightGBM, Random Forest, KNN, stacking, MLP, AdaBoost, linear SVM, logistic regression",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Main metric is multi-class log loss (best 0.0083). Class distribution and confusion, precision and recall matrices appear only in figures; values not visible.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0270",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "U",
+   "G"
+  ],
+  "data_name": "Kaggle Internet Firewall Data Set; simulated traffic in OpenAI Gym environment",
+  "models": "Deep Q-Network (FireRL) with prioritized experience replay",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Accuracy only as a curve, no numeric value; text claims over a million records for the Kaggle set; 70/30 split, randomness not stated.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0284",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G"
+  ],
+  "data_name": "Self-captured PCAP traffic (tcpdump) and Cisco Packet Tracer simulated topology",
+  "models": "DeepSeek-R1, GPT-4, GPT-2 (prompted LLMs)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 92,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Rule accuracy is reported without a definition, ground truth, or test-set size; output weaknesses are stated, limits of the evaluation are not.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0290",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "UCI Internet Firewall Data",
+  "models": "CART, Random Forest, C4.5 with Information Gain feature selection",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.8611,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Only accuracy and kappa are reported; precision, recall and F1 are named but no values are given.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0299",
+  "role": "E",
+  "fw": "N",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15, relabelled into Low, Medium, High attack severity",
+  "models": "Random Forest, Decision Tree, XGBoost",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 95.92,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "Low 0.98 0.97 0.98 6600 Medium 0.99 0.92 0.95 6600",
+   "mn": "the model achieves 0.97 for Low, 0.92 for Medium, and 0.99 for High",
+   "xai": "Understanding these global feature importances enhances model interpretability and supports future improvements"
+  },
+  "note": "Firewall not studied; live firewall logs are only future work. xai is global feature importance only. Class counts are test-set support.",
+  "qok": {
+   "dist": true,
+   "mn": true,
+   "xai": true
+  }
+ },
+ {
+  "id": "V4-0313",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "Proprietary AWS WAF, GuardDuty, SOC logs with AbuseIPDB/SANS features; 45,231 IPs",
+  "models": "RF, XGBoost, SVM, LR, KNN, weighted-voting ensemble",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 98.04,
+  "mn": [
+   "K"
+  ],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "R",
+  "lim": "Y",
+  "ev": {
+   "dist": "38,446 benign samples (85%) and 6,785 attacker samples (15%)",
+   "mn": "Attackers, however, attain F1-Scores of approximately 0.98",
+   "leak": "distribution analysis, and leakage scrutiny to prevent the generation of bias",
+   "dep": "Experimental data of our production setup indicate the following latency distribution"
+  },
+  "note": "Deployment evidence is latency only; drift retraining described without results; feature importance claimed, not shown; label thresholds overlap input features; ensemble accuracy not separately reported.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "dep": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0315",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data (Ertam, Firat University), 65,532 instances, 11 features",
+  "models": "Random Forest, KNN, Decision Tree (J48), Naive Bayes, ANN",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 84.09,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "Allow 37640 Deny 14987 Values Drop 12851 Reset -both 54"
+  },
+  "note": "Best accuracy is before attack; under poisoning and evasion RF gives 81.82 and 75.00. Undersampled data size not stated.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0325",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "2.3M FortiGate flows, 15K dark web messages, 3,247 Check Point policies",
+  "models": "Weighted ensemble of K-Means and LSTM; Gemini LLM",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 94.7,
+  "mn": [
+   "K"
+  ],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "Net: DDoS Attacks 234 221 - 96.4% - 95.4%",
+   "mn": "Net: Port Scanning 189 183 - 97.9% - 97.3%",
+   "dep": "Deployment reduced successful incidents by 73%, analyst workload by 68%"
+  },
+  "note": "Also generates firewall rules (R) with an LLM. Counts are per threat type only. Evaluation environment is called controlled enterprise.",
+  "qok": {
+   "dist": true,
+   "dep": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0343",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U",
+   "X"
+  ],
+  "data_name": "Internet Firewall Data (Kaggle), HDFS LogHub logs, AWS CloudTrail logs",
+  "models": "Decision Tree (network), LSTM (system), Random Forest, Gradient Boosting, Logistic Regression (cloud)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.01,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "Firewall logs are one of three log types; acc_best is for the firewall (network) logs. Confusion matrices are figures, values not in text.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0350",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "X"
+  ],
+  "data_name": "AWS WAF, GuardDuty, SOC logs; AbuseDB, SANS API reputation data",
+  "models": "Hybrid ensemble of Random Forest, SVM, Linear Regression; KNN, XGBoost compared",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "K"
+  ],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "mn": "the average F1 scores of not attacker can be observed around zero, 97",
+   "dep": "requests that have been blocked by the IP blacklist during the last three hours"
+  },
+  "note": "Results mostly in figures; only KNN training accuracy (100%) stated, so acc N. Deployment evidence is a proof-of-concept blocking table. Dataset size not given.",
+  "qok": {
+   "dep": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0352",
+  "role": "C",
+  "fw": "R",
+  "data": [
+   "G"
+  ],
+  "data_name": "simulated GNS3/VMware LAN with pfSense firewall, scan and sniffed traffic",
+  "models": "GPT-4 Turbo (prompted LLM)",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Proof of concept; only a qualitative 'near-perfect success rate' for valid rules, no metrics.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0355",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "Customer firewall logs from the company's SOC/SIEM platform (172 customers)",
+  "models": "Autoencoder, Z-score outlier detection",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dep": "we issued a warning notification to a specific agency based on an abnormal number"
+  },
+  "note": "Results are only reconstruction-loss histograms for three real cases and qualitative claims; no detection metrics. Deployment evidence is anecdotal.",
+  "qok": {
+   "dep": true
+  }
+ },
+ {
+  "id": "V4-0363",
+  "role": "C",
+  "fw": "N",
+  "data": [
+   "?"
+  ],
+  "data_name": "unidentified server, firewall, network traffic and authentication logs",
+  "models": "decision tree, AdaBoost",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Firewall logs are one of several inputs; performance appears only in a figure without values in the text.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0369",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data, 65,532 instances, 12 features",
+  "models": "random forest, KNN, decision tree, SVM, logistic regression",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "Action Count allow 37,640 deny 14,987 drop 12,851 reset-both 54"
+  },
+  "note": "Only precision, recall, F1 (averaging unspecified) and AUC reported; duplicates dropped for data quality. Dataset identified by size and classes, not named.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0383",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "?"
+  ],
+  "data_name": "Firewall and HTTP server logs, 21,685 lines, source not named",
+  "models": "Random Forest; Decision Tree, KNN, SVM, Logistic Regression",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 89.8,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "21685 lines of logs, we have 8891 logs that are actually malicious"
+  },
+  "note": "92.98% is rule mapping to CAPEC, not model accuracy; dist is malicious share only; lat is rule conversion time only.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0384",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U",
+   "G"
+  ],
+  "data_name": "UCI Internet Firewall Data; 1000 simulated DDoS-like log records",
+  "models": "CART maximum decision tree, bagging, random forest, tuned CART",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.86,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "THE FREQUENCY TABLE OF SOURCE PORTS AND ACTIONS",
+   "xai": "in the maximum tree, there is a single branch to predict an observation as"
+  },
+  "note": "Class totals 37640/14987/12851/54 are in garbled tables. Best accuracy is bagging; authors prefer maximum tree. Simulated attack tested on the tree, not a real firewall.",
+  "qok": {
+   "dist": true,
+   "xai": true
+  }
+ },
+ {
+  "id": "V4-0385",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "?"
+  ],
+  "data_name": "Historical labeled attack traffic, source not named",
+  "models": "Logistic Regression; Random Forest, XGBoost, Naive Bayes",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Only error metrics such as MAE and R2 reported; response time and resource usage appear as figure captions without values in text.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0396",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "O"
+  ],
+  "data_name": "Five one-hour FortiGate 101F log sets, Turkey Maritime Enterprises, 2022",
+  "models": "ANN (MLP); MLR and PCA for variable selection",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 88.36,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "leak": "scaled within each log to [0,1] after train/test splitting to avoid leakage"
+  },
+  "note": "Specificity (blocked class) reported beside recall, not coded K. TP/TN/FP/FN shown as bar charts. Throughput only claimed approximately, no measurement described.",
+  "qok": {
+   "leak": true
+  }
+ },
+ {
+  "id": "V4-0399",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Firat University Internet Firewall Data, 65,532 records",
+  "models": "decision tree, k-NN, neural network (MLP), deep learning",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.85,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "Drop 12,851 Deny 14,987 Class (Label, Target) Reset-both 54 Allow 37,640"
+  },
+  "note": "Precision, recall and F1 averaging type is not specified; k-fold cross-validation with k of 2, 5, 10, 20.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0403",
+  "role": "C",
+  "fw": "T",
+  "data": [
+   "?"
+  ],
+  "data_name": "Palo Alto firewall traffic log, origin not stated",
+  "models": "ChatGPT (gpt-3.5-turbo) generating Python/Pandas analysis code",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Prompting demonstration on firewall logs; outputs are illustrated but no model performance is measured.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0404",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G"
+  ],
+  "data_name": "Authors' prompt-rule pairs for 30 cyberattacks, iptables and Snort",
+  "models": "Fine-tuned Mistral 7B; ChatGPT 3.5, LLaMA 2 7B, GPT4All models",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 89,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "L",
+  "lim": "Y",
+  "ev": {
+   "code": "GitHub repository in https://github.com/bernardolouro/rgft. Along with the dataset, the instructions to replicate the experiments"
+  },
+  "note": "Accuracy is manually judged success rate; approach 1 tests reworded training prompts. Precision/recall are ROUGE-1. Repository described as dataset plus replication instructions.",
+  "qok": {
+   "code": true
+  }
+ },
+ {
+  "id": "V4-0413",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "CICIDS 2017 and UNSW-NB15; Mininet simulated SDN traffic",
+  "models": "Random Forest, KNN",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 93,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Models trained and tested on public benchmarks; Mininet is only the emulation testbed. PR curve shown without area value. Stated limits concern design, not evaluation.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0418",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "X",
+   "G"
+  ],
+  "data_name": "306 Snort pairs (ET, community, prior work); 1,000 ChatGPT-generated nftables pairs",
+  "models": "Qwen2-7B, Qwen3-14B, LLaMA2-7B, Mistral-7B (LoRA; prefix and prompt tuning)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "L",
+  "lim": "Y",
+  "ev": {
+   "code": "datasets, and detailed setup instructions are available in our GitHub repository"
+  },
+  "note": "Accuracy is manually judged rule success rate (nftables 99, Snort 84). Generative task without class labels. Qwen3-14B nftables result inconsistent: 98 in table, 82 in text.",
+  "qok": {
+   "code": true
+  }
+ },
+ {
+  "id": "V4-0424",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "UCI Internet Firewall Data, 65,532 instances (65,478 used)",
+  "models": "Random Forest, KNN, Logistic Regression, SVM",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "mn": "had lower recall score which identify that this class was the most difficult"
+  },
+  "note": "Reset-both recall and F1 are 0 for all models; holdout and 10-fold cross-validation are both described.",
+  "qok": {
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0439",
+  "role": "E",
+  "fw": "N",
+  "data": [
+   "X",
+   "G"
+  ],
+  "data_name": "Kaggle Cybersecurity Attacks (40,000 records); simulated network traffic scenarios",
+  "models": "Decision tree, random forest, SVM, neural network; best model not named",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 96,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Firewall logs are only one input field; results are system-level, not tied to a named model; split and feature selection described only generically.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0446",
+  "role": "E",
+  "fw": "N",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15",
+  "models": "1D-CNN with Bi-LSTM and self-attention; LightGBM, XGBoost, other classical baselines",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 97.48,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "W"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Firewall logs are only a claimed input source; results rest on UNSW-NB15. Real-time operation and attention explanations are claimed without measurements.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0449",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "X"
+  ],
+  "data_name": "Public cybersecurity alarm dataset of WAF alert logs, 65,134 samples",
+  "models": "TF-IDF logistic regression with rule calibration and feature fusion; Random Forest",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "P"
+  ],
+  "cm": "N",
+  "imb": [
+   "W"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "with false positives accounting for 99.55% of the samples and genuine attacks",
+   "mn": "achieving an FPR of 0.0005, a Precision of 0.9016, and an AP of 0.9749"
+  },
+  "note": "The 99.8% accuracy is for blockchain hash tamper detection, not a learned model; the public dataset is not named in the text.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0450",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "U"
+  ],
+  "data_name": "Palo Alto 5220 logs, Indonesian government agency (160,743); UCI firewall logs (65,532)",
+  "models": "Stacking ensemble (ID3, RF, XGBoost; XGBoost meta-learner); XGBoost; RF; ID3; SVM",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.97,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "L",
+  "lim": "Y",
+  "ev": {},
+  "note": "Primary labels derive from severity, action and app risk, which stay as input features; UCI part classifies the action (99.87%); confusion matrices are figures.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0452",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "U"
+  ],
+  "data_name": "Indonesian Ministry of Public Works firewall logs (160,743); UCI firewall logs",
+  "models": "Stacking (ID3, random forest, XGBoost; XGBoost meta-learner), ID3, random forest, XGBoost",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.98,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "L",
+  "lim": "N",
+  "ev": {},
+  "note": "Primary threat/benign label built from severity, action, app risk; UCI label is binarized action. UCI models appear trained separately, so not cross-source testing.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0467",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data, 65,532 records, described as a private organization's log",
+  "models": "Decision Tree + Bagging stacking, Random Forest, AdaBoost, KNN, Logistic Regression",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.89,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "Only 22.86% of the log dataset with over 1,000 items contain instances"
+  },
+  "note": "Text calls the data a private organization's log; size, fields and class counts match the public set, so coded U and P.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0478",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "CSIC 2010; generated WordPress testbed traffic (JMeter, SQLmap, WPScan, Wapiti)",
+  "models": "Random Forest, gradient boosting, autoencoder, one-class SVM; word2vec embeddings",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "K"
+  ],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "mn": "F1 on PHP injection and XSS injection are higher for machine learning models"
+  },
+  "note": "K rests on precision, recall and F1 per attack type, not per class of a multiclass model. Best CSIC F1 is 0.96.",
+  "qok": {
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0483",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "UCI Internet Firewall log data set, 65532 instances, 11 features",
+  "models": "TPSO-DNN (PSO feature selection with Naive Bayes wrapper), DNN",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 98.29,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "Allow 37640 Explicitly allows traffic that matches the rule to pass"
+  },
+  "note": "Conclusion states 99.29% accuracy, but results text and tables give 98.29%. Precision, recall and F1 averaging unspecified.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0492",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "X"
+  ],
+  "data_name": "Kaggle web page phishing detection dataset, 11,550 URLs; adult websites added",
+  "models": "Random Forest, SVM, Logistic Regression, Naive Bayes",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 97.0,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "exactly over 5835 phishing websites and almost about 5715 legitimate websites"
+  },
+  "note": "Phishing URL classifier that triggers UFW block rules; no firewall logs. Accuracy reported inconsistently as 87%, 95%, and 97%.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0518",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "?"
+  ],
+  "data_name": "University firewall Internet traffic logs, binary Allow / Not Allow",
+  "models": "CNN-LSTM",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.79,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {},
+  "note": "Fields resemble the public Internet Firewall Data, but no source or size is stated; 70/30 split, randomness not stated; confusion matrix only as figure.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0528",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "?"
+  ],
+  "data_name": "Not identified; real-time server and network metrics mentioned",
+  "models": "Q-learning, statistical anomaly detection, DBSCAN, trust-based firewall rule weighting",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 96.7,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Converged load balancer, firewall, and zero trust framework; results given without dataset, testbed, or split; firewall rule adaptation is one component.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0536",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall dataset, 65532 instances, four actions",
+  "models": "Decision Tree, Naive Bayes, Logistic Regression",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.75,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Accuracy appears only in the comparison table; F1 averaging unspecified; 70/30 split, randomness not stated.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0538",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "UCI firewall log data, Firat University, 65532 instances",
+  "models": "Stacking ensemble (random forest meta), decision tree, KNN, voting, SVM, LR, SGD",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.8,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Holdout 3:1, randomization not stated. Averaging of precision 91%, recall 82%, F-score 85% unspecified. Feature selection method not described.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0543",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "X"
+  ],
+  "data_name": "NSL-KDD; Wallarm SQL injection dataset from Kaggle",
+  "models": "Logistic Regression (SQL injection), CNN (network traffic)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.86,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "Best accuracy is cross-validated SQL injection model; CNN reached about 75 percent. Confusion matrix is a figure; values not in text.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0544",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall dataset from Kaggle, 65,532 records",
+  "models": "Random Forest, CatBoost, Bagging, Soft Voting, Extra Trees, Decision Tree, XGBoost",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.85,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "Class distribution only in figures; text gives post-resampling counts for two classes. Only AUC is named macro.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0553",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "NSL-KDD/KDD Cup 99, UNSW-NB15, Scapy-generated packets",
+  "models": "RF+XGBoost hybrid, Random Forest, XGBoost, Isolation Forest ensemble",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 98.7,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "98.70 is RF+XGB on NSL-KDD; with Isolation Forest 97.60. SMOTE evaluated but not used. Explainable AI only future work. Wireshark capture mentioned without details.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0579",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "X"
+  ],
+  "data_name": "Open-source XSS payload dataset with added columns (4357 payloads)",
+  "models": "Decision Tree",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 100,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Reports 4357 true positives of 4357 payloads; text inconsistent, conclusion names Naive Bayes and SQLI data without results.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0588",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Palo Alto 5020 firewall log from earlier study, 65,428 records",
+  "models": "Simple Cart, NB tree, J48, FT tree, BF tree, Random Forest, others",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.84,
+  "mn": [
+   "C",
+   "P",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "The total number of instances belonging to each class",
+   "mn": "the highest PRC area values were obtained for the allow and drop classes"
+  },
+  "note": "Dataset reused from reference [3]; fields match the public set though 65,428 records are stated. Class counts are in Figure 4, not in the text.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0609",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data (UCI), 57,161 instances after deduplication",
+  "models": "Decision Tree, Random Forest, KNN, Naive Bayes, deep learning",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.98,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "comprising merely 54 instances, constituting a mere 0.095% of the dataset"
+  },
+  "note": "99.98 is for two merged classes; four-class best 99.86 (RF). Duplicates removed as data cleaning, no validity reason given. Tree diagrams shown without explanation claim.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0610",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "Windows Firewall pfirewall.log, one host, 60 days; injected synthetic anomalies",
+  "models": "Self-supervised embeddings (masked prediction, contrastive) with Local Outlier Factor",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "xai": "KernelSHAP explanations are generated for flagged anomalous connections"
+  },
+  "note": "80:20 split without stated ordering; precision, recall, F1 and ROC-AUC only; anomalies in the evaluation are synthetic.",
+  "qok": {
+   "xai": true
+  }
+ },
+ {
+  "id": "V4-0626",
+  "role": "E",
+  "fw": "N",
+  "data": [
+   "O",
+   "X"
+  ],
+  "data_name": "SIEM alerts and penetration-test findings from local company; MITRE ATT&CK relationships",
+  "models": "Doc2Vec (PV-DM averaging best; PV-DBOW, PV-DM concatenation)",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Firewall not studied, only named as SIEM log source. Result is 60% fewer critical/high alerts; no model metrics. Counts given per alert severity, not model class.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0655",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data, UCI (Firat University log), 65,532 records",
+  "models": "ANN (MLP) with BorderlineSMOTE, SMOTE, ADASYN, and no balancing",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 100,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "is severely underrepresented in the dataset, with only 54 occurrences",
+   "mn": "The weighted and macro averages, both at 85%, reflect a more balanced"
+  },
+  "note": "Accuracy 1.00 is the unbalanced ANN with reset-both recall 0; proposed BorderlineSMOTE model 97. Test supports suggest oversampling before the split.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0656",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "O"
+  ],
+  "data_name": "Own web-crawled images, alcohol yes/no, augmented to 4.6 million",
+  "models": "GoogLeNet CNN (Caffe)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 97.6469,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "R",
+  "lim": "N",
+  "ev": {
+   "leak": "trained model may perform false learning towards a certain direction or begin to memorize"
+  },
+  "note": "Data are crawled images, not logs. Accuracy 97.65 is from training; separate 154501-image test gives 94.01. Only training time is measured.",
+  "qok": {
+   "leak": true
+  }
+ },
+ {
+  "id": "V4-0661",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15, undersampled to 186,000 instances, 20 and 40 feature subsets",
+  "models": "Adaptive switching of shallow and deep feedforward neural networks (preloaded best)",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 95.89,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "ensuring equal representation of attack and benign classes"
+  },
+  "note": "Base models (0.93-0.98 accuracy) come from prior work; 90/5/5 split, randomness unstated; GitHub link described as data only; class share only as equal.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0693",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "X"
+  ],
+  "data_name": "CSE-CIC-IDS2018; Kaggle cyber threat intelligence text dataset",
+  "models": "Soft-voting RF + LR on TF-IDF; XGBoost, RF, LR, DT, NB",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 98,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "The dataset includes over 4,263,051 benign records and multiple attack categories",
+   "mn": "F1-scores remain consistently high for both classes in the range of 0.94-0.95"
+  },
+  "note": "No firewall logs used; NGFW integration is architectural only. Accuracy 0.99 on unbalanced threat data is called misleading by authors, so 98 coded.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0696",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15 (68,661 records, 42 features)",
+  "models": "AdaBoost, KNN, Naive Bayes with Dragonfly-Bat union feature selection",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 100,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "records of normal (32734 records) and attack (35927 records) network traffic",
+   "leak": "then applied to the test portion to avoid data leakage"
+  },
+  "note": "Leakage handled only by fitting preprocessing on training folds; feature selection appears to run on the full dataset before the split.",
+  "qok": {
+   "dist": true,
+   "leak": true
+  }
+ },
+ {
+  "id": "V4-0697",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G",
+   "X"
+  ],
+  "data_name": "CSE-CIC-IDS2019; custom Docker attack simulation; replayed StopDDoS PCAP files",
+  "models": "Isolation Forest",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 83.2,
+  "mn": [
+   "K"
+  ],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R",
+   "X"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "mn": "Different protocols performance metrics of ML model as are depicted in Table II",
+   "split": "Model evaluation is subsequently performed on a custom attack simulation framework"
+  },
+  "note": "Drift mechanism described but not evaluated. Per-class values are per attack protocol; ICMP accuracy is 85.1%. Source of overall metrics is stated inconsistently.",
+  "qok": {
+   "mn": true,
+   "split": true
+  }
+ },
+ {
+  "id": "V4-0698",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G"
+  ],
+  "data_name": "1,000 ChatGPT-5-generated candidate firewall rules in a simulated system context",
+  "models": "ChatGPT-5 rule generator with formal invariant verifier (PACE)",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {},
+  "note": "Result is a verifier pass rate (96.3%), not accuracy; no trained model or split; eBPF enforcement layer not evaluated.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0699",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "CIC-IDS-2017 (Kaggle copy), five grouped classes",
+  "models": "LSTM; CNN, decision tree, SVM",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 98.0,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S",
+   "W"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "9,989 and 9,982 incidents out of 10,000, respectively",
+   "mn": "With 0.98 precision and 0.99 recall, the DoS category likewise performed well"
+  },
+  "note": "Class counts are test-set only; macro averages named as employed but no value labelled macro; serverless firewall itself not implemented.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0703",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "CICIDS2017 and NSL-KDD",
+  "models": "Unspecified ML-enhanced firewall (decision tree, SVM, random forest, deep learning named)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 96.7,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Accuracy given only per attack type; best is DDoS. Model behind results not identified. Feature selection and incremental learning described, not evaluated.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0704",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "?"
+  ],
+  "data_name": "unnamed mix of real-world, simulated, and public network traffic",
+  "models": "SVM, Naive Bayes; CNN claimed best without values",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 97.29,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "For class 0, with 13,799 instances, the support, recall, and F1 score",
+   "mn": "The macro averages for precision, recall, and F1-score are 97.31%, 97.25%, and 97.28%"
+  },
+  "note": "CNN called best but only Naive Bayes and SVM results are given; NGFW prototype tests claimed without numbers.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0711",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "?"
+  ],
+  "data_name": "unnamed mix of real, simulated and public network traffic",
+  "models": "SVM, Naive Bayes (CNN, RNN, Random Forest claimed without values)",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 97.29,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "For class 0, which had 13,799 instances, the recall was 0.936",
+   "mn": "the macro averages for precision, recall, and F1 score were 0.915"
+  },
+  "note": "CNN superiority, NGFW prototype and real-world testing are claimed without numbers; only Naive Bayes and SVM results are reported.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0714",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "CICIDS2017; simulated real-time network environment",
+  "models": "Random Forest; XGBoost, Isolation Forest",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.66,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Accuracy is inconsistent within the paper: 95% in implementation, 91-94% in Table 1, 99.66% in results.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0725",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "?",
+   "B"
+  ],
+  "data_name": "Firewall/server logs, ISRO IISF dataset named; KDD Cup 1999",
+  "models": "Random Forest; Decision Tree, SVM, KNN, Logistic Regression; federated learning",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "leak": "were removed to avoid potential leakage of information that could correlate"
+  },
+  "note": "Tables I and II are missing from the text; accuracy values not visible, only some confusion-matrix counts. Origin of the logs is unclear.",
+  "qok": {
+   "leak": true
+  }
+ },
+ {
+  "id": "V4-0732",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data, 65,532 log records, Firat University Palo Alto 5020",
+  "models": "Decision tree (C4.5); multi-class classifier, ANN, SVM, OneR, PSO, ZeroR",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.839,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "1 Allow Authorize internet traffic 37640 2 Drop"
+  },
+  "note": "Tree interpretability claimed; Fig. 1 captioned as learning a tree, but no extracted rules or explanation output in text. F-measure averaging unspecified.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0734",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "B"
+  ],
+  "data_name": "School-Firewall (university firewall traffic), NSL-KDD, CICIDS2017",
+  "models": "FedParallel (federated LSTM + Parallel Transformer), VTT, 1DCNN-BiLSTM, GRU-BWFA",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 93,
+  "mn": [
+   "P"
+  ],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "Detailed traffic category composition and data distribution",
+   "mn": "AUC-PR achieves 97.84%, 96.38%, and 72.09%",
+   "dep": "significantly improving detection accuracy to 93% (a 15 percentage-point increase"
+  },
+  "note": "Accuracy 93% is only a deployment claim in the conclusion; experiments report AUC-ROC and AUC-PR. Duplicates deleted as routine cleaning, no validity reason.",
+  "qok": {
+   "dist": true,
+   "dep": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0735",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "CIC-DDoS2019 for training; generated DDoS attacks on Kubernetes testbed",
+  "models": "Decision Tree (in-kernel eBPF), Random Forest",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "X"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "split": "Attacks were generated using hping3, Nmap, and Metasploit."
+  },
+  "note": "Evaluation is system-level (CPU, latency, throughput, memory); classification accuracy called high without a number; false negatives reported for MSSQL and UDP.",
+  "qok": {
+   "split": true
+  }
+ },
+ {
+  "id": "V4-0738",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "IFW-2019 Internet Firewall Data, 65,532 records",
+  "models": "Decision Tree, K-Nearest Neighbors",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 94.84,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "Number of 37640 14987 12851 54 Records Description"
+  },
+  "note": "Confusion matrix, precision, recall and F1 are only in figures, values not in text; both 70/30 split and 10-fold cross-validation stated.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V4-0739",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G"
+  ],
+  "data_name": "200 LLM-generated firewall rule sets, 100 rules each",
+  "models": "Gemini 2.5 Pro (detection), OpenAI o3 (generation), Grok3, DeepSeek R1 Distill",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "K"
+  ],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "mn": "DeepSeek performs the worst, exhibiting a lower recall for correlation"
+  },
+  "note": "Prompted LLMs, no training or split; per-anomaly-type precision, recall and F1 appear only in figures, without values in the text.",
+  "qok": {
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0740",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15 (training and testing sets combined, 257,673 records)",
+  "models": "Decision Tree, SVM, Logistic Regression; Dragonfly and Bat feature selection",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 100,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "MCC is named in the workflow figure but no value is reported. Imbalance appears only in general metric remarks. No real firewall data.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0751",
+  "role": "C",
+  "fw": "W",
+  "data": [
+   "G"
+  ],
+  "data_name": "Mininet/BMv2 simulated traffic; CIC-DDoS2019 described only as background",
+  "models": "Unspecified machine learning with IG and RFE feature elimination",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [],
+  "leak": "N",
+  "drift": "Y",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "drift": "the introduced system undergoes periodic training with new data to maintain its dynamism"
+  },
+  "note": "P4 two-layer firewall demonstration; model not named and no detection metrics. Drift rests on periodic retraining shown, without measured effect.",
+  "qok": {
+   "drift": true
+  }
+ },
+ {
+  "id": "V4-0755",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "?"
+  ],
+  "data_name": "Unnamed mix of real, synthetic and public network traffic data",
+  "models": "SVM, Naive Bayes; CNN claimed best without figures",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 97.29,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "dist": "Class 1 received support 11,396 times, attaining a precision of 0.893",
+   "mn": "For Class0, it achieved an F1-score of 97.46%, a recall of 97.86%"
+  },
+  "note": "Dataset never named; CNN superiority and practical-scenario testing are claimed without numbers. Numeric results cover only Naive Bayes and SVM.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0757",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "G",
+   "X"
+  ],
+  "data_name": "Self-captured and generated packets; attack PCAPs from Malware Traffic Analysis",
+  "models": "Gaussian mixture model (unsupervised clustering)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 93,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Live traffic test ran on the authors' small local network, not an operational deployment; confusion matrix covers 367 flows.",
+  "qok": {}
+ },
+ {
+  "id": "V4-0760",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "G"
+  ],
+  "data_name": "Synthetic network traffic, balanced normal and malicious; live Scapy packet capture",
+  "models": "Random Forest",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "support values of 5010 for normal traffic and 4990 for malicious traffic",
+   "mn": "precision, recall and F1-score have a macro average and weighted average of 0.99"
+  },
+  "note": "Autoencoder, Isolation Forest, SVM and clustering named without results; k-fold mentioned only for tuning; real-time tests described without numbers.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V4-0762",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "CICIDS2017, NSL-KDD, TON_IoT, BoT-IoT, CIC-DDoS2019, others; pfSense testbed traffic",
+  "models": "XGBoost, Random Forest, CNN, LSTM, Isolation Forest",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 98.2,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "R",
+  "lim": "N",
+  "ev": {
+   "dep": "Reduce security incidents by 68%; and reduce unauthorized access attempts by 53%"
+  },
+  "note": "SHAP and LIME claimed but no output shown; accuracy is top of a 94.5-98.2 range; Random Forest cross-validation 97.3; limits stated concern the system.",
+  "qok": {
+   "dep": true
+  }
+ },
+ {
+  "id": "V4-0765",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "X"
+  ],
+  "data_name": "SDN DDoS traffic dataset from leadingindia.ai, 22 features",
+  "models": "Stacked deep autoencoder (SAE) with softmax classifier",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.75,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Abstract gives 99.75% accuracy, conclusion 98.75%. Task is attack versus benign SDN traffic; firewall role is only loosely described. Duplicates removed without validity reason.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0017",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "UNSW-NB15 expanded to 200000 samples; custom OpenAI Gym simulation",
+  "models": "PPO reinforcement learning (MLP policy); Q-learning, DQN, A2C",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "adjusted to approximately 1:1 (Attacks: 100917; Normal: 99083)"
+  },
+  "note": "Rule ordering by RL; latency and throughput come from simulation. Interpretability claim rests on training curves and action-frequency heatmap, not an explanation method.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V6-0018",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "FortiGate 2500E logs, university campus, 951,560 flows, 2025",
+  "models": "EFMS-KMeans pseudo-labeling; CNN-GRU described without results",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "L",
+  "lim": "Y",
+  "ev": {
+   "dist": "The P95 criterion identified 47,578 flows, equivalent to 5.00% of the analyzed records",
+   "leak": "thereby preventing information leakage between the pseudo-label generation stage and the subsequent classification model",
+   "code": "metadata files, preprocessing scripts, and the feature dictionary required to ensure reproducibility"
+  },
+  "note": "Dataset paper; only clustering validity (silhouette 0.193) is evaluated; no classifier results; labels are pseudo-labels; code means preprocessing scripts in the data repository.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "code": true
+  }
+ },
+ {
+  "id": "V6-0027",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "?"
+  ],
+  "data_name": "600 real firewall logs, origin unstated; malicious destinations from URLhaus",
+  "models": "Multi-agent LLM pipeline (DeepSeek, Qwen, Gemma, GLM) with threat-intelligence scoring",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 93.2,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "600 real firewall log entries: 300 malicious and 300 clean",
+   "mn": "Both classes achieved 100% precision: no clean log was classified as malicious",
+   "leak": "URLhaus was used both to select malicious samples and as one of"
+  },
+  "note": "No training or split; pretrained LLMs. Accuracy counts suspicious verdicts as not definitive. Rationales are stored but none is shown.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0030",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "UCI Internet Firewall dataset, reset-both removed (65,478 sessions, three classes)",
+  "models": "Random Forest, Logistic Regression; three-rule classifier; Isolation Forest, LOF",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 100.0,
+  "mn": [
+   "M"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "The original four-class distribution is: allow = 37,640 (57.4%), deny = 14,987 (22.9%)",
+   "mn": "while Logistic Regression (LR) achieves Macro-F1 = 0.98",
+   "leak": "Its sole purpose is to quantify label leakage"
+  },
+  "note": "RF accuracy inconsistent: 1.00 in Table III, 99.78% in Table II. Per-class accuracy given only for the three-rule classifier. Unsupervised stage has no labels.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0053",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G",
+   "B"
+  ],
+  "data_name": "Synthetic Zipf-distributed rule sets and packet flows; CICIDS-2017 mapped to rule hits",
+  "models": "Deep Q-Network (DQN-Shield); baselines PSO, SA, GA, frequency sorting, static",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "Y",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "three traffic conditions: Normal (60%), DDoS (20%, with a tenfold deny-rule spike)",
+   "mn": "Unauthorized Access 0.94 0.91 0.92 Macro Avg. 0.96 0.94 0.95",
+   "drift": "When the traffic distribution shifted from Normal Traffic (60%) to DDoS attack conditions"
+  },
+  "note": "Main task is rule ordering (rule comparison cost); the per-class traffic classification table is not explained. Drift is a simulated traffic shift.",
+  "qok": {
+   "dist": true,
+   "drift": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0054",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "NSL-KDD",
+  "models": "Random Forest; KNN; Logistic Regression; majority-voting ensemble; Isolation Forest",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 99.58,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Split is the predefined NSL-KDD Train/Test subsets; gains after feedback retraining are expected values, not measured.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0055",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "B"
+  ],
+  "data_name": "UNSW-NB15 (82,332 instances, 45 features)",
+  "models": "Deep Q-Learning; Transformer, CNN-LSTM, BiLSTM, CNN, DNN",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 94,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Policy optimization in a simulated environment; accuracy is binary normal/attack classification. Confusion matrix sums to 74,000, not the stated 82,332. No real firewall rules described.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0061",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "U",
+   "G"
+  ],
+  "data_name": "UCI Internet Firewall Data; 100 constructed candidate rules",
+  "models": "Qwen2.5-Coder-7B small language model with Z3 SMT verifier",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 75.0,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "Allow (57.4%), Deny (22.8%), Drop (19.6%), and Reset-Both (0.4%)"
+  },
+  "note": "Accuracy and confusion matrix belong to the symbolic verifier, not a trained model; solver counterexamples shown; language model only piloted.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V6-0062",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "CICIDS-2017/2018 plus synthetic cloud-native traffic (CloudTrafficGen, CloudSim Plus)",
+  "models": "LSTM with Isolation Forest; Random Forest, CNN layers; federated learning",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R",
+   "X"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "split": "Production false positive rate was at 3.8, a little higher than that of",
+   "dep": "we ran a pilot deployment on a hybrid cloud system"
+  },
+  "note": "Reports detection rate 94.7, not accuracy. 70/15/15 split, randomness not stated; X rests on four-week pilot. Limitations deny real data despite pilot.",
+  "qok": {
+   "dep": true,
+   "split": true
+  }
+ },
+ {
+  "id": "V6-0067",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "G"
+  ],
+  "data_name": "Sandbox firewall logs with simulated pre-ransomware attacks",
+  "models": "XGBoost, Random Forest, LSTM",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 98.9,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "xai": "shows the relative importance of features used in the classification process by XGBoost"
+  },
+  "note": "Explanation is global tree importance only, shown under an explainability heading; borderline A/F. Text also gives XGBoost accuracy as 98.8%.",
+  "qok": {
+   "xai": true
+  }
+ },
+ {
+  "id": "V6-0093",
+  "role": "C",
+  "fw": "W",
+  "data": [
+   "?"
+  ],
+  "data_name": "NSL-KDD and CICIDS only planned for training; data behind results not stated",
+  "models": "Random Forest, SVM, CNN-LSTM (proposed, no comparison)",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {},
+  "note": "Architecture paper; results section claims high accuracy and low latency without any numbers. Datasets, retraining and pilot deployment are only planned.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0103",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "CICIDS2017 (Wednesday.csv)",
+  "models": "Isolation Forest combined with percentile-based iptables-style and nftables-style rules",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": null,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "Accuracy, F1, confusion counts, time and memory appear only in figures; the text gives no values except recall 100 percent. Firewalls simulated in Python.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0104",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "UTEQ Hillstone Networks firewall logs, 1182 records, three classes",
+  "models": "SVM-RBF, SVM-Polynomial, KNN, Decision Tree",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 73.8,
+  "mn": [
+   "M",
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S",
+   "W"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "R",
+  "lim": "Y",
+  "ev": {
+   "dist": "Normal 74.3% (878 instances), Botnet_Activity 16.4% (194 instances), and Other_Malware 9.3% (110 instances)",
+   "mn": "Table 2 reports per-class Precision, Recall, and F1-score for all four classifiers",
+   "leak": "Feature selection was performed exclusively on the training set to prevent information leakage",
+   "code": "File S1: Python 3.14 source code (KNN, Decision Tree, and SVM-Polynomial classifiers"
+  },
+  "note": "Macro averages appear only as Table 2 cells; permutation importance is a global ranking only; lat rests on a rough training time (2-3 minutes).",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "code": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0123",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "G"
+  ],
+  "data_name": "Simulated pfSense filter logs from a VMware testbed with Kali attacks",
+  "models": "Isolation Forest, DBSCAN",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "P"
+  ],
+  "cm": "N",
+  "imb": [
+   "D"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "mn": "AUC-PR of 1.000 is a key metric showing the effectiveness of the model"
+  },
+  "note": "F1 reported inconsistently (0.997 in text, 0.957 in table); trained on normal baseline logs, tested on mixed traffic; no ground-truth class counts.",
+  "qok": {
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0141",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U",
+   "G",
+   "X"
+  ],
+  "data_name": "Internet Firewall Data (UCI), ELEC2, SINE1, simulated Gaussian data",
+  "models": "ELS-SVDD, ESVDD on neural network embeddings; KDEOS, LOF, Deep SVDD, Isolation Forest",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "T"
+  ],
+  "leak": "N",
+  "drift": "Y",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "dist": "equally divided between Class 1 and Class 2, with n1 = n2 = 40",
+   "split": "3836 observations before the test day are used as the training window",
+   "drift": "controlled concept drift was introduced into the real Firewall data"
+  },
+  "note": "Drift monitoring by Type II error; firewall data is one demonstration. Class counts and accuracy (90.66) concern simulated data only; T split is ELEC2, SINE1.",
+  "qok": {
+   "dist": true,
+   "drift": true,
+   "split": true
+  }
+ },
+ {
+  "id": "V6-0162",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O",
+   "G"
+  ],
+  "data_name": "Tobacco plant CPS firewall logs plus 500 injected anomalies",
+  "models": "Apriori association rules, PrefixSpan sequence rules",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.4,
+  "mn": [],
+  "cm": "Y",
+  "imb": [],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "T"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "1,000 normal firewall log entries collected from the plant, (ii) 500 real anomalous entries",
+   "xai": "This rule indicates that such ICMP communication patterns are almost always benign",
+   "split": "we construct a test stream based on real plant logs from June 3, 2025"
+  },
+  "note": "Rule mining, interpretable by design; rules mined on May 30 logs, tested on June 3 logs; prototype tested on a constructed stream, no deployment results.",
+  "qok": {
+   "dist": true,
+   "xai": true,
+   "split": true
+  }
+ },
+ {
+  "id": "V6-0163",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "G"
+  ],
+  "data_name": "BCCC-cPacket-Cloud-DDoS-2024; simulated urban IoT emulation with synthetic DDoS generator",
+  "models": "C-LLM-FW (contrastive encoder plus distilled LLM), DoLLM, XGBoost",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "C",
+   "K"
+  ],
+  "cm": "N",
+  "imb": [
+   "W"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {
+   "mn": "the Matthews Correlation Coefficient increased from 0.82 (DoLLM) to 0.88"
+  },
+  "note": "Best F1 93.5, no accuracy. Per-family F1 and PR curves only in figures. No separate numbers for the simulated data, whose sharing is not stated.",
+  "qok": {
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0190",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "B"
+  ],
+  "data_name": "Combined NSL-KDD and CIC-IDS2017, replayed in Mininet SDN testbed",
+  "models": "DQN agent with hybrid LSTM-CNN; CNN, LSTM, ML-IDS, static firewall",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 98,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {},
+  "note": "Results are approximate ranges read from figures (accuracy around 96-98; 95-99 over 24 hours). RL agent updates firewall rules; LSTM-CNN detects anomalies.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0198",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "Firewall windows from five institutions, Moroccan research and education network",
+  "models": "Personalized FedAvg one-class autoencoder; One-Class SVM, PCA, LOF, Isolation Forest",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "T"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "split": "learns from pre-incident baseline windows; fitted preprocessing and anomaly-score calibration are baseline-only",
+   "leak": "removed so the model cannot read the externally reported event context"
+  },
+  "note": "Label-free study; reports score separation, not accuracy. Window counts are per time context, not class. Feature deviations are explicitly not model attributions.",
+  "qok": {
+   "leak": true,
+   "split": true
+  }
+ },
+ {
+  "id": "V6-0205",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "G"
+  ],
+  "data_name": "600 replayed ATT&CK lifecycles; testbed firewall, IDS, NDR, EDR logs",
+  "models": "Gemma 3-4B with LoRA, AttackGPT-8B, Llama 3-8B, Bi-LSTM, LCS, AttackBERT",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 64.76,
+  "mn": [],
+  "cm": "N",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "Y",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "among 58,157 telemetry windows, only 3,512 (about 6%) correspond to",
+   "leak": "the lifecycle alignment and prediction tasks cannot be solved by memorizing public ART materials",
+   "code": "The implementation of LANCE is publicly available as open-source code on GitHub"
+  },
+  "note": "Firewall is one of four alert sources, with ablation. acc_best is top-1 alert correlation; top-5 reaches 83.15. Holdout 450/150 lifecycles, randomness not stated.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "code": true
+  }
+ },
+ {
+  "id": "V6-0207",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B",
+   "O",
+   "G"
+  ],
+  "data_name": "CSIC 2010, ECML/PKDD 2007, own production web requests, synthetic set",
+  "models": "Fine-tuned BERT-base (LLM-WAF); baselines ModSecurity, AWS WAF, commercial WAF",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 96.8,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "R",
+  "lim": "Y",
+  "ev": {
+   "dist": "contains over 36,000 normal requests and 25,065 anomalous requests"
+  },
+  "note": "70/15/15 split plus cross-validation; randomization not stated. Accuracy not broken down by dataset. Only false positive rates are given per attack category.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V6-0211",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "G"
+  ],
+  "data_name": "Synthetic iptables logs: 5,000 fine-tuning examples, simulated 5,000-entry SIEM feed",
+  "models": "Foundation-Sec-8B (LoRA-backdoored LLM) with LogSanitizer input sanitization",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "4,540 clean, 300 poisoned (6.0% rate), and 160 hard negatives"
+  },
+  "note": "Backdoor defense for an LLM reading firewall logs, not a threat classifier; metrics are trigger TPR, FPR and task utility retention.",
+  "qok": {
+   "dist": true
+  }
+ },
+ {
+  "id": "V6-0214",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "500 Cloudflare Bot Management firewall log entries, one university web application",
+  "models": "Random Forest, Gradient Boosting, Decision Tree (tied); SVM, KNN, Gaussian NB",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 100,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "D"
+  ],
+  "xai": "A",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "Y",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "Y",
+  "ev": {
+   "dist": "This procedure yields 360 benign entries (72.0%) and 140 threat entries (28.0%)",
+   "xai": "The DT classifier generated a single interpretable classification rule that reproduced the constructed labels",
+   "leak": "driven by the same group of variables used to construct the target label"
+  },
+  "note": "Label derived from WAF scores kept as inputs; leakage acknowledged and examined through feature importance, not removed. Average precision mentioned in methods, no values given.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "xai": true
+  }
+ },
+ {
+  "id": "V6-0233",
+  "role": "E",
+  "fw": "A",
+  "data": [
+   "U"
+  ],
+  "data_name": "Internet Firewall Data set (Firat University, Kaggle copy), 65,532 records",
+  "models": "MLP (ReLU, 200 hidden nodes, XGBoost-selected features); Sigmoid, Tanh, Linear variants",
+  "dist": "Y",
+  "acc": "Y",
+  "acc_best": 99.84,
+  "mn": [
+   "K"
+  ],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "N",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "N",
+  "ev": {
+   "dist": "is the most frequent, with 37,640 records",
+   "mn": "with precision and recall exceeding 98% and an F1 reaching 99.94% for allow class"
+  },
+  "note": "Baselines in Table 7 come from cited papers. lim borderline: text admits weak minority-class results and defers other datasets to future work.",
+  "qok": {
+   "dist": true,
+   "mn": true
+  }
+ },
+ {
+  "id": "V6-0254",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "NSL-KDD (tested on KDDTest+ and KDDTest-21)",
+  "models": "Quantum-inspired Deep Q-Network (QDQN)",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 54.0,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "F",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "Predefined NSL-KDD holdout coded R. Accuracy is KDDTest+ decision accuracy; training 67.80, 20-record sample 65.00. Actions mapped from attack class. Only training time given.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0264",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "G",
+   "B"
+  ],
+  "data_name": "Mininet/Ryu simulated traffic with injected CIC-IDS2017 attacks",
+  "models": "PPO with attention; PPO without attention, DQN, static Snort firewall",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "Y",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "N",
+  "lim": "N",
+  "ev": {
+   "drift": "a brand-new attack, a slow DDoS attack, was injected after the"
+  },
+  "note": "Reports attack blocking rate 95.8% and false alarm rate 1.3%, not accuracy; drift rests on one unseen attack injected after training.",
+  "qok": {
+   "drift": true
+  }
+ },
+ {
+  "id": "V6-0270",
+  "role": "E",
+  "fw": "R",
+  "data": [
+   "X"
+  ],
+  "data_name": "Snort 3 Community Ruleset; Internet Topology Zoo (NSFNET, Abvt, Geant2001)",
+  "models": "PPO+C6 (constrained PPO, MLP), unconstrained PPO; ILP and Greedy baselines",
+  "dist": "N",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [],
+  "cm": "N",
+  "imb": [],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "U"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "Reinforcement learning for firewall rule placement in simulation, not classification; metrics are active nodes, resiliency compliance and time; no train-test split described.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0289",
+  "role": "E",
+  "fw": "W",
+  "data": [
+   "B"
+  ],
+  "data_name": "CIC-IDS2017 (Kaggle copy)",
+  "models": "XGBoost + BiGRU fusion (SIF-CCA); LSTM, CNN, XGBoost, RF",
+  "dist": "N",
+  "acc": "Y",
+  "acc_best": 98.0,
+  "mn": [],
+  "cm": "Y",
+  "imb": [
+   "S"
+  ],
+  "xai": "N",
+  "xai_use": "N",
+  "split": [
+   "R"
+  ],
+  "leak": "N",
+  "drift": "N",
+  "lat": "Y",
+  "dep": "N",
+  "code": "N",
+  "dshare": "P",
+  "lim": "Y",
+  "ev": {},
+  "note": "80:20 split, randomness not stated; duplicates removed for integrity and computation, not evaluation validity; cross-cloud latency comes from simulated invocations, not live deployment.",
+  "qok": {}
+ },
+ {
+  "id": "V6-0296",
+  "role": "E",
+  "fw": "T",
+  "data": [
+   "O"
+  ],
+  "data_name": "15-day enterprise VLAN: FortiGate firewall logs, Wireshark captures, T-Pot honeypot",
+  "models": "CNN-AE, CNN-LSTM-AE, LSTM-AE, dense AE, Isolation Forest, One-Class SVM, Random Forest",
+  "dist": "Y",
+  "acc": "N",
+  "acc_best": null,
+  "mn": [
+   "P"
+  ],
+  "cm": "N",
+  "imb": [],
+  "xai": "M",
+  "xai_use": "N",
+  "split": [
+   "T"
+  ],
+  "leak": "Y",
+  "drift": "Y",
+  "lat": "Y",
+  "dep": "Y",
+  "code": "N",
+  "dshare": "R",
+  "lim": "Y",
+  "ev": {
+   "dist": "(46 of 64 devices in the corresponding ten-day sub-window)",
+   "mn": "the proposed model attains ROC-AUC 0.9981 and PR-AUC 0.9991",
+   "split": "10 d of training and 5 d of test",
+   "leak": "own threat features (crscore, crlevel, action) changes ROC-AUC by at most 0.0009",
+   "drift": "indicates measured but real late-window drift rather than a qualitatively different failure mode",
+   "dep": "obtained on a currently operational enterprise VLAN"
+  },
+  "note": "Pseudo-labels at IP level; realistic ROC-AUC 0.72-0.78 versus 0.998 upper bound. Main split is by IP, with an added temporal holdout.",
+  "qok": {
+   "dist": true,
+   "leak": true,
+   "drift": true,
+   "dep": true,
+   "mn": true,
+   "split": true
+  }
+ }
+]

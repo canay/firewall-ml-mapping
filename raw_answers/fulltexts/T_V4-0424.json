@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "cm",
+   "quote": "Fig. 8. Confusion Matrix of SVM",
+   "value": "Y",
+   "why": "Section IV discusses and shows confusion matrix figures for all four models."
+  }
+ ]
+}

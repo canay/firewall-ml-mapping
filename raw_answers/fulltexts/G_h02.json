@@ -1,0 +1,39 @@
+{
+ "codes": [
+  {
+   "id": "V4-0009",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Private organization firewall logs collected in May 2021",
+   "models": "Random Forest, KNN, J48, Naïve Bayes, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.64,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dist": "28,133 instances of each action type were randomly selected",
+    "leak": "session end reason and ﬂag features were also overlooked as they cause target leakage"
+   },
+   "note": "Preprocessing reports 28,133 instances per class, but the confusion matrix discussion reports 21,133."
+  }
+ ]
+}

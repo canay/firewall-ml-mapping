@@ -1,0 +1,140 @@
+{
+ "codes": [
+  {
+   "id": "V4-0424",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, 65,532 instances (65,478 used)",
+   "models": "Random Forest, KNN, Logistic Regression, SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "mn": "had lower recall score which identify that this class was the most difficult"
+   },
+   "note": "Reset-both recall and F1 are 0 for all models; holdout and 10-fold cross-validation are both described."
+  },
+  {
+   "id": "V4-0439",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "?",
+    "G"
+   ],
+   "data_name": "Unnamed 40,000-record cybersecurity attack dataset, 25 columns; simulated traffic scenarios",
+   "models": "Decision tree, random forest, SVM, neural network; final model not named",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Firewall logs are only one input column; the evaluated model is not identified and cross-validation is only planned."
+  },
+  {
+   "id": "V4-0446",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "1D-CNN with Bi-LSTM and self-attention; LightGBM, XGBoost, other classical baselines",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 97.48,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Firewall logs are only a claimed input source; results rest on UNSW-NB15. Real-time operation and attention explanations are claimed without measurements."
+  },
+  {
+   "id": "V4-0449",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Public cybersecurity alarm dataset, 65,134 WAF alert logs",
+   "models": "TF-IDF logistic regression with rule calibration and feature fusion; Random Forest baseline",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "with false positives accounting for 99.55% of the samples and genuine attacks",
+    "mn": "a Precision of 0.9016, and an AP of 0.9749"
+   },
+   "note": "The 99.8% accuracy is for blockchain hash tamper detection, not a model; the model separates true attacks from false alarms."
+  }
+ ]
+}

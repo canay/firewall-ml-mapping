@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "xai_rank",
+   "value": "N",
+   "quote": "",
+   "why": "No explanation output, feature importance, or feature ranking is computed or shown."
+  },
+  {
+   "item": "lim",
+   "value": "N",
+   "quote": "",
+   "why": "Only generic algorithm caveats and future work appear; no data or evaluation limits."
+  }
+ ]
+}

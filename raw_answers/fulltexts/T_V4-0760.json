@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation output, feature importance, or feature ranking is computed or shown."
+  },
+  {
+   "item": "split_ext",
+   "quote": "",
+   "value": "N",
+   "why": "Only the synthetic dataset is evaluated; no external test data source is documented."
+  },
+  {
+   "item": "split_none",
+   "quote": "Moreover, k-fold cross-validation leaves no scope for learning to be overdone",
+   "value": "N",
+   "why": "Section IV.A states the proposed system uses k-fold cross-validation."
+  }
+ ]
+}

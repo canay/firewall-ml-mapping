@@ -1,0 +1,73 @@
+{
+ "codes": [
+  {
+   "id": "V4-0762",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CICIDS2017, NSL-KDD, TON_IoT, BoT-IoT, CIC-DDoS2019, others; pfSense testbed traffic",
+   "models": "XGBoost, Random Forest, CNN, LSTM, Isolation Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.2,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dep": "Reduce security incidents by 68%; and reduce unauthorized access attempts by 53%"
+   },
+   "note": "SHAP and LIME claimed but no output shown; accuracy is top of a 94.5-98.2 range; Random Forest cross-validation 97.3; limits stated concern the system."
+  },
+  {
+   "id": "V6-0018",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "FortiGate 2500E logs, university campus, 951,560 flows, 2025",
+   "models": "EFMS-KMeans pseudo-labeling; CNN-GRU described without results",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "dist": "The P95 criterion identified 47,578 flows, equivalent to 5.00% of the analyzed records",
+    "leak": "thereby preventing information leakage between the pseudo-label generation stage and the subsequent classification model",
+    "code": "metadata files, preprocessing scripts, and the feature dictionary required to ensure reproducibility"
+   },
+   "note": "Dataset paper; only clustering validity (silhouette 0.193) is evaluated; no classifier results; labels are pseudo-labels; code means preprocessing scripts in the data repository."
+  }
+ ]
+}

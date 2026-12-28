@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "data into a training and a test dataset in a 70:30 ratio",
+   "value": "N",
+   "why": "Second scenario explicitly gives a 70:30 training and test split ratio."
+  },
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Experiments never measure temporal drift; adaptive methods are evaluated without drift measurements."
+  }
+ ]
+}

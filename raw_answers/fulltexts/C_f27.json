@@ -1,0 +1,132 @@
+{
+ "codes": [
+  {
+   "id": "V6-0211",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic iptables/netfilter SIEM log simulation, 80 evaluation windows per phase",
+   "models": "Foundation-Sec-8B LLM (LoRA-trojaned) with LogSanitizer input sanitization",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "75 containing attacks, 5 containing only benign traffic"
+   },
+   "note": "Defense against LLM backdoor triggers carried in firewall logs; metrics are trigger TPR, FPR, task utility. Parts of the results are cut."
+  },
+  {
+   "id": "V6-0214",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "500 Cloudflare Bot Management firewall log entries, university web application",
+   "models": "Random Forest, Gradient Boosting, Decision Tree, SVM, KNN, Gaussian NB",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100.0,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "This procedure yields 360 benign entries (72.0%) and 140 threat entries (28.0%)",
+    "xai": "The DT classifier generated a single interpretable classification rule that reproduced the constructed labels",
+    "leak": "WAF score variables were also included among the model inputs"
+   },
+   "note": "Labels are constructed from WAF scores that are also input features; the authors say perfect accuracy reflects rule recovery."
+  },
+  {
+   "id": "V6-0233",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "Firewall log file, source not identifiable in the text",
+   "models": "Multilayer perceptron (Linear, Sigmoid, Tanh, ReLU activations)",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Text cut within the abstract before the results; data set, class label and metrics not visible, so fw is uncertain (A possible)."
+  },
+  {
+   "id": "V6-0254",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "NSL-KDD (KDDTest+ and KDDTest-21)",
+   "models": "Quantum-inspired Deep Q-Network (QDQN)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 54.0,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Accuracy is decision accuracy on KDDTest+; training 67.80%, 20-record sample 65%. Split is the predefined NSL-KDD holdout. Actions mapped from attack classes."
+  }
+ ]
+}

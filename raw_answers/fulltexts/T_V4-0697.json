@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "mn_class",
+   "quote": "ICMP Flood 85.1% 86.2% 82.3% 3.1% UDP Flood 82.8% 80.1% 85.6% 5.1%",
+   "value": "Y",
+   "why": "Table II reports precision and recall separately for ICMP, UDP, and SYN floods."
+  },
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Concept drift handling is proposed, but experiments never measure change over time."
+  }
+ ]
+}

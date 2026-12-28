@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V6-0038",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0043",
+   "item": "leak",
+   "value": "Y",
+   "quote": "a sample-level split leaks temporal structure between training and test"
+  },
+  {
+   "id": "V6-0043",
+   "item": "ext",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0046",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0049",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0052",
+   "item": "drift",
+   "value": "Y",
+   "quote": "allowing the traffic baseline to adapt continuously to changing network conditions"
+  },
+  {
+   "id": "V6-0053",
+   "item": "drift",
+   "value": "Y",
+   "quote": "Our framework is better in changing traffic dynamics"
+  },
+  {
+   "id": "V6-0054",
+   "item": "drift",
+   "value": "Y",
+   "quote": "feedback-driven retraining loop wherein it collects validated anomalous traffic"
+  },
+  {
+   "id": "V6-0061",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0067",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0068",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0069",
+   "item": "mn",
+   "value": "Y",
+   "quote": "reaches a true positive rate of 1.000 at the 98th-percentile validation threshold"
+  },
+  {
+   "id": "V6-0078",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0083",
+   "item": "ext",
+   "value": "Y",
+   "quote": "The paper further examines transferability across additional datasets"
+  },
+  {
+   "id": "V6-0085",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0099",
+   "item": "mn",
+   "value": "Y",
+   "quote": "Its absolute laterexploit recall is 48.27%"
+  },
+  {
+   "id": "V6-0099",
+   "item": "ext",
+   "value": "Y",
+   "quote": "reproduces both findings without model retraining or controller retuning"
+  },
+  {
+   "id": "V6-0104",
+   "item": "mn",
+   "value": "Y",
+   "quote": "A class-wise analysis showed that no single model provides strong discrimination"
+  },
+  {
+   "id": "V6-0106",
+   "item": "mn",
+   "value": "Y",
+   "quote": "The stock proxy lifts injection recall from 25.0% to 94.5%"
+  },
+  {
+   "id": "V6-0106",
+   "item": "art",
+   "value": "Y",
+   "quote": "evaluated out-of-the-box against a SOC-specific adversarial corpus we release"
+  }
+ ]
+}

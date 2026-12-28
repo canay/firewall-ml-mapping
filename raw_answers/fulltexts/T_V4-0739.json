@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "mn_class",
+   "quote": "o3 performs best across all types of anomalies, with high precision and recall.",
+   "value": "Y",
+   "why": "Figure 1 reports precision and recall across all four anomaly types, highlighting correlation recall."
+  }
+ ]
+}

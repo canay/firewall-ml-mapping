@@ -1,0 +1,41 @@
+{
+ "codes": [
+  {
+   "id": "V6-0233",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data Set (Kaggle, Firat University)",
+   "models": "Multilayer perceptron with ReLU and XGBoost feature selection",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "The drop class, where data transmission is blocked, accounts for 14,987 records.",
+    "mn": "the allow, deny, and drop classes, with precision and recall exceeding 98%"
+   },
+   "note": "A 70:30 holdout is reported without specifying randomization. Reset-both recall differs between Table 4 and the confusion matrix description."
+  }
+ ]
+}

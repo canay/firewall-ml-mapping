@@ -1,0 +1,137 @@
+{
+ "codes": [
+  {
+   "id": "V4-0450",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Palo Alto 5220 logs, Indonesian government agency (160,743); UCI firewall logs",
+   "models": "Stacking ensemble (ID3, RF, XGBoost; XGBoost meta-learner), XGBoost, RF, ID3, SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.97,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {},
+   "note": "Severity, action and app risk define the threat label and remain inputs. UCI model trained separately (99.87%, action label)."
+  },
+  {
+   "id": "V4-0452",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Indonesian Ministry of Public Works firewall logs (160,743); UCI firewall logs",
+   "models": "Tuned ID3, RF, XGBoost and stacking ensemble (tied)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "N",
+   "ev": {},
+   "note": "Same primary data as V4-0450. UCI action label binarized to threat or benign (99.95%). Only combined FP/FN counts are given."
+  },
+  {
+   "id": "V4-0467",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "65,532-record firewall log, 12 features, four actions (source unnamed)",
+   "models": "Decision Tree + Bagging stacking ensemble, RF, AdaBoost, KNN, Logistic Regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.89,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "Only 22.86% of the log dataset with over 1,000 items contain instances"
+   },
+   "note": "Text attributes data to a private organization, but size, features and classes match the UCI set. Averaging of F1 unspecified; random selection unclear."
+  },
+  {
+   "id": "V4-0478",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CSIC 2010; generated WordPress testbed traffic (JMeter, SQLmap, WPScan, Wapiti)",
+   "models": "Random Forest, gradient boosting, autoencoder, one-class SVM; word2vec embeddings",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "F1 on PHP injection and XSS injection are higher for machine learning models"
+   },
+   "note": "K rests on precision, recall and F1 per attack type, not per class of a multiclass model. Best CSIC F1 is 0.96."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "codes": [
+  {
+   "id": "V4-0315",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, Firat University, 65,532 instances",
+   "models": "Random Forest, KNN, J48, Naïve Bayes, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 84.09,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Allow 37640 Deny 14987 Values Drop 12851 Reset -both 54"
+   },
+   "note": "Random Forest achieved the highest accuracy before attack. ANN maintained 38.64% across all attack conditions."
+  },
+  {
+   "id": "V4-0355",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Customer firewall logs collected through Acer Cyber Security SIEM",
+   "models": "Autoencoder, Z-score outlier detection",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "data from the previous 30 days for the same customer are used for analysis",
+    "drift": "The data model is updated primarily based on feedback from our company's SOC team",
+    "dep": "During our detection process, we issued a warning notification to a specific agency"
+   },
+   "note": "The 99% normal share describes typical real data. Evaluation reports three real-world cases without numerical classification performance."
+  }
+ ]
+}

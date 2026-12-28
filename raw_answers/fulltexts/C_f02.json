@@ -1,0 +1,144 @@
+{
+ "codes": [
+  {
+   "id": "V4-0030",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "O"
+   ],
+   "data_name": "KISTI supercomputer firewall event logs, 2018-2021, human-error rule changes",
+   "models": "Neural network, J48, KNN, SVM, OneR, logistic regression, naive Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dist": "The number of e instances extracted in this manner was 289,320"
+   },
+   "note": "Best value is called F1-score average accuracy (0.98). Label is human-error rule change; lat is data-extraction time only. Data statement only directs inquiries to author."
+  },
+  {
+   "id": "V4-0047",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Check Point firewall logs of electricity operator with injected anomalies",
+   "models": "Threshold selection methods on unsupervised anomaly scores; best not visible",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "come from normal data and 0.05% of the scores come from anomalous records",
+    "mn": "MCC values obtained for each of the two test scenarios",
+    "code": "used to test these methods are publicly available in a GitHub repository"
+   },
+   "note": "Compares threshold selection methods, not detectors; results and discussion sections are partly cut."
+  },
+  {
+   "id": "V4-0050",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "DNS traffic of university and research institute; testbed DNS attacks",
+   "models": "Isolation Forest, one-class SVM, EM clustering",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "we generated 32.4M, 24.5M, 11.1M benign instances (of 1-minute granularity)",
+    "mn": "(TN rate of 63.5% and TP rate of 74.6%)",
+    "dep": "time system that is deployed in our lab processing full DNS"
+   },
+   "note": "Firewall is only a comparator. Isolation Forest accuracy and performance values are cut; visible 63.6% is the weaker SVM. Deployment is a lab prototype."
+  },
+  {
+   "id": "V4-0072",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, over 65,000 rows, about 11 features",
+   "models": "Nine machine learning models, names not visible",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Only a truncated abstract is available; text cut before results. Dataset inferred from size, features, and four action classes."
+  }
+ ]
+}

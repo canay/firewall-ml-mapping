@@ -1,0 +1,139 @@
+{
+ "codes": [
+  {
+   "id": "V4-0553",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "NSL-KDD/KDD Cup 99, UNSW-NB15, Scapy-generated packets",
+   "models": "RF+XGBoost hybrid, Random Forest, XGBoost, Isolation Forest ensemble",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.7,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "98.70 is RF+XGB on NSL-KDD; with Isolation Forest 97.60. SMOTE evaluated but not used. Explainable AI only future work. Wireshark capture mentioned without details."
+  },
+  {
+   "id": "V4-0579",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X"
+   ],
+   "data_name": "Open-source XSS payload dataset with added columns (4357 payloads)",
+   "models": "Decision Tree",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Reports 4357 true positives of 4357 payloads; text inconsistent, conclusion names Naive Bayes and SQLI data without results."
+  },
+  {
+   "id": "V4-0588",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Palo Alto 5020 firewall logs from earlier study, 65,428 records",
+   "models": "Simple Cart, NB tree, J48, FT tree, Random Forest, SMO, KNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [
+    "C",
+    "P"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "classes in the dataset was not equal as shown in Figure 4",
+    "mn": "highest average MCC values were achieved when the BF tree"
+   },
+   "note": "Dataset identified as the public set from its features and classes, not named in text; class counts are in a figure; part of results cut."
+  },
+  {
+   "id": "V4-0609",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data (UCI), 57,161 instances after deduplication",
+   "models": "Decision Tree, Random Forest, KNN, Naive Bayes, deep learning",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "comprising merely 54 instances, constituting a mere 0.095% of the dataset"
+   },
+   "note": "99.98 is for two merged classes; four-class best 99.86 (RF). Duplicates removed as data cleaning, no validity reason given. Tree diagrams shown without explanation claim."
+  }
+ ]
+}

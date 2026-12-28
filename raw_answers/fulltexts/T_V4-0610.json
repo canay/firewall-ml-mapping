@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "The data was split in 80:20 training and validation split.",
+   "value": "N",
+   "why": "Paper reports an 80:20 split ratio separating training and validation evaluation data."
+  }
+ ]
+}

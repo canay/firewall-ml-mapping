@@ -1,0 +1,78 @@
+{
+ "studies": [
+  {
+   "id": "V4-0518",
+   "target": "Firewall action, Allow or Not Allow",
+   "action": "Y",
+   "classes": 2,
+   "data": "University firewall Internet traffic logs",
+   "best_acc": 99.79,
+   "best_model": "CNN-LSTM",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "There are 2 classes in total which are Allow and Not Allow.",
+   "quote_acc": "Accuracy was found to be an impressive 0.9979.",
+   "note": "The dataset size and university are unspecified. The experiment explicitly predicts binary actions despite references to abnormal traffic."
+  },
+  {
+   "id": "V4-0399",
+   "target": "Firewall action, allow, drop, deny or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, Firat University, 65,532 records",
+   "best_acc": 99.85,
+   "best_model": "Decision Tree",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "the action attribute with the values \"allow\", \"drop\", \"deny\" and \"reset-both\"",
+   "quote_acc": "Algorithm Accuracy Precision Recall F1 Score Decision Tree 99.85% 94.08% 87.69% 90.77%",
+   "note": "The decision tree achieved 99.85% in both 2-fold and 20-fold cross-validation according to Figures 5 and 8."
+  },
+  {
+   "id": "V4-0738",
+   "target": "Firewall action, allow, deny, drop or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data (IFW-2019), 65,532 records",
+   "best_acc": 94.84,
+   "best_model": "Decision Tree",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "The action class now supports the options \"allow,\" \"deny,\" \"drop,\" and \"reset-both.\"",
+   "quote_acc": "The Decision Tree Algorithm, which we advise utilizing, yielded a 94.84% accuracy rate",
+   "note": "The paper describes both a 70/30 split and 10-fold cross-validation without clearly distinguishing their results."
+  },
+  {
+   "id": "V4-0732",
+   "target": "Firewall action, allow, drop, deny or reset-both",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, Firat University Palo Alto 5020, 65,532 instances",
+   "best_acc": 99.839,
+   "best_model": "C4.5 Decision Tree",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "Let C indicate the number of classes (i.e., allow, drop, deny, and reset-both)",
+   "quote_acc": "The proposed classifier can produce high classification accuracy with 99.839 and 0.160 error rates."
+  },
+  {
+   "id": "V4-0725",
+   "target": "Historical firewall log action",
+   "action": "Y",
+   "classes": 4,
+   "data": "Server, proxy and firewall logs; ISRO IISF and KDD Cup 1999 mentioned for pretraining",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": null,
+   "shift": "N",
+   "leak": "Y",
+   "quote_target": "assigning every record an output value of “Allow”, “Deny”, “Drop”, or “Reset-Both”.",
+   "quote_acc": "where 27,332 and 17,928 instances were correctly classiﬁed.",
+   "note": "Four proposed labels conflict with reported Client-RST, Close and Accept results. Random Forest is preferred, but numerical overall accuracy is absent."
+  }
+ ]
+}

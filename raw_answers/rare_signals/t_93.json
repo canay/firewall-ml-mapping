@@ -1,0 +1,72 @@
+[
+ {
+  "id": "V6-0193",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Describes feeding live packets at runtime, not testing on external data."
+ },
+ {
+  "id": "V6-0249",
+  "item": "art",
+  "quote": "",
+  "value": "N",
+  "why": "Packaged as a Helm artifact, but no sharing or release stated."
+ },
+ {
+  "id": "V6-0250",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "MITRE ATT&CK correlation contextualizes security events, not explaining model decisions."
+ },
+ {
+  "id": "V6-0257",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "LOAO tests unseen attack generalization, not drift or temporal change."
+ },
+ {
+  "id": "V6-0264",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports overall blocking and false alarm rates, not imbalance metrics."
+ },
+ {
+  "id": "V6-0264",
+  "item": "drift",
+  "quote": "It can adaptively block unknown Slowloris attacks within 10 minutes",
+  "value": "Y",
+  "why": "Uses online PPO learning to adapt over time to unknown attacks."
+ },
+ {
+  "id": "V6-0266",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain precision and recall, not macro or class metrics."
+ },
+ {
+  "id": "V6-0271",
+  "item": "mn",
+  "quote": "ROC AUC of 0.9338 (F1 0.9297) for incident-leading behaviour",
+  "value": "Y",
+  "why": "Reports separate F1 and ROC AUC results for individual target classes."
+ },
+ {
+  "id": "V6-0283",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Investigation traces verify against hallucination internally; no explanation method or output."
+ },
+ {
+  "id": "V6-0296",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only ROC AUC, alert rate, benign FPR, and risk tiers."
+ }
+]

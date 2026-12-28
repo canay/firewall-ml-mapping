@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V6-0046",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Adaptive feedback improves performance over time; no drift or shift addressed."
+ },
+ {
+  "id": "V6-0049",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall DDoS detection rate; no imbalance or per-class metrics."
+ },
+ {
+  "id": "V6-0061",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Uses Z3 formal verification counter-examples for audit, not model explainability."
+ },
+ {
+  "id": "V6-0068",
+  "item": "art",
+  "quote": "",
+  "value": "N",
+  "why": "Integrates open source tools; never states sharing authors' code or artifacts."
+ },
+ {
+  "id": "V6-0104",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only ROC-AUC and accuracy reported; no single-class results given."
+ },
+ {
+  "id": "V6-0121",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Plain precision on known versus unseen attacks; no imbalance metrics."
+ },
+ {
+  "id": "V6-0126",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports overall attack blocking and benign rejections; no per-class metrics."
+ },
+ {
+  "id": "V6-0127",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports plain precision, recall, F1, and ASR only; no minority results."
+ },
+ {
+  "id": "V6-0144",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Aggregate attack mitigation without benign false positives; no per-class results."
+ },
+ {
+  "id": "V6-0150",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evolving attacks are background; contemporary validation future work; no drift handled."
+ },
+ {
+  "id": "V6-0183",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Performs bypassed-rule attribution and rule recommendations, not model explanation."
+ }
+]

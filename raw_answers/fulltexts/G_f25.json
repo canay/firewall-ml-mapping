@@ -1,0 +1,149 @@
+{
+ "codes": [
+  {
+   "id": "V6-0123",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Simulated pfSense firewall logs from VMware testbed",
+   "models": "Isolation Forest, DBSCAN",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "AUC-PR of 1.000 is a key metric showing the effectiveness of the model",
+    "split": "The test data was then augmented with simultaneous legitimate traffic and common attacks"
+   },
+   "note": "Reported anomaly counts are model outputs. Isolation Forest F1 differs between narrative and table."
+  },
+  {
+   "id": "V6-0141",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "G"
+   ],
+   "data_name": "Simulated multivariate classification and regression data with distributional shifts",
+   "models": "ELS-SVDD, ESVDD, deep SVDD, KDEOS, LOF, Isolation Forest",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "drift": "we evaluate the probability of a Type II error following a shift"
+   },
+   "note": "Supplied text ends during regression simulations. No firewall application is visible. Distributional shifts are simulated."
+  },
+  {
+   "id": "V6-0162",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Tobacco manufacturing plant firewall logs and injected anomalous samples",
+   "models": "Apriori association rule mining and sequential pattern mining",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.4,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "1,000 normal firewall log entries collected from the plant, (ii) 500 real anomalous entries",
+    "xai": "the matched rule is highlighted in red in the upper-left table",
+    "split": "we construct a test stream based on real plant logs from June 3, 2025"
+   },
+   "note": "Rules characterize normal behavior. Testing uses a constructed stream containing real and injected anomalies."
+  },
+  {
+   "id": "V6-0163",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "BCCC-cPacket-Cloud-DDoS-2024 and Urban IoT emulation",
+   "models": "C-LLM-FW contrastive encoder and distilled LLM, DoLLM, XGBoost",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C",
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": [
+     "Detection metrics are Precision, Recall, F1, ROC-AUC and Matthews Correlation Coefficient (MCC)",
+     "The results showed that the area under the PR curve was improved"
+    ]
+   },
+   "note": "Per-family F1 is discussed without separate numerical values in the supplied text. Published training scripts are mentioned without a link."
+  }
+ ]
+}

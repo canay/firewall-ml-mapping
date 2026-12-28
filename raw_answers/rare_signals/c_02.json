@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V4-0140",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0143",
+   "item": "drift",
+   "value": "Y",
+   "quote": "WDLog exhibits robustness to evolving logs, achieving F1-scores of over 90%"
+  },
+  {
+   "id": "V4-0147",
+   "item": "drift",
+   "value": "Y",
+   "quote": "thereby circumventing the effects of unstable sequences"
+  },
+  {
+   "id": "V4-0148",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0153",
+   "item": "drift",
+   "value": "Y",
+   "quote": "reliable results for non-evolutionary logs, while for evolutionary logs, the small model"
+  },
+  {
+   "id": "V4-0157",
+   "item": "drift",
+   "value": "Y",
+   "quote": "HilBERT outperforms other baseline techniques on unstable log data"
+  },
+  {
+   "id": "V4-0166",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0170",
+   "item": "mn",
+   "value": "Y",
+   "quote": "the best model among those tested is SVM (MaF1 0.9323 - 0.9737)"
+  },
+  {
+   "id": "V4-0170",
+   "item": "ext",
+   "value": "Y",
+   "quote": "testing them on both the same SIEVE logs and real logs"
+  },
+  {
+   "id": "V4-0170",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0171",
+   "item": "ext",
+   "value": "Y",
+   "quote": "evaluate HEART in intra-system and cross-system scenarios"
+  },
+  {
+   "id": "V4-0172",
+   "item": "drift",
+   "value": "Y",
+   "quote": "sample distributions between classes while narrowing the domain discrepancy"
+  },
+  {
+   "id": "V4-0183",
+   "item": "xai",
+   "value": "Y",
+   "quote": "learned multivariate representations and feature-salience analysis"
+  },
+  {
+   "id": "V4-0191",
+   "item": "temp",
+   "value": "Y",
+   "quote": "serves as a baseline to classify future scores"
+  },
+  {
+   "id": "V4-0195",
+   "item": "ext",
+   "value": "Y",
+   "quote": "leverage a pre-trained model from source system to enrich feature representations"
+  },
+  {
+   "id": "V4-0197",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0211",
+   "item": "xai",
+   "value": "Y",
+   "quote": "attention-based root cause localization and event perturbation"
+  },
+  {
+   "id": "V4-0215",
+   "item": "ext",
+   "value": "Y",
+   "quote": "Further testing on 10 external datasets with over 37 million domains"
+  },
+  {
+   "id": "V4-0219",
+   "item": "drift",
+   "value": "Y",
+   "quote": "QLLog can adapt to new log states and log patterns"
+  },
+  {
+   "id": "V4-0232",
+   "item": "drift",
+   "value": "Y",
+   "quote": "selectively re-integrates benign template drift into the efficient ID-based prediction path"
+  }
+ ]
+}

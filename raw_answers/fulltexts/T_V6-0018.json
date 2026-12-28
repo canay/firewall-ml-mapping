@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Validation pools campaigns without measuring or handling drift; Table 6 only summarizes captures."
+  }
+ ]
+}

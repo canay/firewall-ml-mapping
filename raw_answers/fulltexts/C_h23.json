@@ -1,0 +1,74 @@
+{
+ "codes": [
+  {
+   "id": "V6-0163",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "BCCC-cPacket-Cloud-DDoS-2024; simulated urban IoT emulation with synthetic DDoS generator",
+   "models": "C-LLM-FW (contrastive encoder plus distilled LLM), DoLLM, XGBoost",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "mn": "the Matthews Correlation Coefficient increased from 0.82 (DoLLM) to 0.88"
+   },
+   "note": "Best F1 93.5, no accuracy. Per-family F1 and PR curves only in figures. No separate numbers for the simulated data, whose sharing is not stated."
+  },
+  {
+   "id": "V6-0190",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "Combined NSL-KDD and CIC-IDS2017, replayed in Mininet SDN testbed",
+   "models": "DQN agent with hybrid LSTM-CNN; CNN, LSTM, ML-IDS, static firewall",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Results are approximate ranges read from figures (accuracy around 96-98; 95-99 over 24 hours). RL agent updates firewall rules; LSTM-CNN detects anomalies."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "codes": [
+  {
+   "id": "V4-0396",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Five one-hour FortiGate 101F log sets, Turkey Maritime Enterprises, 2022",
+   "models": "ANN (MLP); MLR and PCA for variable selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 88.36,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "leak": "scaled within each log to [0,1] after train/test splitting to avoid leakage"
+   },
+   "note": "Specificity (blocked class) reported beside recall, not coded K. TP/TN/FP/FN shown as bar charts. Throughput only claimed approximately, no measurement described."
+  },
+  {
+   "id": "V4-0404",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "Authors' prompt-rule pairs for 30 cyberattacks, iptables and Snort",
+   "models": "Fine-tuned Mistral 7B; ChatGPT 3.5, LLaMA 2 7B, GPT4All models",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 89,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "code": "GitHub repository in https://github.com/bernardolouro/rgft. Along with the dataset, the instructions to replicate the experiments"
+   },
+   "note": "Accuracy is manually judged success rate; approach 1 tests reworded training prompts. Precision/recall are ROUGE-1. Repository described as dataset plus replication instructions."
+  }
+ ]
+}

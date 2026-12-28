@@ -1,0 +1,67 @@
+{
+ "codes": [
+  {
+   "id": "V4-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "Kaggle Internet Firewall Data Set; simulated traffic in OpenAI Gym environment",
+   "models": "Deep Q-Network (FireRL) with prioritized experience replay",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Accuracy only as a curve, no numeric value; text claims over a million records for the Kaggle set; 70/30 split, randomness not stated."
+  },
+  {
+   "id": "V4-0290",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data",
+   "models": "CART, Random Forest, C4.5 with Information Gain feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.8611,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Only accuracy and kappa are reported; precision, recall and F1 are named but no values are given."
+  }
+ ]
+}

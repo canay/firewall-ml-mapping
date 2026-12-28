@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "split into training (90%), validation (5%), and testing (5%) sets",
+   "value": "N",
+   "why": "The paper explicitly reports a 90% training, 5% validation, and 5% testing split."
+  }
+ ]
+}

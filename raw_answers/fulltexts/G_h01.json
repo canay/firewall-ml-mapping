@@ -1,0 +1,38 @@
+{
+ "codes": [
+  {
+   "id": "V4-0007",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Electricity transmission operator Check Point logs with generated network scans",
+   "models": "Kernel Naive Bayes, Random Forest, Decision Tree, Gradient Boosting, outlier detectors",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "is calculated using the already initialized model from the previous step."
+   },
+   "note": "Original logs assumed normal; generated scans constitute the anomaly class."
+  }
+ ]
+}

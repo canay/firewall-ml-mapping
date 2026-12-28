@@ -1,0 +1,38 @@
+{
+ "codes": [
+  {
+   "id": "V4-0007",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Check Point firewall logs, electricity transmission operator, plus generated nmap scan anomalies",
+   "models": "Kernel Naive Bayes, Random Forest, Decision Tree, Gradient Boosted Trees; unsupervised PyOD models",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "On the second day of the firewall logs, the anomaly score for each record"
+   },
+   "note": "Best F1 0.9654, no accuracy. IP addresses dropped for overfitting, not named leakage. Day order explicit only for unsupervised tests; supervised used 6-fold CV."
+  }
+ ]
+}

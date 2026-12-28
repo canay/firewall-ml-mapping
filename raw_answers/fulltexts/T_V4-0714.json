@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "cm",
+   "quote": "The confusion matrix is shown in the figure-9.",
+   "value": "Y",
+   "why": "Result section states Figure 9 shows the confusion matrix for their proposed model."
+  },
+  {
+   "item": "data_open",
+   "quote": "A Random Forest classifier was trained on the CICIDS2017 dataset",
+   "value": "Y",
+   "why": "Training and testing rely solely on the public CICIDS2017 benchmark dataset."
+  }
+ ]
+}

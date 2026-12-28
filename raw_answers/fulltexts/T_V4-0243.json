@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "leak",
+   "quote": "",
+   "value": "N",
+   "why": "Only mentions TCN causal convolution; silent on dataset leakage, duplicates, or leaky fields."
+  }
+ ]
+}

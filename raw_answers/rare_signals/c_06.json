@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V4-0585",
+   "item": "drift",
+   "value": "Y",
+   "quote": "capturing the evolving nature of the logs in each system"
+  },
+  {
+   "id": "V4-0592",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0603",
+   "item": "drift",
+   "value": "Y",
+   "quote": "semantic features have strong adaptability to constantly evolving logs"
+  },
+  {
+   "id": "V4-0606",
+   "item": "xai",
+   "value": "Y",
+   "quote": "learns probabilistic correlation rules from enterprise logs and assigns risk scores"
+  },
+  {
+   "id": "V4-0634",
+   "item": "ext",
+   "value": "Y",
+   "quote": "using only 5000 labeled log sequences from the new system"
+  },
+  {
+   "id": "V4-0635",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0635",
+   "item": "temp",
+   "value": "Y",
+   "quote": "We used temporally split network flow data"
+  },
+  {
+   "id": "V4-0642",
+   "item": "drift",
+   "value": "Y",
+   "quote": "can learn the normal sequence patterns continuously as new log sequences emerge"
+  },
+  {
+   "id": "V4-0645",
+   "item": "drift",
+   "value": "Y",
+   "quote": "A dynamic weight calculation module adapts to topology changes"
+  },
+  {
+   "id": "V4-0674",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0687",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0690",
+   "item": "mn",
+   "value": "Y",
+   "quote": "G-means scores are 91.21% and 92.09%"
+  },
+  {
+   "id": "V4-0692",
+   "item": "drift",
+   "value": "Y",
+   "quote": "dynamically adapts its policies in response to live traffic"
+  },
+  {
+   "id": "V4-0697",
+   "item": "mn",
+   "value": "Y",
+   "quote": "85.1% for ICMP floods, 82.8% for UDP floods, and 81.9% for SYN floods"
+  },
+  {
+   "id": "V4-0703",
+   "item": "drift",
+   "value": "Y",
+   "quote": "incremental learning techniques to adapt model weights with changing traffic patterns"
+  },
+  {
+   "id": "V4-0704",
+   "item": "mn",
+   "value": "Y",
+   "quote": "precision, recall, and F1-scores exceeding 97% in each category"
+  },
+  {
+   "id": "V4-0708",
+   "item": "art",
+   "value": "Y",
+   "quote": "This research not only provides a valuable public dataset"
+  },
+  {
+   "id": "V4-0711",
+   "item": "mn",
+   "value": "Y",
+   "quote": "recall, and F1-scores above 97 percent across all categories"
+  },
+  {
+   "id": "V4-0720",
+   "item": "xai",
+   "value": "Y",
+   "quote": "in comparison with machine learning models can be interpreted and adjected by specialist"
+  },
+  {
+   "id": "V4-0722",
+   "item": "drift",
+   "value": "Y",
+   "quote": "This enables it to quickly adapt to emerging cyberattack tactics"
+  }
+ ]
+}

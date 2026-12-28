@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "fw",
+   "quote": "analyzing network traffic states and making the best action on a firewall",
+   "value": "W",
+   "why": "QDQN operates as a learned firewall inspecting traffic to select actions, not rules."
+  }
+ ]
+}

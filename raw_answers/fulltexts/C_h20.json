@@ -1,0 +1,41 @@
+{
+ "codes": [
+  {
+   "id": "V6-0062",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CICIDS-2017/2018 plus synthetic cloud-native traffic (CloudTrafficGen, CloudSim Plus)",
+   "models": "LSTM with Isolation Forest; Random Forest, CNN layers; federated learning",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "split": "Production false positive rate was at 3.8, a little higher than that of",
+    "dep": "we ran a pilot deployment on a hybrid cloud system"
+   },
+   "note": "Reports detection rate 94.7, not accuracy. 70/15/15 split, randomness not stated; X rests on four-week pilot. Limitations deny real data despite pilot."
+  }
+ ]
+}

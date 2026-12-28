@@ -1,0 +1,82 @@
+{
+ "codes": [
+  {
+   "id": "V4-0734",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "B"
+   ],
+   "data_name": "School-Firewall, NSL-KDD, CICIDS2017",
+   "models": "FedParallel LSTM Parallel Transformer, VTT, 1DCNN-BiLSTM, GRU-BWFA",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "Detailed traffic category composition and data distribution met- rics are presented in Table 2.",
+    "mn": "AUC-PR achieves 97.84%, 96.38%, and 72.09%.",
+    "dep": "successfully deployed in a university’s campus network secu- rity system"
+   },
+   "note": "The 93% accuracy comes from campus deployment. Offline experiments report AUC-ROC and AUC-PR."
+  },
+  {
+   "id": "V4-0760",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic network traffic and live Scapy packet captures",
+   "models": "Random Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "support values of 5010 for normal traffic and 4990 for malicious traffic",
+    "mn": "precision, recall and F1-score have a macro average and weighted average of 0.99.",
+    "split": "The system was observed maintaining the aforementioned high performance metrics during real-time testing"
+   },
+   "note": "Training was exclusively synthetic. Live packet testing is described, but the classification report’s test source and split are unspecified."
+  }
+ ]
+}

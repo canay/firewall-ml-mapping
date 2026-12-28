@@ -1,0 +1,80 @@
+{
+ "codes": [
+  {
+   "id": "V6-0104",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "UTEQ Hillstone Networks firewall logs",
+   "models": "SVM-RBF, SVM-Polynomial, KNN, Decision Tree",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 73.8,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "Normal 74.3% (878 instances), Botnet_Activity 16.4% (194 instances), and Other_Malware 9.3% (110 instances)",
+    "mn": "Other_Malware 0.579 0.333 0.423 33 Macro avg. 0.543 0.457 0.478 355",
+    "leak": "Feature selection was performed exclusively on the training set to prevent information leakage.",
+    "code": "File S1: Python 3.14 source code (KNN, Decision Tree, and SVM-Polynomial classifiers"
+   },
+   "note": "SVM-RBF achieved the highest accuracy, KNN the highest weighted AUC, and SVM-Polynomial the highest macro AUC."
+  },
+  {
+   "id": "V6-0162",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Anhui Tobacco CPS firewall logs and injected anomalies",
+   "models": "Apriori association rules and modified PrefixSpan sequential pattern mining",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.4,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "1,000 normal firewall log entries collected from the plant, (ii) 500 real anomalous entries",
+    "xai": "Each alert includes the timestamp, source IP, destination IP, protocol, and the rule violated.",
+    "split": "we construct a test stream based on real plant logs from June 3, 2025."
+   },
+   "note": "Offline mining used May 30 logs. Testing used a constructed June 3 stream containing real and injected anomalies."
+  }
+ ]
+}

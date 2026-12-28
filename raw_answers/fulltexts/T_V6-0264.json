@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "split_time",
+   "quote": "",
+   "value": "N",
+   "why": "Paper reports no chronological split; injecting an attack after training is merely testing."
+  },
+  {
+   "item": "split_none",
+   "quote": "four types of attack traffic are extracted and injected into the background traffic",
+   "value": "Y",
+   "why": "No ratio, holdout, cross validation, or time order separates training and test data."
+  }
+ ]
+}

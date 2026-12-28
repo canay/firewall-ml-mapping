@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "fw",
+   "quote": "the UNSW-NB15 dataset becomes the benchmark corpus",
+   "value": "N",
+   "why": "Trained and tested only on UNSW-NB15; firewall logs and blocking are context."
+  }
+ ]
+}

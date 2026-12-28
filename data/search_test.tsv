@@ -1,0 +1,97 @@
+openalex	seed	doi	year	record	code	title
+W4282580746	W2802696180	10.3390/electronics11121851	2022	V4-0009	found	Classification of Firewall Log Data Using Multiclass Machine Learning Models
+W3198411072	W2802696180	10.18517/ijaseit.11.4.14608	2021	V4-0532	found	Machine Learning Based Model to Identify Firewall Decisions to Improve Cyber-Defense
+W4398205316	W2802696180	10.3390/app14114373	2024	V4-0030	found	AI-Based Approach to Firewall Rule Refinement on High-Performance Computing Service Network
+W4384948947	W2802696180	10.1109/cises58720.2023.10183601	2023	V4-0424	found	Machine Learning Approach on Multiclass Classification of Internet Firewall Log Files
+W4401889224	W4282580746	10.3390/app14167426	2024	V4-0655	found	Enhancing Firewall Packet Classification through Artificial Neural Networks and Synthetic Minority Over-Sampling Technique: An Innovative Approach with Evaluative Comparison
+W7220562368	W4282580746		2025	V4-0467	found	An Ensemble Approach for Firewall Log Classification using Stacked Machine Learning Models
+W3159552791	W2802696180	10.22266/ijies2021.0630.25	2021	V4-0732	found	Decision Tree for Multiclass Classification of Firewall Access
+W3159725910	W2802696180	10.1109/icacite51222.2021.9404732	2021	V4-0538	found	Optimized Classification of Firewall Log Data using Heterogeneous Ensemble Techniques
+W4387806279	W2802696180	10.1063/5.0174750	2023	V4-0469	found	Classification of firewall logs actions using machine learning techniques and deep neural network
+W4401474872	W2802696180	10.13052/jwe1540-9589.2344	2024	V4-0588	found	Classification of Firewall Log Files with Different Algorithms and Performance Analysis of These Algorithms
+W4415115062	W4282580746	10.35377/saucis...1698023	2025	V4-0396	found	Network Traffic Factors Detection and Prediction Using Artificial Neural Networks
+W4283767345	W2802696180	10.1007/978-981-19-1142-2_62	2022	V4-0701	found	Artificial Intelligence-Based Smart Packet Filter
+W4319586075	W2802696180	10.1109/elticom57747.2022.10037798	2022	V4-0738	found	Machine Learning Technique for Classification of Internet Firewall Data Using RapidMiner
+W4398173709	W4282580746	10.1109/icwr61162.2024.10533329	2024	V4-0399	found	Improving the Performance of Firewalls through Network Traffics Logs' Classification of Firat Dataset Using Decision Tree Algorithm
+W4402979761	W2802696180	10.1109/otcon60325.2024.10687741	2024	V4-0483	found	Unlocking the Potential of Deep Neural Networks with Tuned Particle Swarm Optimization for Firewall Log Data Analysis: Empowering Network Security Insights
+W4407628268	W4282580746	10.1109/icbir61386.2024.10875909	2024	V4-0315	found	Analysis of Classification Models of Firewall Log Data Attacked by Data Poisoning and Evasion Attacks
+W3194577455	W2802696180	10.1109/csnt51715.2021.9509559	2021	V4-0536	found	Tree Based Classification of Firewall Logs to Dodge Intrusion
+W4412404975	W2802696180	10.1109/otcon65728.2025.11070613	2025	V4-0290	found	Machine Learning Methods for Network Security Optimization: Exploring the Power of Decision Tree Algorithms
+W4413012648	W2802696180	10.1007/978-3-031-95017-9_12	2025	V4-0329	found	Hybrid Intelligence for Firewall Action Classification Using Ensemble Learning Techniques
+W4415934182	W4282580746	10.1109/aidas67696.2025.11213521	2025	V4-0452	found	Stacked Ensemble with Tuned Base Learners for Minimizing Classification Errors in Firewall Logs
+W7117869722	W4282580746	10.5281/zenodo.18110343	2025	V4-0450	found	THREAT DETECTION IN FIREWALL LOGS USING FEATURE SELECTION AND ENSEMBLE LEARNING
+W7120824550	W4282580746		2025	V4-0028	found	Data stream mining to predict recommended actions for firewall network traffic
+W7126112005	W4282580746	10.1007/978-3-032-15987-8_21	2026	V4-0028	found	Data Stream Mining to Predict Recommended Actions for Firewall Network Traffic
+W7220226366	W4282580746		2026	V6-0233	found	Optimizing Firewall Log File Classification with Multilayer Perceptrons
+W7234690079	W4282580746		2025	V4-0028	found	Data Stream Mining to Predict Recommended Actions for Firewall Network Traffic
+W7154730255	W4282580746	10.3390/electronics15081714	2026	V4-0082	found	Explainable Logic-Driven Firewall Anomaly Detection with Knowledge Graph Visualization and Machine Learning Validation
+W4395002507	W4282580746	10.3390/s24082636	2024	V4-0002	found	Comparative Analysis of Anomaly Detection Approaches in Firewall Logs: Integrating Light-Weight Synthesis of Security Logs and Artificially Generated Attack Detection
+W4412996381	W4282580746	10.14569/ijacsa.2025.0160779	2025	V4-0010	found	AI-Driven Firewall Log Analysis: Enhancing Threat Detection with Deep Learning Techniques
+W4396667566	W4282580746	10.1109/inocon60754.2024.10511679	2024	V4-0254	found	An Approach to Detect and Classify Potentially Suspicious Activity from Real-Time Log Data using Anomaly Detection Methods
+W4409156003	W4282580746	10.1109/trustcom63139.2024.00349	2024	V4-0236	found	LogContrast: Log-based Anomaly Detection Using BERT and Contrastive Learning
+W4407639183	W4282580746	10.1109/icbir61386.2024.10875934	2024	V4-0609	found	Decision Tree for Boosting Firewall Accuracy: Optimizing Action Classification for Enhanced Cybersecurity
+W4408018824	W4282580746	10.1109/punecon63413.2024.10895282	2024	V4-0725	found	FLARE: Federated Learning And Resilient Encryption for Firewalls
+W7124880880	W4282580746	10.1109/silcon67893.2025.11327363	2025	V4-0553	found	Enhancing Network Security by Integrating Machine Learning Algorithms with Firewall Systems to Detect Cyber Attacks
+W4413179837	W4282580746	10.1109/netcrypt65877.2025.11102747	2025	V4-0259	found, excluded in screening	Threat Visibility Optimisation
+W4388405219	W2802696180	10.1109/kse59128.2023.10299410	2023		indexed, not returned by the queries, abnormal log messages of routers, the text names neither security nor firewall logs	Effective Classification for Logs of Routers Based on MLP Neural Networks
+W4283687502	W2802696180	10.23919/mipro55190.2022.9803394	2022		indexed, not returned by the queries, application detection from firewall logs, method named classification only	Detecting network applications using firewall logs
+W4416923780	W2802696180	10.1109/indiscon66021.2025.11252269	2025		indexed, not returned by the queries, generation of log messages for security monitoring, the text names no security log	Intelligent Log Message Generation: Enhancing System Monitoring with Transformer-Based Models
+W7246290901	W4282580746	10.58830/ozgur.pub1658	2026		not eligible, book	Algorithmic Transformation in Practice: Applications, Evaluation, and Governance of Artificial Intelligence and Digital Technologies
+W4387065233	W4282580746	10.4018/978-1-6684-8666-5.ch005	2023		not eligible, book chapter	Classification of Firewall Log Files Using Supervised Machine Learning Techniques
+W7246609784	W4282580746	10.58830/ozgur.pub1658.c7245	2026		not eligible, book chapter	Machine Learning–Based Cyber Attack Detection Through Log Analysis: Architecture and Benchmark Evaluation for an OPNsense-Based Firewall
+W7131970550	W2802696180		2021		not eligible, language Indonesian	Kombinasi Metode K-Nearest Neighbor dengan Cosine Similarity untuk Prediksi Serangan Firewall pada Jaringan Komputer
+W4405903597	W4282580746		2024		not eligible, language Turkish	Güvenlik Duvarlarındaki Ağ Trafiği Log Kayıtlarının Analizinde Açıklanabilir Yapay Zekâ ve Derin Sinir Ağlarının Kullanımı: Karşılaştırmalı Bir Analiz
+W4310376590	W2802696180	10.54607/hcmue.js.19.11.3625(2022)	2022		not eligible, language Vietnamese	DÒ TÌM BẤT THƯỜNG THIẾT BỊ ĐỊNH TUYẾN BẰNG KĨ THUẬT PHÂN LỚP
+W4213331198	W2802696180	10.31224/osf.io/pm3hy	2024		not eligible, preprint	Optimal feature selection for firewall log analysis using Machine learning and Hybrid Metaheuristic algorithms
+W4399598928	W4282580746	10.21203/rs.3.rs-4508259/v1	2024		not eligible, preprint	Firewall Log Classification: Leveraging Feature Selection and Stacking Ensemble
+W7162786222	W4282580746	10.5281/zenodo.20443250	2026		not eligible, unreviewed deposit	AI-Based Smart Firewalls: Intelligent Network Security Using Machine Learning and Behavioral Analysis
+W4213184629	W2802696180	10.1109/access.2022.3152549	2022		off topic	Landscape of Automated Log Analysis: A Systematic Literature Review and Mapping Study
+W7204186428	W2802696180	10.3390/smartcities9100171	2026		off topic	A Multi-Layer Security Architecture for Smart-City IoT with Measured Limits: Edge Intrusion Detection, Screened Federated Learning and Ledger-Anchored Model Provenance
+W4410853514	W2802696180	10.1109/ecce64574.2025.11013238	2025		off topic	Network Traffic Anomaly Detection using Deep Learning and Explainable AI
+W4318147774	W2802696180	10.1109/bigdata55660.2022.10020425	2022		off topic	Federated XGBoost on Sample-Wise Non-IID Data
+W4414647923	W2802696180	10.1109/rusautocon65989.2025.11177389	2025		off topic	Impact Evaluation of Data Poisoning Attacks on Active Learning Models
+W4362559185	W2802696180	10.3390/electronics12071689	2023		off topic	Clustering Algorithms for Enhanced Trustworthiness on High-Performance Edge-Computing Devices
+W4400524910	W2802696180	10.1109/access.2024.3426959	2024		off topic	The Usage of Template Mining in Log File Classification
+W4391583930	W2802696180	10.1109/icdmw60847.2023.00018	2023		off topic	Combining Self-labeling with Selective Sampling
+W3198484825	W2802696180	10.1007/s41870-021-00733-8	2021		off topic	A hybrid model for data security and preserving anonymity using machine learning
+W4377970079	W2802696180	10.1109/ieecon56657.2023.10127042	2023		off topic	Swine Body Temperature Monitoring System
+W4385465273	W2802696180	10.21608/bjas.2023.201933.1130	2023		off topic	Recent Studies and A Review about Malware detection and classification by using Artificial Intelligence Techniques
+W4400127907	W2802696180	10.54654/isj.v1i21.1035	2024		off topic	Speeding up data processing on firewall using FPGA
+W4414898425	W2802696180	10.1109/cluster59342.2025.11186454	2025		off topic	CFseq: A Framework for Constructing Compression-Friendly Field Sequences for Network Logs
+W4313572588	W4282580746	10.1007/s13278-022-01020-5	2023		off topic	Machine learning-based social media bot detection: a comprehensive literature review
+W4391333914	W4282580746	10.1016/j.eij.2024.100445	2024		off topic	Ransomware detection based on machine learning using memory features
+W4361009432	W4282580746	10.3390/s23073467	2023		off topic	Phishing URLs Detection Using Sequential and Parallel ML Techniques: Comparative Analysis
+W4376628853	W4282580746	10.1016/j.eij.2023.05.006	2023		off topic	Click fraud detection for online advertising using machine learning
+W4390347459	W4282580746	10.3390/s24010189	2023		off topic	Android Ransomware Detection Using Supervised Machine Learning Techniques Based on Traffic Analysis
+W4313427545	W4282580746	10.3390/jsan12010004	2022		off topic	AI-Based Techniques for Ad Click Fraud Detection and Prevention: Review and Research Directions
+W4387457859	W4282580746	10.3390/computers12100202	2023		off topic	An Information Security Engineering Framework for Modeling Packet Filtering Firewall Using Neutrosophic Petri Nets
+W4410283059	W4282580746	10.18280/ijsse.150303	2025		off topic	Click Fraud Detection in Online Advertising: A Comparative Study of Machine Learning Models
+W4327948404	W4282580746	10.3390/jsan12020027	2023		off topic	Machine Learning-Based Detection for Unauthorized Access to IoT Devices
+W4407638558	W4282580746	10.1109/tnsm.2025.3541384	2025		off topic	Domain Tailored Large Language Models for Log Mask Prediction in Cellular Network Diagnostics
+W4412107019	W4282580746	10.1109/access.2025.3587029	2025		off topic	Convolutional Versus Large Language Models for Software Log Classification in Edge-Deployable Cellular Network Testing
+W4316012757	W4282580746	10.1109/cicn56167.2022.10008340	2022		off topic	Fake News Detection Using Machine Learning Models
+W4386963807	W4282580746	10.17762/ijritcc.v11i6.7558	2023		off topic	Robust and Reliable Security Approach for IoMT: Detection of DoS and Delay Attacks through a High-Accuracy Machine Learning Model
+W4390276068	W4282580746	10.31449/inf.v47i4.4942	2023		off topic	Deep Learning Models in Computer Data Mining for Intrusion Detection
+W4404038090	W4282580746	10.1007/978-3-031-73110-5_42	2024		off topic	Machine Learning for Intrusion Detection Systems: A Systematic Literature Review
+W4362496944	W4282580746	10.1109/aisc56616.2023.10085419	2023		off topic	A Survey on Firewall for cloud security with Anomaly detection in Firewall Policy
+W4389670888	W4282580746	10.1145/3633083.3633212	2023		off topic	Explainability in NLP model: Detection of Covid-19 Twitter Fake News
+W4399299370	W4282580746	10.25271/sjuoz.2024.12.2.1204	2024		off topic	THE EFFECT OF FEATURE EXTRACTION ON COVID-19 CLASSIFICATION
+W4379875382	W4282580746	10.1109/icaaic56838.2023.10140512	2023		off topic	Accurate Click Fraud Rapid Detection of AD Requests for Smartphone Platforms
+W4394845427	W4282580746	10.52783/jes.756	2024		off topic	An Approach for Detecting Security Attacks using Machine Learning in IoT Environment
+W4403489595	W4282580746	10.53555/ecb/2022.11.10.44	2022		off topic	CLOUD FIREWALL RULE INCONSISTENCIES RESOLUTION AND TIME ANALYSES
+W4412788361	W4282580746	10.30857/2786-5371.2025.2.2	2025		off topic	Impact of log file processing on learning speed and defect classification accuracy
+W7152980145	W4282580746	10.64771/jsetms.2026.v03.i04.pp500-510	2026		off topic	QSLIM: A Quantum-Enhanced Super sparse Learning Framework for High-Precision Network Intrusion Classification
+W7153248439	W4282580746	10.64751/ajaccm.2026.v6.n2.pp453-463	2026		off topic	SecureFlow Analyzer: Live Packet Inspection and Threat Detection Framework
+W7172548862	W4282580746	10.21203/rs.3.rs-10586406/v1	2026		off topic	Near-Deterministic Reconstruction of Enterprise Firewall Decisions for Policy Audit: Proxy Structure, Context Shift, and Residual Uncertainty
+W7203837978	W4282580746	10.25045/forensic.gov.2026.11	2026		off topic	Kiberinsidentlərin Analizi, Təsnifatı və Rəqəmsal Ekspertizası
+W7216789947	W4282580746		2024		off topic	Identification of Illegal Access to Internet of Things and Personal Devices
+W7223122511	W4282580746	10.12720/jait.17.10.1919-1935	2026		off topic	Traffic-adaptive Field Ordering for Improving Tree-rule Firewall Performance
+W7224116489	W4282580746	10.56975/ijedr.v14i4.310018	2026		off topic	FLAMES: A Firewall Learning and Monitoring Engine Simulator
+W7216785587	W4282580746		2024		relevant, not indexed in the three databases, anomaly detection in SIEM	Machine Learning-Driven Anomaly Detection: Strengthening Siem Tools For Robust Cyber Defense
+W7215728843	W4282580746	10.61944/bids.v5i1.163	2026		relevant, not indexed in the three databases, classification of the public firewall data	Explainable Machine Learning for Multi-Class Classification of Internet Firewall Traffic
+W4404884528	W4282580746	10.55041/ijsrem39264	2024		relevant, not indexed in the three databases, firewall decision support	Machine Learning Algorithm as a Firewall Decision and Reinforcement in Market Segmentation and Big Data
+W3208693819	W2802696180	10.1007/978-981-16-5301-8_3	2021		relevant, not indexed in the three databases, firewall log classification	Multiclass Classification of Firewall Log Files Using Shallow Neural Network for Network Security Applications
+W4414217915	W4282580746	10.11591/ijece.v15i5.pp4785-4802	2025		relevant, not indexed in the three databases, firewall log classification	Anomaly-based intrusion detection leveraging optimized firewall log analysis: a real-time machine learning solution
+W4389341634	W2802696180	10.17762/ijritcc.v11i10.8574	2023		relevant, not indexed in the three databases, firewall log classification	Cyber security Reinforcement through Firewall Log Analysis and Machine Learning
+W7108367571	W4282580746	10.5753/eniac.2025.14281	2025		relevant, not indexed in the three databases, firewall log classification in streams	Growing Self-Organizing Maps for Firewall Log Classification in Data Streams
+W4400383560	W2802696180	10.21608/ifjsis.2024.259436.1051	2024		relevant, not indexed in the three databases, pattern mining in firewall logs	Data Mining-Driven Framework for Effective Firewall Log Management

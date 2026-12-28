@@ -1,0 +1,67 @@
+{
+ "codes": [
+  {
+   "id": "V4-0696",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (68,661 records, 42 features)",
+   "models": "AdaBoost, KNN, Naive Bayes with Dragonfly-Bat union feature selection",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "records of normal (32734 records) and attack (35927 records) network traffic",
+    "leak": "then applied to the test portion to avoid data leakage"
+   },
+   "note": "Leakage handled only by fitting preprocessing on training folds; feature selection appears to run on the full dataset before the split."
+  },
+  {
+   "id": "V4-0703",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "unnamed benchmark intrusion detection datasets",
+   "models": "unspecified ML-enhanced firewall (classification and anomaly detection)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.7,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Algorithms and datasets never named; accuracy given only per attack type, best is DDoS; no overall accuracy."
+  }
+ ]
+}

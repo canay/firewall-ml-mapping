@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "data_own",
+   "value": "N",
+   "quote": "The dataset used in this study is the “UNSW-NB15” dataset",
+   "why": "Experiments evaluate only UNSW-NB15; claimed SOC logs lack any dataset details or results."
+  },
+  {
+   "item": "cm",
+   "value": "Y",
+   "quote": "Fig. 4 shows the confusion matrix generated from the test dataset",
+   "why": "Fig. 4 and its discussion report the authors' model confusion matrix results."
+  },
+  {
+   "item": "split_none",
+   "value": "N",
+   "quote": "The dataset was split into 70% training, 15% validation, and 15% testing subsets",
+   "why": "Paper states 70% training, 15% validation, 15% testing split and predefined holdout counts."
+  },
+  {
+   "item": "data_open",
+   "value": "Y",
+   "quote": "the “UNSW-NB15” dataset, a well-known benchmark dataset",
+   "why": "The only dataset described and evaluated in experiments is the public UNSW-NB15 benchmark."
+  }
+ ]
+}

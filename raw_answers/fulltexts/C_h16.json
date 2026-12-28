@@ -1,0 +1,66 @@
+{
+ "codes": [
+  {
+   "id": "V4-0703",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 and NSL-KDD",
+   "models": "Unspecified ML-enhanced firewall (decision tree, SVM, random forest, deep learning named)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.7,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Accuracy given only per attack type; best is DDoS. Model behind results not identified. Feature selection and incremental learning described, not evaluated."
+  },
+  {
+   "id": "V4-0732",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, 65,532 log records, Firat University Palo Alto 5020",
+   "models": "Decision tree (C4.5); multi-class classifier, ANN, SVM, OneR, PSO, ZeroR",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.839,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "1 Allow Authorize internet traffic 37640 2 Drop"
+   },
+   "note": "Tree interpretability claimed; Fig. 1 captioned as learning a tree, but no extracted rules or explanation output in text. F-measure averaging unspecified."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "mn_sum",
+   "quote": "",
+   "value": "N",
+   "why": "Setup mentions macro averages, but results report only plain accuracy, precision, recall, and F1."
+  },
+  {
+   "item": "lim",
+   "quote": "extend validation to additional datasets and live serverless environments to reinforce exter- nal validity",
+   "value": "Y",
+   "why": "Authors acknowledge CICIDS2017 validation needs additional datasets and live serverless testing for external validity."
+  }
+ ]
+}

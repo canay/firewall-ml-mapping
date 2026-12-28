@@ -1,0 +1,135 @@
+{
+ "codes": [
+  {
+   "id": "V6-0067",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Sandbox firewall logs from simulated pre-ransomware attacks",
+   "models": "XGBoost, Random Forest, LSTM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.9,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "XGBoost accuracy is reported as 98.9% in Table I and 98.8% in the confusion-matrix discussion."
+  },
+  {
+   "id": "V6-0093",
+   "role": "C",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Unspecified banking network traffic",
+   "models": "Random Forest, SVM, CNN-LSTM",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Dashboard descriptions and qualitative performance claims provide no identifiable model evaluation results."
+  },
+  {
+   "id": "V6-0103",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 Wednesday traffic flows",
+   "models": "Isolation Forest with iptables and nftables",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Recall reaches 100%. Accuracy, confusion-matrix counts, execution time and memory figures lack numerical values in the supplied text."
+  },
+  {
+   "id": "V6-0104",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "UTEQ Hillstone Networks firewall logs",
+   "models": "SVM-RBF, SVM-Polynomial, KNN, Decision Tree",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 73.8,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "Normal 74.3% (878 instances), Botnet_Activity 16.4% (194 instances), and Other_Malware 9.3% (110 instances).",
+    "mn": "Table 2 reports per-class Precision, Recall, and F1-score for all four classifiers.",
+    "leak": "Feature selection was performed exclusively on the training set to prevent information leakage.",
+    "code": "downloaded at https: //www.mdpi.com/article/10.3390/a19070560/s1; File S1: Python 3.14 source code"
+   },
+   "note": "Confusion-matrix figures are referenced, but their cell counts are absent from the supplied text."
+  }
+ ]
+}

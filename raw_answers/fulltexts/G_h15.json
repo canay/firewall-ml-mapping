@@ -1,0 +1,78 @@
+{
+ "codes": [
+  {
+   "id": "V4-0698",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "1,000 ChatGPT-5-generated firewall rules in a simulated system context",
+   "models": "ChatGPT-5 with formal policy verification",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "xai": "Block external SSH from suspicious host"
+   },
+   "note": "The 96.3% verification pass rate measures generated rule compliance. Numerical latency values are absent from the supplied text."
+  },
+  {
+   "id": "V4-0699",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 Network Intrusion Dataset, Kaggle copy",
+   "models": "LSTM, CNN, decision tree, SVM",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "it accurately identified 9,989 and 9,982 incidents out of 10,000, respectively",
+    "mn": [
+     "F1-score, Accuracy, Precision, Recall, and Macro Averages were employed",
+     "With 0.98 precision and 0.99 recall, the DoS category likewise performed well"
+    ]
+   },
+   "note": "Reported test class sizes differ despite the described equal-size undersampling procedure."
+  }
+ ]
+}

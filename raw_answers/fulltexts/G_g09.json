@@ -1,0 +1,80 @@
+{
+ "codes": [
+  {
+   "id": "V4-0656",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "Web-crawled alcoholic and nonalcoholic drink images with synthetic augmentation",
+   "models": "GoogLeNet CNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 97.6469,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "leak": "The images with less than 5% of differences were eliminated.",
+    "dep": "Tests were performed on many websites, including social media platforms"
+   },
+   "note": "Training accuracy was 97.6469%. Independent testing on 154501 images yielded 94.0065% accuracy. Split proportions were specified without randomization details."
+  },
+  {
+   "id": "V4-0693",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "B",
+    "X"
+   ],
+   "data_name": "CSE-CIC-IDS2018 and Kaggle Cyber Threat Intelligence",
+   "models": "Random Forest and Logistic Regression soft voting, XGBoost, DT, Naïve Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "B",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "It encompasses both benign traffic (approximately 83% of records)",
+    "mn": [
+     "The analysis was conducted on balanced accuracy scores derived from predictions",
+     "Precision, recall, and F1-scores remain consistently high for both classes"
+    ]
+   },
+   "note": "The 99% accuracy preceded balancing and accompanied malicious recall of 0.07. The authors emphasize 95% and 98% accuracy in their conclusions."
+  }
+ ]
+}

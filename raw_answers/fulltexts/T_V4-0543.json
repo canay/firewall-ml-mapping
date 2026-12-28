@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "cm",
+   "quote": "Fig. 6. Confusion matrix for the machine learning model",
+   "value": "Y",
+   "why": "Figure 6 in Results shows the confusion matrix for the authors' ML model."
+  }
+ ]
+}

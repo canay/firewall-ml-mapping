@@ -1,0 +1,72 @@
+{
+ "codes": [
+  {
+   "id": "V6-0030",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, reset-both removed, 65,478 sessions",
+   "models": "RF, logistic regression; Isolation Forest and LOF on allow traffic",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "M"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "allow = 37,640 (57.4%), deny = 14,987 (22.9%), drop = 12,851 (19.6%)",
+    "mn": "yields a stable three-class dataset where RF achieves perfect Macro-F1 = 1.00",
+    "leak": "Its sole purpose is to quantify label leakage"
+   },
+   "note": "Three-class task; also unsupervised anomaly detection (T) on allow sessions without labels. Three-rule non-ML baseline reaches 99.71%. RF full-feature accuracy inconsistent (0.9978 vs 1.00)."
+  },
+  {
+   "id": "V6-0055",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (82,332 instances, 45 features)",
+   "models": "Deep Q-Learning; Transformer, CNN-LSTM, BiLSTM, CNN, DNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 94,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Policy optimization in a simulated environment; accuracy is binary normal/attack classification. Confusion matrix sums to 74,000, not the stated 82,332. No real firewall rules described."
+  }
+ ]
+}

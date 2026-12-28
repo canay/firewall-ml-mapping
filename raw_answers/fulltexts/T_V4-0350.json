@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "acc",
+   "quote": "KNN has 100% training accuracy, although the model overfits slightly.",
+   "value": "Y",
+   "why": "Section X.B explicitly reports 100% training accuracy for the authors' evaluated KNN model."
+  }
+ ]
+}

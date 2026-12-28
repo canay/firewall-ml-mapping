@@ -1,0 +1,77 @@
+{
+ "studies": [
+  {
+   "id": "V4-0536",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall dataset, 65,532 records",
+   "best_acc": 99.75,
+   "best_model": "Decision Tree",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "The feature column Action acted as the variable to be predicted in our problem.",
+   "quote_acc": "R. M. Elbasiony[7] Accuracy = 98.3% Accuracy =\n99.75%"
+  },
+  {
+   "id": "V4-0538",
+   "target": "Firewall action (accept, reject, drop, TCP-Reset)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall dataset, 65,532 Firat University Palo Alto 5020 records",
+   "best_acc": 99.8,
+   "best_model": "Heterogeneous stacking ensemble with Random Forest meta-classifier",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "four firewall action labels i.e. accept, reject, drop, TCP-Reset.",
+   "quote_acc": "performed best with a Precision value of 91% and an accuracy score of 99.8%."
+  },
+  {
+   "id": "V4-0384",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall dataset, 65,532 records",
+   "best_acc": 99.84,
+   "best_model": "Maximum Decision Tree (CART)",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "The response variable is the action of the firewall, which have the following 4 classes:",
+   "quote_acc": "we have chosen the maximum tree as the best model, which has an accuracy of 0.9984.",
+   "note": "The test section also reports 99.83%. Simulated attack predictions lack independent firewall ground truth, so they do not establish external validation."
+  },
+  {
+   "id": "V4-0483",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall dataset, 65,532 records",
+   "best_acc": 98.29,
+   "best_model": "TPSO-DNN",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "Action allow, deny, drop, reset-both Class label",
+   "quote_acc": "In the case of TPSO-DNN models, the accuracy can reach 98.29%.",
+   "note": "Test results report 98.29%, comparison table 98.2985%, and conclusion 99.29%. Results mention 66,532 instances, conflicting with dataset description and class counts."
+  },
+  {
+   "id": "V4-0544",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall dataset obtained through Kaggle, 65,532 records",
+   "best_acc": 99.85,
+   "best_model": "Random Forest",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "each record shows a decision the firewall took, such as ‘allow’, ‘deny’, ‘drop’, or ‘reset-both’.",
+   "quote_acc": "Among all models tested, Random Forest performed best with a 99.85% test accuracy after hyperparameter tuning via GridSearchCV.",
+   "note": "Table V reports 0.998474, equivalent to 99.8474%. The paper identifies Kaggle as its dataset source."
+  }
+ ]
+}

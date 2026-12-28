@@ -1,0 +1,143 @@
+{
+ "codes": [
+  {
+   "id": "V4-0734",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "B",
+    "O"
+   ],
+   "data_name": "NSL-KDD, CICIDS2017, own School-Firewall campus traffic",
+   "models": "FedParallel (federated LSTM + Parallel Transformer), VTT, 1DCNN-BiLSTM, GRU-BWFA",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "Normal 67343 9711 DoS 45927 7458 U2R 52 200",
+    "mn": "AUC-PR achieves 97.84%, 96.38%, and 72.09%"
+   },
+   "note": "Text cut in the method and results sections; School-Firewall traffic mirrored at the campus exit firewall; only AUC-ROC and AUC-PR reported."
+  },
+  {
+   "id": "V4-0735",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CIC-DDoS2019 for training; generated DDoS attacks on Kubernetes testbed",
+   "models": "Decision Tree (in-kernel eBPF), Random Forest",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "Attacks were generated using hping3, Nmap, and Metasploit."
+   },
+   "note": "Evaluation is system-level (CPU, latency, throughput, memory); classification accuracy called high without a number; false negatives reported for MSSQL and UDP."
+  },
+  {
+   "id": "V4-0738",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "IFW-2019 Internet Firewall Data, 65,532 records",
+   "models": "Decision Tree, K-Nearest Neighbors",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 94.84,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Number of 37640 14987 12851 54 Records Description"
+   },
+   "note": "Confusion matrix, precision, recall and F1 are only in figures, values not in text; both 70/30 split and 10-fold cross-validation stated."
+  },
+  {
+   "id": "V4-0739",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "200 LLM-generated firewall rule sets, 100 rules each",
+   "models": "Gemini 2.5 Pro (detection), OpenAI o3 (generation), Grok3, DeepSeek R1 Distill",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "DeepSeek performs the worst, exhibiting a lower recall for correlation"
+   },
+   "note": "Prompted LLMs, no training or split; per-anomaly-type precision, recall and F1 appear only in figures, without values in the text."
+  }
+ ]
+}

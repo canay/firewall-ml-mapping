@@ -1,0 +1,45 @@
+{
+ "codes": [
+  {
+   "id": "V4-0313",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "Production AWS WAF, GuardDuty, SOC logs, AbuseIPDB and SANS ISC",
+   "models": "RF, XGBoost, SVM, LR, KNN, weighted voting ensemble",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.04,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "38,446 benign samples (85%) and 6,785 attacker samples (15%)",
+    "mn": "benign traffic classification and attacker detection is 0.97 and 0.98, respectively",
+    "leak": "distribution analysis, and leakage scrutiny to prevent the generation of bias",
+    "drift": "Concept drift is observed with the constant monitoring of model performance measures",
+    "dep": "Experimental data of our production setup indicate the following latency distribution"
+   },
+   "note": "Labelling thresholds overlap with reported predictive features despite stated leakage scrutiny. Production latency is reported, while operational false-positive impact remains future work."
+  }
+ ]
+}

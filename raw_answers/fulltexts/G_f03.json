@@ -1,0 +1,136 @@
+{
+ "codes": [
+  {
+   "id": "V4-0082",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X"
+   ],
+   "data_name": "Stanford backbone network configuration and ARP data",
+   "models": "Logistic regression",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {},
+   "note": "Logic-generated labels validate policy anomalies. ML results tables are cut. Data availability statements contradict each other."
+  },
+  {
+   "id": "V4-0107",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "IW-IB-5GNET emulated B5G network and CopulaGAN synthetic samples",
+   "models": "Random forest, XGBoost, SVM, KNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.1,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "OVS represents the 90% of the rows while TC and iptables 6% and 4%"
+   },
+   "note": "Predicts optimal datapath technology for each firewall rule. Train and test counts are reported without an explicit randomization method."
+  },
+  {
+   "id": "V4-0160",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "?"
+   ],
+   "data_name": "intrusion_detection_data.csv with legitimate and intrusive packets",
+   "models": "Random forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Best accuracy is from five Random Forest sessions. Alternative algorithm performances are explicitly described as estimates."
+  },
+  {
+   "id": "V4-0243",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "G"
+   ],
+   "data_name": "Sandbox-generated benign and malicious application system call traces",
+   "models": "GraphSAGE-TCN, GCN, CNN-LSTM, LSTM, SVM, random forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.4,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "Metric Benign Malicious Macro Avg. Precision 0.96 0.94 0.95",
+    "leak": "no future information is leaked into their predictions"
+   },
+   "note": "Firewall logs appear only in the abstract. Experiments classify system call traces. Table 3 reports 96.4% accuracy despite an earlier 98.2 entry."
+  }
+ ]
+}

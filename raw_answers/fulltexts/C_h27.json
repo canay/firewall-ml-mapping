@@ -1,0 +1,66 @@
+{
+ "codes": [
+  {
+   "id": "V6-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X"
+   ],
+   "data_name": "Snort 3 Community Ruleset; Internet Topology Zoo (NSFNET, Abvt, Geant2001)",
+   "models": "PPO+C6 (constrained PPO, MLP), unconstrained PPO; ILP and Greedy baselines",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Reinforcement learning for firewall rule placement in simulation, not classification; metrics are active nodes, resiliency compliance and time; no train-test split described."
+  },
+  {
+   "id": "V6-0289",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CIC-IDS2017 (Kaggle copy)",
+   "models": "XGBoost + BiGRU fusion (SIF-CCA); LSTM, CNN, XGBoost, RF",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.0,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "80:20 split, randomness not stated; duplicates removed for integrity and computation, not evaluation validity; cross-cloud latency comes from simulated invocations, not live deployment."
+  }
+ ]
+}

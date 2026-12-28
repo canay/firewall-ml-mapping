@@ -1,0 +1,68 @@
+{
+ "codes": [
+  {
+   "id": "V4-0439",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "Kaggle Cybersecurity Attacks and simulated network traffic",
+   "models": "Decision trees, random forests, SVM, neural networks, Isolation Forest, autoencoders",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Results use simulated traffic. The authors do not identify which model achieved the reported accuracy."
+  },
+  {
+   "id": "V4-0452",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "U"
+   ],
+   "data_name": "Indonesian Ministry of Public Works firewall logs and UCI Internet Firewall Data",
+   "models": "Stacking with XGBoost meta-learner, ID3, random forest, XGBoost",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "N",
+   "ev": {},
+   "note": "Primary labels combine severity, action and application risk. Secondary labels derive from actions. Both datasets undergo separate training and testing."
+  }
+ ]
+}

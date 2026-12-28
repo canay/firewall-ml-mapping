@@ -1,0 +1,142 @@
+{
+ "codes": [
+  {
+   "id": "V4-0247",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Own Fortigate firewall logs, 4 million messages; simulated anomalies in test",
+   "models": "GAN (bidirectional LSTM, Doc2Vec or binary encoding); LSTM-Autoencoder; ARIMA",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.8,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "log messages was used for the purpose of testing which contained 10,207 anomalies"
+   },
+   "note": "80/20 split, method not stated. Confusion counts only in running text. Time value is training time only. Anomalies were injected by the authors."
+  },
+  {
+   "id": "V4-0254",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Fortinet FortiGuard firewall log sample, 380,837 lines, public hackathon link",
+   "models": "Isolation Forest, Elliptic Envelope, LOF; Voting (RF, XGBoost, LightGBM), SVC",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 96,
+   "mn": [
+    "P"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Safe Logs (Normal Data) 289404 Threat Logs (Anomalous Data) 13665",
+    "mn": "Area Under the Precision-Recall Curve",
+    "code": "Repo Link: https://github.com/asengupta07/Network-Traf?c- Anomaly-Detection 8 Authorized"
+   },
+   "note": "Results section cut; accuracy derived from stated 4% error margin; AUC-PR and confusion matrix listed as metrics, values not visible. Labels are author-made."
+  },
+  {
+   "id": "V4-0267",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data, 65,532 instances",
+   "models": "LightGBM, Random Forest, KNN, stacking, MLP, AdaBoost, linear SVM, logistic regression",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Main metric is multi-class log loss (best 0.0083). Class distribution and confusion, precision and recall matrices appear only in figures; values not visible."
+  },
+  {
+   "id": "V4-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "Kaggle Internet Firewall Data Set (described as over a million records); simulated traffic",
+   "models": "FireRL (Deep Q-Network); baselines HSF, OWASP",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Data description does not match the 65,532-session set. Accuracy and latency are plotted in figures; numeric values not visible, text partly cut."
+  }
+ ]
+}

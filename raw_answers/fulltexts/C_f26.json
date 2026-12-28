@@ -1,0 +1,137 @@
+{
+ "codes": [
+  {
+   "id": "V6-0190",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "B"
+   ],
+   "data_name": "NSL-KDD and CIC-IDS2017 combined, replayed in a Mininet SDN testbed",
+   "models": "DQN agent with hybrid LSTM-CNN; baselines CNN, LSTM, standard ML",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Only a relative accuracy gain (3.6% over LSTM) is stated; absolute accuracy appears only in a figure without values."
+  },
+  {
+   "id": "V6-0198",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Firewall windows from five institutions, Moroccan research and education network",
+   "models": "Personalized FedAvg one-class autoencoder; One-Class SVM, PCA, LOF, Isolation Forest",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "learns from pre-incident baseline windows; fitted preprocessing and anomaly-score calibration are baseline-only",
+    "leak": "removed so the model cannot read the externally reported event context"
+   },
+   "note": "Label-free study; reports score separation, not accuracy. Window counts are per time context, not class. Feature deviations are explicitly not model attributions."
+  },
+  {
+   "id": "V6-0205",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "G"
+   ],
+   "data_name": "Atomic Red Team replays in VMware testbed; lifecycles from CTI reports",
+   "models": "LoRA-tuned Gemma 3-4B, AttackGPT-8B, Llama 3-8B; Bi-LSTM, LCS baselines",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 76.5,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "code": "publicly available as open-source code on GitHub"
+   },
+   "note": "Firewall is one of four telemetry sources. Best accuracy is for short lifecycles; dataset and result passages are cut."
+  },
+  {
+   "id": "V6-0207",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "O",
+    "G"
+   ],
+   "data_name": "CSIC 2010, ECML/PKDD 2007, own production HTTP requests, synthetic set",
+   "models": "Fine-tuned transformer LLM; compared with ModSecurity, AWS WAF, commercial WAF",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 96.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dist": "contains over 36,000 normal requests and 25,065 anomalous requests"
+   },
+   "note": "Results text is partly cut; only false positive rates per attack type are visible. Stated limitations concern the system, not the evaluation."
+  }
+ ]
+}

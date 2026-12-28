@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "split into training and testing sets with a test size of 20%",
+   "value": "N",
+   "why": "Paper explicitly reports an 80% training and 20% testing split."
+  }
+ ]
+}

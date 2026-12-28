@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "Our data was divided into 70% train data and 30% testing data.",
+   "value": "N",
+   "why": "The paper explicitly reports a 70% training and 30% testing split ratio."
+  }
+ ]
+}

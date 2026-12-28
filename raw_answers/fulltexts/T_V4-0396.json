@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "lat",
+   "quote": "For on-premises inference, a single CPU core processes ~thousands of events/second",
+   "value": "N",
+   "why": "Discussion gives only unmeasured ballpark estimates, not a measured time, throughput, or resource value."
+  }
+ ]
+}

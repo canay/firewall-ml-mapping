@@ -1,0 +1,66 @@
+{
+ "codes": [
+  {
+   "id": "V4-0703",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 and NSL-KDD",
+   "models": "Decision trees, SVM, random forests, deep learning, clustering",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.7,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Best accuracy is for DDoS detection. No aggregate accuracy or individual model comparison is reported."
+  },
+  {
+   "id": "V4-0732",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, Firat University Palo Alto 5020",
+   "models": "C4.5 decision tree, multiclass classifier, ANN, SVM, OneR, PSO, ZeroR",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.839,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Instance Number 1 Allow Authorize internet traffic 37640"
+   },
+   "note": "Tree interpretability is claimed, but the supplied text shows no learned decision rules."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "codes": [
+  {
+   "id": "V6-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "Internet Topology Zoo, Snort 3 Community Ruleset, simulated placement episodes",
+   "models": "PPO+C6, PPO, ILP, greedy heuristics",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "The reported 100% measures resiliency constraint satisfaction, not classification accuracy."
+  },
+  {
+   "id": "V6-0289",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CIC-IDS2017 from Kaggle",
+   "models": "XGBoost-BiGRU ensemble, LSTM, CNN, XGBoost, random forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 98.0,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "The 80:20 split lacks a stated sampling method. Cross-cloud invocations were simulated. Duplicate removal was attributed to integrity and computational efficiency."
+  }
+ ]
+}

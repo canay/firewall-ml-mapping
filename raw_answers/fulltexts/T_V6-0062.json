@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "data_own",
+   "quote": "MLAF framework was implemented in the current security architecture of a medium-sized organization",
+   "value": "Y",
+   "why": "Pilot deployment tested MLAF on replicated firewall traffic from an organization."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "Mentions XAI and an analyst dashboard, but shows no explanation or feature ranking."
+  },
+  {
+   "item": "drift",
+   "quote": "",
+   "value": "N",
+   "why": "Claims adaptive thresholding handles traffic variation, but reports no experimental drift measurement."
+  },
+  {
+   "item": "data_open",
+   "quote": "available from the corresponding author upon reasonable request",
+   "value": "N",
+   "why": "Only a sample dataset is linked; processed datasets and pilot traffic are unshared."
+  }
+ ]
+}

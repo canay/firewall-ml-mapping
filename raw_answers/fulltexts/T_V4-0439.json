@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "fw",
+   "quote": "firewall logs to detect anomalies and potential security breach",
+   "value": "T",
+   "why": "The model uses firewall logs as input features to detect anomalies and threats."
+  },
+  {
+   "item": "split_none",
+   "quote": "implementation of cross-validation techniques for maintaining good performance on unobserved data",
+   "value": "N",
+   "why": "Paper states a training, validation, and testing split plus cross-validation techniques."
+  },
+  {
+   "item": "data_open",
+   "quote": "The results were obtained through simulated network traffic scenarios and various attack patterns",
+   "value": "N",
+   "why": "Kaggle dataset is public, but evaluation results use unshared simulated traffic with no link."
+  }
+ ]
+}

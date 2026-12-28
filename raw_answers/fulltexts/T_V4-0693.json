@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "fw",
+   "quote": "external AI analysis plane that applies NLP and ensemble learning for malware detection",
+   "value": "T",
+   "why": "Separate AI plane detects malware in NGFW logs and traffic alongside conventional firewall."
+  },
+  {
+   "item": "mn_sum",
+   "quote": "",
+   "value": "N",
+   "why": "ANOVA mentions balanced accuracy scores, but no listed summary metric value is reported."
+  }
+ ]
+}

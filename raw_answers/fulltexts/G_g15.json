@@ -1,0 +1,77 @@
+{
+ "codes": [
+  {
+   "id": "V6-0211",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic iptables/netfilter logs and simulated SIEM traffic",
+   "models": "LoRA fine-tuned Foundation-Sec-8B",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "75 containing attacks, 5 containing only benign traffic"
+   },
+   "note": "Evaluates backdoor mitigation in firewall-log analysis. Attack success and task utility retention are distinct from classification accuracy."
+  },
+  {
+   "id": "V6-0296",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Enterprise VLAN FortiGate logs, Wireshark captures and T-Pot honeypot events",
+   "models": "CNN-AE, CNN-LSTM-AE, LSTM-AE, dense AE, Isolation Forest, One-Class SVM, Random Forest",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "46 of 64 devices in the corresponding ten-day sub-window",
+    "mn": "the proposed model attains ROC-AUC 0.9981 and PR-AUC 0.9991",
+    "split": "10 d of training and 5 d of test",
+    "leak": "Removing the firewall’s own threat features (crscore, crlevel, action)",
+    "drift": "indicates measured but real late-window drift",
+    "dep": "Our Proxmox-based virtualization infrastructure processed 7.9 million traffic records over fifteen days"
+   },
+   "note": "Evaluation uses pseudo-labels and an operational office/IT VLAN. Generalization to IoT surveillance devices remains unverified."
+  }
+ ]
+}

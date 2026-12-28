@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "dist",
+   "quote": "",
+   "value": "N",
+   "why": "Rule generation lacks classes; Snort mixes approximate sources and categories, nftables gives none."
+  },
+  {
+   "item": "split_none",
+   "quote": "the dataset was partitioned into 80% training, 10% validation, and 10% test subsets",
+   "value": "N",
+   "why": "Section 3.4 specifies an 80% training, 10% validation, and 10% test holdout split."
+  }
+ ]
+}

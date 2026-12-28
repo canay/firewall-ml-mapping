@@ -1,0 +1,79 @@
+{
+ "studies": [
+  {
+   "id": "V4-0315",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, 65,532 sessions from Firat University",
+   "best_acc": 84.09,
+   "best_model": "Random Forest",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "The parameters \"allow,\" \"deny,\" \"drop,\" and \"reset-both\" have been implemented for the \"Action\" class.",
+   "quote_acc": "RF Accuracy 84.09% 81.82% 75.00%",
+   "note": "The highest accuracy was before attack. The paper describes undersampling but does not specify the train/test split."
+  },
+  {
+   "id": "V4-0009",
+   "target": "Firewall action (allow, drop, deny, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "Private organizational firewall logs, 1,048,576 original records, undersampled to 112,532",
+   "best_acc": 99.64,
+   "best_model": "Random Forest",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "Y",
+   "quote_target": "The action attribute was selected as the class attribute which takes four values of “Allow”, “Drop”, “Deny”, or “Reset-both”.",
+   "quote_acc": "the highest accuracy of 99.64% using the RF algorithm in the second experiment.",
+   "note": "Ten-fold cross-validation with 13 features. The authors explicitly excluded target-leaking and directly action-related attributes."
+  },
+  {
+   "id": "V4-0588",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "Palo Alto 5020 firewall logs, 65,428 records",
+   "best_acc": 99.84,
+   "best_model": "Simple Cart and NB tree",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "Allow, deny, drop and reset-both parameters were implemented for the action class.",
+   "quote_acc": "99.84% and it was achieved by the Simple Cart and NB tree algorithms.",
+   "note": "Ten-fold cross-validation. The paper reports 65,428 records. Deduplication appears only in its discussion of prior log-parsing research."
+  },
+  {
+   "id": "V4-0655",
+   "target": "Firewall action (allow, deny, drop, reset-both)",
+   "action": "Y",
+   "classes": 4,
+   "data": "UCI Internet Firewall Data, 65,532 sessions",
+   "best_acc": 100,
+   "best_model": "ANN without data balancing",
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "The aim is to train an ANN model to predict the ‘Action’ taken given the other network features.",
+   "quote_acc": "the model’s overall accuracy was still extremely high (1.00), as measured across a total of 13.107 samples.",
+   "note": "Table 4 reports 1.00 despite documented misclassifications and zero reset-both recall. The authors favor ANN with BorderlineSMOTE at 97%."
+  },
+  {
+   "id": "V6-0141",
+   "target": "Target versus outlier in neural network embeddings under distributional change",
+   "action": "N",
+   "classes": 1,
+   "data": "UCI Internet Firewall Data, 65,532 records, plus ELEC2, SINE1 and simulated data",
+   "best_acc": null,
+   "best_model": null,
+   "other_acc": null,
+   "shift": "N",
+   "leak": "N",
+   "quote_target": "For the evaluation, observations having Action = allow were treated as the target or reference class.",
+   "quote_acc": "ELS-SVDD and ESVDD signaled at the known change point, demonstrating prompt sensitivity to the introduced change.",
+   "note": "A four-class action network supplies embeddings to a one-class detector. Firewall evaluation measures detection delay under artificial label remapping, without reporting action accuracy."
+  }
+ ]
+}

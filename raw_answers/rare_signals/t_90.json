@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0055",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only average accuracy and overall asset detection, not listed metrics."
+ },
+ {
+  "id": "V4-0064",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Static deep learning model; neither measures nor handles concept drift."
+ },
+ {
+  "id": "V4-0093",
+  "item": "ext",
+  "quote": "NSRL, version 2024.12.1, used strictly as a benign baseline for false positive estimation",
+  "value": "Y",
+  "why": "Model is evaluated for false positives on separate benign NSRL dataset."
+ },
+ {
+  "id": "V4-0113",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Claims generic adaptability to evolving threats without measuring or handling drift."
+ },
+ {
+  "id": "V4-0140",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only reports detecting a majority of evasions without false alerts."
+ },
+ {
+  "id": "V4-0170",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Tests synthetic dataset transfer to real logs without measuring temporal drift."
+ },
+ {
+  "id": "V4-0197",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Averages plain Precision, F-value, and Recall across four datasets only."
+ },
+ {
+  "id": "V4-0241",
+  "item": "drift",
+  "quote": "deviating with respect to some characteristics while dynamically adapting to changes",
+  "value": "Y",
+  "why": "Time series method replaces fixed profiling by dynamically adapting to changes."
+ },
+ {
+  "id": "V4-0269",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Clusters URL campaigns and notes evasive tactics without measuring temporal drift."
+ },
+ {
+  "id": "V4-0318",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Explainable AI appears only in title with no method or output."
+ },
+ {
+  "id": "V4-0376",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports accuracy, downtime reduction, detection rate, and FPR; no listed metrics."
+ }
+]

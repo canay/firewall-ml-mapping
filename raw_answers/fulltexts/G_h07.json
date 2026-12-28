@@ -1,0 +1,78 @@
+{
+ "codes": [
+  {
+   "id": "V4-0350",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "X"
+   ],
+   "data_name": "AWS WAF, Guard Duty, SOC logs, Abuse DB and SANS feeds",
+   "models": "Random forest, SVM, linear regression ensemble, KNN, XGBoost",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "mn": "distribution of F1 scores for two labels Not Attacker and An Attacker",
+    "dep": "requests that have been blocked by the IP blacklist during the last three hours"
+   },
+   "note": "The only explicit numerical accuracy is KNN training accuracy. Deployment evidence is an AWS WAF blocking proof of concept."
+  },
+  {
+   "id": "V4-0384",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "UCI Internet Firewall Data and 1,000 simulated attack observations",
+   "models": "Maximum CART decision tree, bagging, random forest, pruned CART",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.86,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "dŽƚĂů ϯϳϲϰϬ ϭϰϵϴϳ ϭϮϴϱϭ ϱϰ ϲϱϱϯϮ",
+    "xai": "there is a single branch to predict an observation as the reset-both class"
+   },
+   "note": "Bagging achieved highest accuracy. Authors preferred maximum CART for reset-both AUC. Simulated attacks were evaluated against the learned model."
+  }
+ ]
+}

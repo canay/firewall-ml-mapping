@@ -1,0 +1,74 @@
+{
+ "codes": [
+  {
+   "id": "V6-0207",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "O",
+    "G"
+   ],
+   "data_name": "CSIC 2010, ECML/PKDD 2007, own production web requests, synthetic set",
+   "models": "Fine-tuned BERT-base (LLM-WAF); baselines ModSecurity, AWS WAF, commercial WAF",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 96.8,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "contains over 36,000 normal requests and 25,065 anomalous requests"
+   },
+   "note": "70/15/15 split plus cross-validation; randomization not stated. Accuracy not broken down by dataset. Only false positive rates are given per attack category."
+  },
+  {
+   "id": "V6-0214",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "500 Cloudflare Bot Management firewall log entries, one university web application",
+   "models": "Random Forest, Gradient Boosting, Decision Tree (tied); SVM, KNN, Gaussian NB",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "A",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "This procedure yields 360 benign entries (72.0%) and 140 threat entries (28.0%)",
+    "xai": "The DT classifier generated a single interpretable classification rule that reproduced the constructed labels",
+    "leak": "driven by the same group of variables used to construct the target label"
+   },
+   "note": "Label derived from WAF scores kept as inputs; leakage acknowledged and examined through feature importance, not removed. Average precision mentioned in methods, no values given."
+  }
+ ]
+}

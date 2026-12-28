@@ -1,0 +1,139 @@
+{
+ "codes": [
+  {
+   "id": "V4-0734",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "B",
+    "O"
+   ],
+   "data_name": "NSL-KDD, CICIDS2017, School-Firewall",
+   "models": "FedParallel federated LSTM and Parallel Transformer, VTT, 1DCNN-BiLSTM, GRU-BWFA",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "CICIDS2017 2260360 565090 84 School-Firewall 555640 373166 26",
+    "mn": "AUC-PR achieves 97.84%, 96.38%, and 72.09%."
+   },
+   "note": "The shuffled split is specified for the public benchmarks. School-Firewall split details are absent."
+  },
+  {
+   "id": "V4-0735",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CIC-DDoS 2019 and simulated Kubernetes DDoS traffic",
+   "models": "Decision Tree, Random Forest",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "split": "Attacks were generated using hping3, Nmap, and Metasploit."
+   },
+   "note": "Benchmark-trained model tested against generated attacks in Minikube. Evaluation emphasizes resource efficiency and reports false negatives without numerical accuracy."
+  },
+  {
+   "id": "V4-0738",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data IFW-2019",
+   "models": "Decision Tree, K-Nearest Neighbors",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 94.84,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Table 1 shows how the data are spread out among the different types"
+   },
+   "note": "Both 70/30 holdout and 10-fold cross-validation are reported. Confusion matrix and per-class metric values are absent from the supplied text."
+  },
+  {
+   "id": "V4-0739",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "200 LLM-generated firewall rule datasets with verified anomalies",
+   "models": "Gemini 2.5 Pro, OpenAI o3, Grok3, DeepSeek R1 Distill Llama 70B",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "o3 leads generation and Gemini leads detection. Requested anomaly counts are targets. Figures lack numerical per-class results in the supplied text."
+  }
+ ]
+}

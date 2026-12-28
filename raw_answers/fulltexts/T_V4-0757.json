@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_own",
+   "quote": "",
+   "value": "N",
+   "why": "Uses local Scapy captures, synthetic floods, and public PCAPs, not organizational logs."
+  },
+  {
+   "item": "dep",
+   "quote": "",
+   "value": "N",
+   "why": "Tested only on a local Windows 11 setup, without operational or pilot deployment."
+  },
+  {
+   "item": "lim",
+   "quote": "we were not able to make the attacks as complex as we would like",
+   "value": "Y",
+   "why": "Authors admit their generated attack traffic lacked desired complexity and accuracy."
+  }
+ ]
+}

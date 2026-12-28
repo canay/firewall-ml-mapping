@@ -1,0 +1,41 @@
+{
+ "codes": [
+  {
+   "id": "V6-0233",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data set (Firat University, Kaggle copy), 65,532 records",
+   "models": "MLP (ReLU, 200 hidden nodes, XGBoost-selected features); Sigmoid, Tanh, Linear variants",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "is the most frequent, with 37,640 records",
+    "mn": "with precision and recall exceeding 98% and an F1 reaching 99.94% for allow class"
+   },
+   "note": "Baselines in Table 7 come from cited papers. lim borderline: text admits weak minority-class results and defers other datasets to future work."
+  }
+ ]
+}

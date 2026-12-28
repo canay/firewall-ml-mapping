@@ -1,0 +1,64 @@
+{
+ "codes": [
+  {
+   "id": "V6-0093",
+   "role": "C",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Unspecified banking network traffic",
+   "models": "Random Forest, SVM, CNN-LSTM",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Qualitative dashboard claims only. Benchmark training, pilot deployment and drift mitigation are described as plans."
+  },
+  {
+   "id": "V6-0103",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 Wednesday.csv",
+   "models": "Isolation Forest combined with percentile-based firewall rules",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "leak": "These traffic statistics are only extracted using the training subset"
+   },
+   "note": "Accuracy, execution time, memory and confusion matrix figures lack numerical values in the supplied text. Recall is explicitly reported as 100%."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V4-0445",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0447",
+   "item": "xai",
+   "value": "Y",
+   "quote": "analyzes the specific attributes on browser fingerprints that contribute most significantly to differentiating"
+  },
+  {
+   "id": "V4-0450",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0452",
+   "item": "ext",
+   "value": "Y",
+   "quote": "generalization ability to external data"
+  },
+  {
+   "id": "V4-0474",
+   "item": "drift",
+   "value": "Y",
+   "quote": "enabling the learning and continuous adjustment of controls such as firewall rules"
+  },
+  {
+   "id": "V4-0475",
+   "item": "xai",
+   "value": "Y",
+   "quote": "The use of LLMs for both structured explanations and chain-of-thought reporting"
+  },
+  {
+   "id": "V4-0477",
+   "item": "xai",
+   "value": "Y",
+   "quote": "Modification of the Berlekamp-Massey algorithm for explicable knowledge extraction by SIEM-agents"
+  },
+  {
+   "id": "V4-0505",
+   "item": "mn",
+   "value": "Y",
+   "quote": "94% true positive rate for high-risk use cases like unauthorized access"
+  },
+  {
+   "id": "V4-0506",
+   "item": "drift",
+   "value": "Y",
+   "quote": "train itself better for future threats and keep itself updated"
+  },
+  {
+   "id": "V4-0508",
+   "item": "drift",
+   "value": "Y",
+   "quote": "uses an incremental learning mechanism to process newly emerging logs"
+  },
+  {
+   "id": "V4-0510",
+   "item": "drift",
+   "value": "Y",
+   "quote": "leverages incremental learning to update models in real time"
+  },
+  {
+   "id": "V4-0523",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0527",
+   "item": "drift",
+   "value": "Y",
+   "quote": "reinforcement learning is introduced to achieve continuous updating of security policies"
+  },
+  {
+   "id": "V4-0529",
+   "item": "ext",
+   "value": "Y",
+   "quote": "Isolation Forest achieved the highest recall (0.93 internal, 0.91 external)"
+  },
+  {
+   "id": "V4-0529",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0530",
+   "item": "drift",
+   "value": "Y",
+   "quote": "improving adaptability to evolving log formats with minimal additional training"
+  },
+  {
+   "id": "V4-0545",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0550",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0570",
+   "item": "xai",
+   "value": "Y",
+   "quote": "translate complex logs into human-understandable security insights"
+  },
+  {
+   "id": "V4-0585",
+   "item": "ext",
+   "value": "Y",
+   "quote": "after training CroSysLog on Liberty and BGL as source systems"
+  }
+ ]
+}

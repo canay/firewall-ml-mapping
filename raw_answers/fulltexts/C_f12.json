@@ -1,0 +1,130 @@
+{
+ "codes": [
+  {
+   "id": "V4-0483",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall log-file dataset, 65,532 records, 4 action classes",
+   "models": "TPSO-DNN (PSO feature selection with Naive Bayes wrapper), DNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98.29,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "1 Allow 37640 Explicitly allows traffic that matches the rule to pass"
+   },
+   "note": "Conclusion states 99.29% accuracy, but results text and comparison table give 98.29%; results table partly cut."
+  },
+  {
+   "id": "V4-0492",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "X"
+   ],
+   "data_name": "Kaggle web page phishing detection dataset, 11,550 URLs; adult websites added",
+   "models": "Random Forest, SVM, Logistic Regression, Naive Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.0,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "exactly over 5835 phishing websites and almost about 5715 legitimate websites"
+   },
+   "note": "Phishing URL classifier that triggers UFW block rules; no firewall logs. Accuracy reported inconsistently as 87%, 95%, and 97%."
+  },
+  {
+   "id": "V4-0518",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "?"
+   ],
+   "data_name": "University firewall Internet traffic logs, binary Allow / Not Allow",
+   "models": "CNN-LSTM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.79,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "Fields resemble the public Internet Firewall Data, but no source or size is stated; 70/30 split, randomness not stated; confusion matrix only as figure."
+  },
+  {
+   "id": "V4-0528",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "?"
+   ],
+   "data_name": "Not identified; real-time server and network metrics mentioned",
+   "models": "Q-learning, statistical anomaly detection, DBSCAN, trust-based firewall rule weighting",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96.7,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Converged load balancer, firewall, and zero trust framework; results given without dataset, testbed, or split; firewall rule adaptation is one component."
+  }
+ ]
+}

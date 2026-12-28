@@ -1,0 +1,148 @@
+{
+ "codes": [
+  {
+   "id": "V4-0002",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Industrial Check Point firewall logs with synthetic attack records",
+   "models": "Kernel Naive Bayes, HBOS, CBLOF, Feature Bagging, ECOD, supervised classifiers",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "the best individual result of 0.25 AUC PR",
+    "split": "On the second day of the firewall logs, the anomaly score was calculated"
+   },
+   "note": "Temporal evaluation applies to unsupervised learning. Supervised learning used six-fold cross-validation."
+  },
+  {
+   "id": "V4-0007",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Industrial Check Point firewall logs with generated network scans",
+   "models": "Kernel Naive Bayes, Random Forest, Decision Tree, Gradient Boosted Trees, unsupervised detectors",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "The unsupervised methodology is truncated before the test-day procedure is described."
+  },
+  {
+   "id": "V4-0009",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Private organizational firewall logs collected in May 2021",
+   "models": "Random Forest, KNN, J48, Naive Bayes, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.64,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dist": "28,133 instances of each action type were randomly selected",
+    "leak": "The session end reason and ﬂag features were also overlooked as they cause target leakage"
+   },
+   "note": "The displayed confusion matrix is a generic illustration without experimental counts."
+  },
+  {
+   "id": "V4-0010",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "B",
+    "O"
+   ],
+   "data_name": "UNSW-NB15 and reported security operations center firewall logs",
+   "models": "CNN-LSTM, MLP, LSTM, CNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 86.34,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "mn": "the macro average F1- score was 0.86, confirming well-balanced detection between the two classes",
+    "leak": "Dropping categorical and ID-based features: id, proto, service, state, attack cat."
+   },
+   "note": "SOC logs are claimed without separate results. Split descriptions conflict. Confusion matrix counts are absent. Table I favors CNN-LSTM despite the conclusion favoring LSTM."
+  }
+ ]
+}

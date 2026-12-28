@@ -1,0 +1,135 @@
+{
+ "codes": [
+  {
+   "id": "V4-0383",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "?"
+   ],
+   "data_name": "Historical firewall and HTTP server logs of unspecified provenance",
+   "models": "Random Forest, decision tree, KNN, SVM, logistic regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 89.8,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "21685 lines of logs, we have 8891 logs that are actually malicious"
+   },
+   "note": "The 92.98% accuracy concerns CAPEC mapping. The action classifier achieves 89.8%. The confusion matrix covers three actions."
+  },
+  {
+   "id": "V4-0384",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "UCI Internet Firewall Data and simulated DDoS traffic",
+   "models": "CART, bagging, Random Forest",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.84,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "dŽƚĂů ϯϳϲϰϬ ϭϰϵϴϳ ϭϮϴϱϭ ϱϰ ϲϱϱϯϮ",
+    "split": "We try to simulate some data based on the DDoS firewall attack pattern"
+   },
+   "note": "The simulated attack assesses the trained model's predicted actions. The reported maximum-tree accuracy varies between 99.83% and 99.84%."
+  },
+  {
+   "id": "V4-0385",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Historical labeled attack data and captured web traffic",
+   "models": "Logistic regression, Random Forest, XGBoost, Naïve Bayes",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "The model accuracy table reports regression metrics including R2. Response-time and resource-usage figures lack numerical values in the supplied text."
+  },
+  {
+   "id": "V4-0396",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Turkey Maritime Enterprises FortiGate 101F firewall logs",
+   "models": "Artificial neural network with MLR and PCA feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 88,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "leak": "within each log to [0,1] after train/test splitting to avoid leakage"
+   },
+   "note": "A 70/30 training and testing split is reported without specifying randomization or chronological ordering."
+  }
+ ]
+}

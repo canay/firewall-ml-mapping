@@ -1,0 +1,80 @@
+{
+ "codes": [
+  {
+   "id": "V6-0030",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall dataset, reset-both removed (65,478 sessions, three classes)",
+   "models": "Random Forest, Logistic Regression; three-rule classifier; Isolation Forest, LOF",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 100.0,
+   "mn": [
+    "M"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "The original four-class distribution is: allow = 37,640 (57.4%), deny = 14,987 (22.9%)",
+    "mn": "while Logistic Regression (LR) achieves Macro-F1 = 0.98",
+    "leak": "Its sole purpose is to quantify label leakage"
+   },
+   "note": "RF accuracy inconsistent: 1.00 in Table III, 99.78% in Table II. Per-class accuracy given only for the three-rule classifier. Unsupervised stage has no labels."
+  },
+  {
+   "id": "V6-0053",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G",
+    "B"
+   ],
+   "data_name": "Synthetic Zipf-distributed rule sets and packet flows; CICIDS-2017 mapped to rule hits",
+   "models": "Deep Q-Network (DQN-Shield); baselines PSO, SA, GA, frequency sorting, static",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "three traffic conditions: Normal (60%), DDoS (20%, with a tenfold deny-rule spike)",
+    "mn": "Unauthorized Access 0.94 0.91 0.92 Macro Avg. 0.96 0.94 0.95",
+    "drift": "When the traffic distribution shifted from Normal Traffic (60%) to DDoS attack conditions"
+   },
+   "note": "Main task is rule ordering (rule comparison cost); the per-class traffic classification table is not explained. Drift is a simulated traffic shift."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "answers": [
+  {
+   "item": "acc",
+   "quote": "Figure 3 shows that both iptables and nftables achieve similar accuracy values.",
+   "value": "Y",
+   "why": "Figure 3 reports and compares accuracy values for the authors' firewall models."
+  },
+  {
+   "item": "cm",
+   "quote": "The Confusion Matrix is also provided to show how accurately the system flagged threats.",
+   "value": "Y",
+   "why": "The paper provides a confusion matrix and discusses its Figure 7 results."
+  },
+  {
+   "item": "leak",
+   "quote": "",
+   "value": "N",
+   "why": "No leakage, duplicate records, or label-encoding inputs are checked, removed, or named."
+  },
+  {
+   "item": "lat",
+   "quote": "From the Figure 5, the nftables has less execution time than iptables.",
+   "value": "Y",
+   "why": "Figures 5 and 6 report measured execution time and memory usage for the system."
+  }
+ ]
+}

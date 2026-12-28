@@ -1,0 +1,144 @@
+{
+ "codes": [
+  {
+   "id": "V4-0030",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "O"
+   ],
+   "data_name": "KISTI Nurion HPC firewall event logs, 2018–2021",
+   "models": "Neural network, J48, KNN, SVM, naïve Bayes, OneR, logistic regression",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S",
+    "W"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "We identified 289,320 instances of firewall rule-policy errors attributed to administrator and user errors."
+   },
+   "note": "The target is human error in firewall policies. The authors describe the reported accuracy as F1-score average accuracy."
+  },
+  {
+   "id": "V4-0047",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Electricity transmission operator Check Point firewall logs with injected anomalies",
+   "models": "Supervised and unsupervised thresholding, statistical methods, clustering, density estimation",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "C"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "99.95% of the scores come from normal data and 0.05%",
+    "mn": "boxplots of the MCC values obtained for each of the two test scenarios",
+    "code": "are publicly available in a GitHub repository [105]."
+   },
+   "note": "The study evaluates threshold selection methods on anomaly scores. The repository is cited through reference [105]."
+  },
+  {
+   "id": "V4-0050",
+   "role": "E",
+   "fw": "N",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "University and research institute DNS traffic with laboratory-generated attacks",
+   "models": "Isolation Forest, one-class SVM, expectation-maximization clustering",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 63.6,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "X"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "we generated 32.4M, 24.5M, 11.1M benign instances (of 1-minute granularity)",
+    "mn": "TN rate of 63.5% and TP rate of 74.6%",
+    "split": "testing on the attack dataset (obtaining the True Negative rate)"
+   },
+   "note": "The firewall is a comparator. Only SVM overall accuracy survives the cuts. The superior Isolation Forest accuracy is unavailable. Testing includes laboratory traffic."
+  },
+  {
+   "id": "V4-0072",
+   "role": "C",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, over 65000 TCP transmissions with eleven features",
+   "models": "Nine unspecified machine learning models",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Abstract cuts off before model names or results. Dataset identification is inferred from its size, features and four action labels."
+  }
+ ]
+}

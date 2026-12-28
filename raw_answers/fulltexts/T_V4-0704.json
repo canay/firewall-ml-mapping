@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_bench",
+   "quote": "publicly available datasets commonly used in intrusion detection research",
+   "value": "Y",
+   "why": "Section III states the study utilizes publicly available intrusion detection datasets."
+  },
+  {
+   "item": "data_gen",
+   "quote": "sourced from multiple origins, including real-world network environments, simulated scenarios",
+   "value": "Y",
+   "why": "The dataset includes simulated scenarios, and prototype testing also uses simulated environments."
+  },
+  {
+   "item": "cm",
+   "quote": "Fig. 4. Confusion Matrix analysis for SVM Classifier",
+   "value": "Y",
+   "why": "Figures 3 and 4 show confusion matrices for the authors' own classifiers."
+  }
+ ]
+}

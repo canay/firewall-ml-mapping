@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_none",
+   "quote": "The models using NSL-KDD and UNSW-NB15 datasets",
+   "value": "N",
+   "why": "Paper explicitly names benchmark datasets (KDD, UNSW) plus SCAPY and Wireshark sources."
+  },
+  {
+   "item": "split_ext",
+   "quote": "was also evaluated using real- time data captured with the Wireshark tool.",
+   "value": "Y",
+   "why": "Model trained on benchmark datasets was also evaluated on Wireshark captured traffic."
+  },
+  {
+   "item": "data_open",
+   "quote": "The model is tested with manually generated data set like SCAPY.",
+   "value": "N",
+   "why": "Uses custom SCAPY data and Wireshark captures with no link sharing them."
+  }
+ ]
+}

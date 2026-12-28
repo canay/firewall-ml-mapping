@@ -1,0 +1,126 @@
+{
+ "codes": [
+  {
+   "id": "V4-0352",
+   "role": "C",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "simulated GNS3/VMware LAN with pfSense firewall, scan and sniffed traffic",
+   "models": "GPT-4 Turbo (prompted LLM)",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Proof of concept; only a qualitative 'near-perfect success rate' for valid rules, no metrics."
+  },
+  {
+   "id": "V4-0355",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "Acer Cyber Security SOC customers' firewall logs (172 customers, July 2022)",
+   "models": "AutoEncoder, Z-score outlier analysis",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Results are only reconstruction-error histograms, t-SNE and real cases; no detection metrics. The 99% normal share is a general statement. Text has cuts."
+  },
+  {
+   "id": "V4-0363",
+   "role": "C",
+   "fw": "N",
+   "data": [
+    "?"
+   ],
+   "data_name": "unidentified server, firewall, network traffic and authentication logs",
+   "models": "decision tree, AdaBoost",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Firewall logs are one of several inputs; performance appears only in a figure without values in the text."
+  },
+  {
+   "id": "V4-0369",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Internet Firewall Data, 65,532 instances, 12 features",
+   "models": "random forest, KNN, decision tree, SVM, logistic regression",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {
+    "dist": "Action Count allow 37,640 deny 14,987 drop 12,851 reset-both 54"
+   },
+   "note": "Only precision, recall, F1 (averaging unspecified) and AUC reported; duplicates dropped for data quality. Dataset identified by size and classes, not named."
+  }
+ ]
+}

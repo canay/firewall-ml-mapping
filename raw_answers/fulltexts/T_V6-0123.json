@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "split_time",
+   "quote": "The test data was then augmented with simultaneous legitimate traffic and common attacks",
+   "value": "Y",
+   "why": "Training uses a prior baseline phase before mixed test traffic is scored."
+  },
+  {
+   "item": "split_none",
+   "quote": "for both the baseline (legitimate) and testing (mixed legitimate+attack) phases",
+   "value": "N",
+   "why": "Paper separates a baseline training phase from a subsequent mixed testing phase."
+  },
+  {
+   "item": "lim",
+   "quote": "one major caveat: superior clustering does not nec- essarily imply anomaly sensitivity",
+   "value": "Y",
+   "why": "Authors note conservative DBSCAN parameters and clustering metrics missed malicious test flows."
+  }
+ ]
+}

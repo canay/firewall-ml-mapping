@@ -1,0 +1,75 @@
+{
+ "codes": [
+  {
+   "id": "V6-0211",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G"
+   ],
+   "data_name": "Synthetic iptables logs: 5,000 fine-tuning examples, simulated 5,000-entry SIEM feed",
+   "models": "Foundation-Sec-8B (LoRA-backdoored LLM) with LogSanitizer input sanitization",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "4,540 clean, 300 poisoned (6.0% rate), and 160 hard negatives"
+   },
+   "note": "Backdoor defense for an LLM reading firewall logs, not a threat classifier; metrics are trigger TPR, FPR and task utility retention."
+  },
+  {
+   "id": "V6-0296",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O"
+   ],
+   "data_name": "15-day enterprise VLAN: FortiGate firewall logs, Wireshark captures, T-Pot honeypot",
+   "models": "CNN-AE, CNN-LSTM-AE, LSTM-AE, dense AE, Isolation Forest, One-Class SVM, Random Forest",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "T"
+   ],
+   "leak": "Y",
+   "drift": "Y",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "R",
+   "lim": "Y",
+   "ev": {
+    "dist": "(46 of 64 devices in the corresponding ten-day sub-window)",
+    "mn": "the proposed model attains ROC-AUC 0.9981 and PR-AUC 0.9991",
+    "split": "10 d of training and 5 d of test",
+    "leak": "own threat features (crscore, crlevel, action) changes ROC-AUC by at most 0.0009",
+    "drift": "indicates measured but real late-window drift rather than a qualitatively different failure mode",
+    "dep": "obtained on a currently operational enterprise VLAN"
+   },
+   "note": "Pseudo-labels at IP level; realistic ROC-AUC 0.72-0.78 versus 0.998 upper bound. Main split is by IP, with an added temporal holdout."
+  }
+ ]
+}

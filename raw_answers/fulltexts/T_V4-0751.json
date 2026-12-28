@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "Mentions feature elimination conceptually, but shows no computed feature importance, ranking, or explanation."
+  }
+ ]
+}

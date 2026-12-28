@@ -1,0 +1,140 @@
+{
+ "codes": [
+  {
+   "id": "V4-0424",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data",
+   "models": "Random Forest, KNN, logistic regression, SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "mn": "the “allow”, “deny” and “drop” are classified correctly with high precision and recall score"
+   },
+   "note": "Confusion matrix captions lack numerical entries. All four classifiers report zero recall for reset-both."
+  },
+  {
+   "id": "V4-0439",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "G",
+    "?"
+   ],
+   "data_name": "Simulated network traffic and unidentified 40,000-record cybersecurity dataset",
+   "models": "Decision trees, Random Forest, SVM, neural networks",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 96,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {},
+   "note": "System-level results do not identify the winning model. Firewall logs are one of several input sources."
+  },
+  {
+   "id": "V4-0446",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "1D-CNN–Bi-LSTM with self-attention, LightGBM, XGBoost, gradient boosting, Random Forest, SVM",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 97.48,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Firewall logs and live streams are described as inputs. Reported experimental results concern UNSW-NB15."
+  },
+  {
+   "id": "V4-0449",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X"
+   ],
+   "data_name": "Public cybersecurity alarm dataset with 65,134 WAF alerts",
+   "models": "Rule-calibrated logistic regression with TF-IDF and feature fusion, Random Forest",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "W"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "false positives accounting for 99.55% of the samples",
+    "mn": "with the average precision reaching 0.9839"
+   },
+   "note": "The 99.8% accuracy concerns blockchain tamper detection. The learned attack classifier reports precision, recall, F1, AP and FPR."
+  }
+ ]
+}

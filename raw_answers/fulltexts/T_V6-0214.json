@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "mn_sum",
+   "quote": "",
+   "value": "N",
+   "why": "Methods mention generating average precision, but no values or PR curves are reported."
+  },
+  {
+   "item": "leak",
+   "quote": "derived from WAF score variables that are also included among the input features",
+   "value": "Y",
+   "why": "Authors warn input WAF scores construct the label, limiting accuracy to internal consistency."
+  }
+ ]
+}

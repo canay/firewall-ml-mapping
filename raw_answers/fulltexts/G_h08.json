@@ -1,0 +1,68 @@
+{
+ "codes": [
+  {
+   "id": "V4-0396",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Turkey Maritime Enterprises FortiGate 101F firewall logs",
+   "models": "Multilayer perceptron with multiple linear regression and PCA feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 88.357,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "leak": "scaled within each log to [0,1] after train/test splitting to avoid leakage"
+   },
+   "note": "Class imbalance is described without numerical class totals."
+  },
+  {
+   "id": "V4-0404",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "G"
+   ],
+   "data_name": "Author-created iptables and Snort prompt-response datasets",
+   "models": "Fine-tuned Mistral 7B, ChatGPT, LLaMA, Falcon, Nous-Hermes, Wizard",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 89,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {},
+   "note": "Accuracy represents manually assessed rule-generation success. GitHub availability is stated for datasets and replication instructions only."
+  }
+ ]
+}

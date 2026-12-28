@@ -1,0 +1,38 @@
+{
+ "codes": [
+  {
+   "id": "V4-0661",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15, undersampled to 186,000 instances, 20 and 40 feature subsets",
+   "models": "Adaptive switching of shallow and deep feedforward neural networks (preloaded best)",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 95.89,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "ensuring equal representation of attack and benign classes"
+   },
+   "note": "Base models (0.93-0.98 accuracy) come from prior work; 90/5/5 split, randomness unstated; GitHub link described as data only; class share only as equal."
+  }
+ ]
+}

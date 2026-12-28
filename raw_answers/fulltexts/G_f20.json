@@ -1,0 +1,141 @@
+{
+ "codes": [
+  {
+   "id": "V4-0740",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15",
+   "models": "Decision tree, SVM, logistic regression with Dragonfly and Bat feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Original training and testing sets combined before preprocessing. MCC appears only in the workflow diagram."
+  },
+  {
+   "id": "V4-0751",
+   "role": "C",
+   "fw": "W",
+   "data": [
+    "G"
+   ],
+   "data_name": "Mininet and BMV2 simulated network traffic",
+   "models": "Unspecified classifier with recursive feature elimination and information gain",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "drift": "the introduced system undergoes periodic training with new data to maintain its dynamism"
+   },
+   "note": "Simulation demonstrates blocking, packet categorization and periodic training without reporting classifier performance. CICDDoS2019 appears only in background."
+  },
+  {
+   "id": "V4-0755",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "G",
+    "B",
+    "?"
+   ],
+   "data_name": "Unnamed real, synthetic and public intrusion detection datasets",
+   "models": "SVM, Naive Bayes, CNN, random forest, DNN, RNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.29,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "There were 13,799 instances of support, with class 0 achieving a recall",
+    "mn": [
+     "according to the support of each class, aligns with the macro average",
+     "an F1-score of 96% for Class0 and 95% for Class1"
+    ]
+   },
+   "note": "CNN superiority is asserted without numerical results. SVM has the highest reported accuracy. Class support totals and reported sample sizes disagree."
+  },
+  {
+   "id": "V4-0757",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "O",
+    "G",
+    "X"
+   ],
+   "data_name": "Local network captures, generated attacks and Malware Traffic Analysis PCAPs",
+   "models": "Gaussian mixture model",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "Y",
+   "code": "N",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dep": "we were able to block around 20% of the received IPs"
+   },
+   "note": "Live local perimeter firewall testing treated as a pilot. Class totals are available only by summing confusion matrix cells."
+  }
+ ]
+}

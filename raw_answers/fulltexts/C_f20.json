@@ -1,0 +1,133 @@
+{
+ "codes": [
+  {
+   "id": "V4-0740",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "UNSW-NB15 (training and testing sets combined, 257,673 records)",
+   "models": "Decision tree, SVM, logistic regression; Dragonfly and Bat feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 100,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Split description is cut; K-fold cross-validation appears in the workflow figure. MCC is listed there but no value is reported."
+  },
+  {
+   "id": "V4-0751",
+   "role": "C",
+   "fw": "W",
+   "data": [
+    "G"
+   ],
+   "data_name": "Mininet/BMv2 simulated traffic; CIC-DDoS2019 described only as background",
+   "models": "Unspecified machine learning with IG and RFE feature elimination",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "Y",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "drift": "the introduced system undergoes periodic training with new data to maintain its dynamism"
+   },
+   "note": "P4 two-layer firewall demonstration; model not named and no detection metrics. Drift rests on periodic retraining shown, without measured effect."
+  },
+  {
+   "id": "V4-0755",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "Unnamed mix of real, synthetic and public network traffic data",
+   "models": "SVM, Naive Bayes; CNN claimed best without figures",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.29,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "Class 1 received support 11,396 times, attaining a precision of 0.893",
+    "mn": "For Class0, it achieved an F1-score of 97.46%, a recall of 97.86%"
+   },
+   "note": "Dataset never named; CNN superiority and practical-scenario testing are claimed without numbers. Numeric results cover only Naive Bayes and SVM."
+  },
+  {
+   "id": "V4-0757",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "G",
+    "X"
+   ],
+   "data_name": "Self-captured and generated packets; attack PCAPs from Malware Traffic Analysis",
+   "models": "Gaussian mixture model (unsupervised clustering)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Live traffic test ran on the authors' small local network, not an operational deployment; confusion matrix covers 367 flows."
+  }
+ ]
+}

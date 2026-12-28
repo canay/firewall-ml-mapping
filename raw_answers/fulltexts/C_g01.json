@@ -1,0 +1,80 @@
+{
+ "codes": [
+  {
+   "id": "V4-0002",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "O",
+    "G"
+   ],
+   "data_name": "Check Point firewall logs, electricity transmission operator, with injected simulated attacks",
+   "models": "Kernel Naive Bayes, Random Forest, Decision Tree, Gradient Boosted Trees, CBLOF, HBOS",
+   "dist": "Y",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [
+    "P"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R",
+    "T"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "N",
+   "lim": "Y",
+   "ev": {
+    "dist": "there are, on average, only about 0.028% anomalies in the datasets",
+    "mn": "with an average AUC PR of 0.11 without any type of aggregation",
+    "split": "On the second day of the firewall logs, the anomaly score was calculated",
+    "code": "A script available in [77] was developed and used to convert"
+   },
+   "note": "Code is only a log conversion script. IP features dropped for overfitting, not named leakage. T holds for unsupervised tests; R is six-fold model selection."
+  },
+  {
+   "id": "V4-0009",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "O"
+   ],
+   "data_name": "Private organization firewall log, May 2021, 1,048,576 records",
+   "models": "Random Forest, KNN, J48, Naive Bayes, ANN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.64,
+   "mn": [],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "R",
+   "lim": "N",
+   "ev": {
+    "dist": "only 2.68% of which were sessions in which the action taken was",
+    "leak": "features were also overlooked as they cause target leakage"
+   },
+   "note": "Undersampling to 28,133 per class precedes cross-validation, so tests are balanced. Averaging of precision, recall, F1 is unspecified. Confusion matrices are figures only."
+  }
+ ]
+}

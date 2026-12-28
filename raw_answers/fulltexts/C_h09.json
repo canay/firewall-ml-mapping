@@ -1,0 +1,68 @@
+{
+ "codes": [
+  {
+   "id": "V4-0413",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CICIDS 2017 and UNSW-NB15; Mininet simulated SDN traffic",
+   "models": "Random Forest, KNN",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 93,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Models trained and tested on public benchmarks; Mininet is only the emulation testbed. PR curve shown without area value. Stated limits concern design, not evaluation."
+  },
+  {
+   "id": "V4-0418",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "X",
+    "G"
+   ],
+   "data_name": "306 Snort pairs (ET, community, prior work); 1,000 ChatGPT-generated nftables pairs",
+   "models": "Qwen2-7B, Qwen3-14B, LLaMA2-7B, Mistral-7B (LoRA; prefix and prompt tuning)",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "Y",
+   "dshare": "L",
+   "lim": "Y",
+   "ev": {
+    "code": "datasets, and detailed setup instructions are available in our GitHub repository"
+   },
+   "note": "Accuracy is manually judged rule success rate (nftables 99, Snort 84). Generative task without class labels. Qwen3-14B nftables result inconsistent: 98 in table, 82 in text."
+  }
+ ]
+}

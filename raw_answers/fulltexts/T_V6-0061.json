@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "Paper uses Z3 SMT counterexamples for rule verification, not an XAI explanation method."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "Only Z3 policy counterexamples appear; no explanation output, feature importance, or ranking is shown."
+  }
+ ]
+}

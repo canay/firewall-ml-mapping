@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "xai",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation method like SHAP, LIME, attention maps, rules, or rationales is shown."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "No explanation output, feature importance, or feature ranking is shown; only sensor ablation appears."
+  },
+  {
+   "item": "split_none",
+   "quote": "We then split them into 450 lifecycles for training and 150 for testing",
+   "value": "N",
+   "why": "Paper explicitly specifies a 450-training and 150-testing holdout split of 600 lifecycles."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the paper below."
+title: "firewall-ml-mapping: data and code for a systematic mapping of machine learning reporting practice over firewall and security logs"
+authors:
+  - family-names: Canay
+    given-names: Ozkan
+    orcid: https://orcid.org/0000-0001-7539-6001
+  - family-names: Arslan
+    given-names: Halil
+    orcid: https://orcid.org/0000-0003-3286-5159
+  - family-names: Ilyas
+    given-names: Sinan
+    orcid: https://orcid.org/0000-0003-3844-0100
+  - family-names: Erdem
+    given-names: Huseyin Alp
+    orcid: https://orcid.org/0009-0001-7802-1472
+repository-code: https://github.com/canay/firewall-ml-mapping
+license: MIT
+date-released: 2026-12-28
+preferred-citation:
+  type: article
+  title: "Beyond Accuracy in Machine Learning for Firewall and Security Logs: A Systematic Mapping of Explainability, Class Imbalance, and Operational Validity"
+  authors:
+    - family-names: Canay
+      given-names: Ozkan
+    - family-names: Arslan
+      given-names: Halil
+    - family-names: Ilyas
+      given-names: Sinan
+    - family-names: Erdem
+      given-names: Huseyin Alp
+  year: 2026
+  notes: "Manuscript"

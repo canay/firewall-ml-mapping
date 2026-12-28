@@ -1,0 +1,62 @@
+{
+ "codes": [
+  {
+   "id": "V6-0093",
+   "role": "C",
+   "fw": "W",
+   "data": [
+    "?"
+   ],
+   "data_name": "NSL-KDD and CICIDS only planned for training; data behind results not stated",
+   "models": "Random Forest, SVM, CNN-LSTM (proposed, no comparison)",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Architecture paper; results section claims high accuracy and low latency without any numbers. Datasets, retraining and pilot deployment are only planned."
+  },
+  {
+   "id": "V6-0103",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B"
+   ],
+   "data_name": "CICIDS2017 (Wednesday.csv)",
+   "models": "Isolation Forest combined with percentile-based iptables-style and nftables-style rules",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {},
+   "note": "Accuracy, F1, confusion counts, time and memory appear only in figures; the text gives no values except recall 100 percent. Firewalls simulated in Python."
+  }
+ ]
+}

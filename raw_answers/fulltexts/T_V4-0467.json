@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "imb",
+   "quote": "",
+   "value": "N",
+   "why": "No resampling, synthetic data, class weights, or cost-sensitive loss treats class imbalance."
+  },
+  {
+   "item": "xai_rank",
+   "quote": "",
+   "value": "N",
+   "why": "Paper lists selected features but shows no explanation, feature importance, or ranking."
+  },
+  {
+   "item": "data_open",
+   "quote": "a dataset taken from a private organizations network log",
+   "value": "N",
+   "why": "Text calls the data a private organization log with no public link."
+  }
+ ]
+}

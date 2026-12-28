@@ -1,0 +1,67 @@
+{
+ "codes": [
+  {
+   "id": "V4-0270",
+   "role": "E",
+   "fw": "R",
+   "data": [
+    "U",
+    "G"
+   ],
+   "data_name": "Kaggle Internet Firewall Data Set and simulated network traffic",
+   "models": "FireRL Deep Q-Network with prioritized experience replay",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": null,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Named Kaggle dataset reportedly exceeds one million records, inconsistent with UCI size. Accuracy graph lacks recoverable values. The 70/30 split method is unspecified."
+  },
+  {
+   "id": "V4-0290",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "UCI Internet Firewall Data",
+   "models": "CART, Random Forest, C4.5 with Information Gain feature selection",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.8611,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "N",
+   "ev": {},
+   "note": "Action is the apparent classification target, although the authors do not explicitly designate the target field."
+  }
+ ]
+}

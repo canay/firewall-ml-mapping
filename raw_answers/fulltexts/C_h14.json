@@ -1,0 +1,42 @@
+{
+ "codes": [
+  {
+   "id": "V4-0693",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "X"
+   ],
+   "data_name": "CSE-CIC-IDS2018; Kaggle cyber threat intelligence text dataset",
+   "models": "Soft-voting RF + LR on TF-IDF; XGBoost, RF, LR, DT, NB",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 98,
+   "mn": [
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "The dataset includes over 4,263,051 benign records and multiple attack categories",
+    "mn": "F1-scores remain consistently high for both classes in the range of 0.94-0.95"
+   },
+   "note": "No firewall logs used; NGFW integration is architectural only. Accuracy 0.99 on unbalanced threat data is called misleading by authors, so 98 coded."
+  }
+ ]
+}

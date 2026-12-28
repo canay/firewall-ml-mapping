@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V6-0250",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0253",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0257",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0259",
+   "item": "drift",
+   "value": "Y",
+   "quote": "dynamically identifies the most discriminative traffic characteristics under evolving attacks"
+  },
+  {
+   "id": "V6-0260",
+   "item": "xai",
+   "value": "Y",
+   "quote": "permutation-feature-importance to explain why measured accuracy exceeds 99.9% for several models"
+  },
+  {
+   "id": "V6-0260",
+   "item": "mn",
+   "value": "Y",
+   "quote": "per-attack-category recall to expose class-level weaknesses hidden by aggregate accuracy"
+  },
+  {
+   "id": "V6-0262",
+   "item": "xai",
+   "value": "Y",
+   "quote": "thereby endowing machine-generated anomalies with human-understandable attack intent"
+  },
+  {
+   "id": "V6-0264",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0264",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0266",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0266",
+   "item": "drift",
+   "value": "Y",
+   "quote": "a long-horizon recurrent encoder for slow behavioral drift"
+  },
+  {
+   "id": "V6-0271",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0271",
+   "item": "leak",
+   "value": "Y",
+   "quote": "strict per-scenario split, based on two attack scenarios never observed during training"
+  },
+  {
+   "id": "V6-0277",
+   "item": "mn",
+   "value": "Y",
+   "quote": "strong recall for critical attack categories including DDoS, botnet, and brute force attacks"
+  },
+  {
+   "id": "V6-0283",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0292",
+   "item": "ext",
+   "value": "Y",
+   "quote": "evaluated on both NSL-KDD test set and a curated enterprise dataset"
+  },
+  {
+   "id": "V6-0295",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0296",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0296",
+   "item": "mn",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0296",
+   "item": "art",
+   "value": "N",
+   "quote": ""
+  }
+ ]
+}

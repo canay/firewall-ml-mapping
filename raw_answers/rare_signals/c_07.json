@@ -1,0 +1,124 @@
+{
+ "answers": [
+  {
+   "id": "V4-0725",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0732",
+   "item": "xai",
+   "value": "Y",
+   "quote": "offers interpretation ability by presenting the classification model into a tree representation"
+  },
+  {
+   "id": "V4-0734",
+   "item": "mn",
+   "value": "Y",
+   "quote": "AUC-PR achieves 97.84%, 96.38%, and 72.09%"
+  },
+  {
+   "id": "V4-0743",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0751",
+   "item": "drift",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V4-0755",
+   "item": "mn",
+   "value": "Y",
+   "quote": "Each class achieved precision, recall, and F1-scores exceeding 97%"
+  },
+  {
+   "id": "V4-0757",
+   "item": "drift",
+   "value": "Y",
+   "quote": "adapts dynamically to emerging threats through real-time traffic analysis and continuous rule updates"
+  },
+  {
+   "id": "V4-0760",
+   "item": "mn",
+   "value": "Y",
+   "quote": "99% recall, and a 99% F1-score on both classes"
+  },
+  {
+   "id": "V4-0762",
+   "item": "xai",
+   "value": "Y",
+   "quote": "SHAP and LIME techniques can be implemented into the pfSense architecture"
+  },
+  {
+   "id": "V4-0762",
+   "item": "mn",
+   "value": "Y",
+   "quote": "detect zero-day attacks and found that it improved by 17.3%"
+  },
+  {
+   "id": "V6-0013",
+   "item": "mn",
+   "value": "Y",
+   "quote": "exhibiting particularly strong recall performance for zeroday attack detection"
+  },
+  {
+   "id": "V6-0015",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0015",
+   "item": "mn",
+   "value": "Y",
+   "quote": "correctly preserving 121 of 125 genuine alerts"
+  },
+  {
+   "id": "V6-0020",
+   "item": "drift",
+   "value": "Y",
+   "quote": "enables the model to adapt to changing and previously unseen adversarial threats"
+  },
+  {
+   "id": "V6-0021",
+   "item": "xai",
+   "value": "N",
+   "quote": ""
+  },
+  {
+   "id": "V6-0023",
+   "item": "mn",
+   "value": "Y",
+   "quote": "92.7% true positive rate with 11 of 15 techniques at 100%"
+  },
+  {
+   "id": "V6-0027",
+   "item": "xai",
+   "value": "Y",
+   "quote": "ensuring attribution of each verdict to its evidence sources"
+  },
+  {
+   "id": "V6-0027",
+   "item": "mn",
+   "value": "Y",
+   "quote": "achieves 100% precision and 98.7% recall on malicious traffic"
+  },
+  {
+   "id": "V6-0028",
+   "item": "ext",
+   "value": "Y",
+   "quote": "Live-fire experiments using Wazuh confirmed real-time operational readiness"
+  },
+  {
+   "id": "V6-0037",
+   "item": "drift",
+   "value": "Y",
+   "quote": "enables the system to learn from the new log patterns"
+  }
+ ]
+}

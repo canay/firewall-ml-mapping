@@ -1,0 +1,10 @@
+{
+ "answers": [
+  {
+   "item": "data_gen",
+   "quote": "using real network topologies and a real security ruleset rather than synthetic data",
+   "value": "N",
+   "why": "Uses real Topology Zoo and Snort 3 datasets; no synthetic, simulated, or testbed data."
+  }
+ ]
+}

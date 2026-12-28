@@ -1,0 +1,22 @@
+{
+ "answers": [
+  {
+   "item": "data_uci",
+   "quote": "the actual log records of a Palo Alto 5020 firewall.",
+   "value": "Y",
+   "why": "Palo Alto 5020 logs from [3] match UCI schema, classes, and exact counts."
+  },
+  {
+   "item": "data_none",
+   "quote": "In this study, the dataset used in [3] was used.",
+   "value": "N",
+   "why": "Text identifies Palo Alto 5020 logs from [3], the public UCI dataset."
+  },
+  {
+   "item": "data_open",
+   "quote": "Allow, deny, drop and reset-both parameters were implemented for the action class.",
+   "value": "Y",
+   "why": "All main experiments use the public UCI Internet Firewall Data set from [3]."
+  }
+ ]
+}

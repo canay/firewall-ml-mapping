@@ -1,0 +1,46 @@
+{
+ "codes": [
+  {
+   "id": "V4-0693",
+   "role": "E",
+   "fw": "T",
+   "data": [
+    "X",
+    "B"
+   ],
+   "data_name": "Kaggle Cyber Threat Intelligence and CSE-CIC-IDS2018",
+   "models": "RF and logistic regression soft-voting ensemble, XGBoost, decision tree, Naïve Bayes",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99,
+   "mn": [
+    "B",
+    "K"
+   ],
+   "cm": "Y",
+   "imb": [
+    "S"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "benign traffic (approximately 83% of records)",
+    "mn": [
+     "The analysis was conducted on balanced accuracy scores derived from predictions",
+     "Precision, recall, and F1-scores remain consistently high for both classes"
+    ]
+   },
+   "note": "The 99% accuracy precedes balancing and accompanies malicious-class recall of 0.07. The authors highlight 95% and 98% accuracy."
+  }
+ ]
+}

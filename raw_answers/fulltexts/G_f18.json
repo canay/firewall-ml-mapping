@@ -1,0 +1,142 @@
+{
+ "codes": [
+  {
+   "id": "V4-0711",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G",
+    "?"
+   ],
+   "data_name": "Unnamed public intrusion datasets, simulated and real network traffic",
+   "models": "SVM, Naive Bayes, CNN, Random Forest, DNN, RNN",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 97.29,
+   "mn": [
+    "M",
+    "K"
+   ],
+   "cm": "N",
+   "imb": [
+    "D"
+   ],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "dist": "For class 0, which had 13,799 instances, the recall was 0.936",
+    "mn": "The macro averages for precision, recall, and F1-score are 97.31%, 97.25%, and 97.28%"
+   },
+   "note": "CNN superiority is claimed without numerical results. SVM accuracy is 97.28% in the table and 97.29% in prose."
+  },
+  {
+   "id": "V4-0714",
+   "role": "E",
+   "fw": "W",
+   "data": [
+    "B",
+    "G"
+   ],
+   "data_name": "CICIDS2017 and simulated real-time network environment",
+   "models": "Random Forest, XGBoost, Isolation Forest",
+   "dist": "N",
+   "acc": "Y",
+   "acc_best": 99.66,
+   "mn": [],
+   "cm": "N",
+   "imb": [
+    "S"
+   ],
+   "xai": "N",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "Y",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {},
+   "note": "Reported accuracies differ across implementation, comparison table and IDS results. Confusion matrix figure has no readable cell values."
+  },
+  {
+   "id": "V4-0725",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "B",
+    "?"
+   ],
+   "data_name": "Server and firewall logs, ISRO IISF, KDD Cup 1999",
+   "models": "Random Forest, Decision Tree, SVM, KNN, Logistic Regression",
+   "dist": "N",
+   "acc": "N",
+   "acc_best": null,
+   "mn": [],
+   "cm": "Y",
+   "imb": [],
+   "xai": "F",
+   "xai_use": "N",
+   "split": [
+    "U"
+   ],
+   "leak": "Y",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "N",
+   "lim": "N",
+   "ev": {
+    "leak": "Columns such as trandisp and appcat were removed to avoid potential leakage"
+   },
+   "note": "Reported confusion matrix examples use different action labels from the proposed method. Referenced performance tables are absent from the supplied text."
+  },
+  {
+   "id": "V4-0732",
+   "role": "E",
+   "fw": "A",
+   "data": [
+    "U"
+   ],
+   "data_name": "Firat University Palo Alto 5020 Internet Firewall Data, 65,532 instances",
+   "models": "C4.5 decision tree, multiclass classifier, ANN, SVM, OneR, PSO, ZeroR",
+   "dist": "Y",
+   "acc": "Y",
+   "acc_best": 99.839,
+   "mn": [],
+   "cm": "N",
+   "imb": [],
+   "xai": "M",
+   "xai_use": "N",
+   "split": [
+    "R"
+   ],
+   "leak": "N",
+   "drift": "N",
+   "lat": "N",
+   "dep": "N",
+   "code": "N",
+   "dshare": "P",
+   "lim": "Y",
+   "ev": {
+    "dist": "Action name Description Instance Number 1 Allow Authorize internet traffic 37640"
+   },
+   "note": ""
+  }
+ ]
+}

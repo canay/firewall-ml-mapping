@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "item": "split_none",
+   "quote": "dataset was split into training and test sets in a 7:3 ratio",
+   "value": "N",
+   "why": "Section 4.2 gives a 7:3 train/test split and Section 4.6.1 uses holdout."
+  },
+  {
+   "item": "lim",
+   "quote": "the model struggled with imbalance when the minority class contained very few records",
+   "value": "Y",
+   "why": "Authors note their model struggled with scarce minority records and single dataset."
+  }
+ ]
+}
