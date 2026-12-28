@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V6-0030",
+  "item": "fw",
+  "quote": "RF achieves perfect classification across all three classes (allow, deny, drop)",
+  "value": "A",
+  "why": "Supervised models classify firewall enforcement actions allow, deny, and drop."
+ },
+ {
+  "id": "V6-0030",
+  "item": "acc",
+  "quote": "RF achieves perfect Accuracy = 1.00 / Macro-F1 = 1.00",
+  "value": "Y",
+  "why": "Accuracy is reported for the authors' RF, LR, and three-rule models."
+ },
+ {
+  "id": "V6-0030",
+  "item": "mn_sum",
+  "quote": "while Logistic Regression (LR) achieves Macro-F1 = 0.98.",
+  "value": "Y",
+  "why": "Macro-F1 is explicitly reported for the authors' LR and RF models."
+ },
+ {
+  "id": "V6-0030",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Only drop has recall or F1 given; others lack them."
+ },
+ {
+  "id": "V6-0030",
+  "item": "dist",
+  "quote": "allow = 37,640 (57.4%), deny = 14,987 (22.9%), drop = 12,851 (19.6%).",
+  "value": "Y",
+  "why": "Exact counts and percentages are given for each class."
+ },
+ {
+  "id": "V6-0030",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method is applied; only RF feature importance is shown."
+ },
+ {
+  "id": "V6-0030",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Text specifies a stratified 80/20 split and 5-fold cross-validation."
+ },
+ {
+  "id": "V6-0030",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "Only stratified 80/20 and 5-fold CV splits are used, not time."
+ },
+ {
+  "id": "V6-0030",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "All training and testing use only the UCI Firewall dataset."
+ },
+ {
+  "id": "V6-0030",
+  "item": "leak",
+  "quote": "Removing Destination Port degrades RF Macro-F1, confirming lifecycle state leakage",
+  "value": "Y",
+  "why": "Authors audit and ablate port-445 and lifecycle fields causing label leakage."
+ },
+ {
+  "id": "V6-0030",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to source code or trained models is provided."
+ }
+]

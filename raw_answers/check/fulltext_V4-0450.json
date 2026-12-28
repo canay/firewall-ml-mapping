@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0450",
+  "item": "fw",
+  "quote": "categorized each log entry into one of two main classes: threat or benign",
+  "value": "T",
+  "why": "Primary dataset learns threat versus benign in firewall threat logs."
+ },
+ {
+  "id": "V4-0450",
+  "item": "acc",
+  "quote": "achieving 99.97 % accuracy on the primary dataset",
+  "value": "Y",
+  "why": "Accuracy is reported for authors' models on both datasets."
+ },
+ {
+  "id": "V4-0450",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only accuracy and error counts are reported for authors' models."
+ },
+ {
+  "id": "V4-0450",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "No per-class precision, recall, or F1 values are reported."
+ },
+ {
+  "id": "V4-0450",
+  "item": "dist",
+  "quote": "",
+  "value": "N",
+  "why": "Only total record counts appear; no per-class counts or shares appear."
+ },
+ {
+  "id": "V4-0450",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Only feature-selection rankings are shown; XAI is only mentioned as background."
+ },
+ {
+  "id": "V4-0450",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "A 70:30 train-test split and 10-fold cross-validation are reported."
+ },
+ {
+  "id": "V4-0450",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological or time-ordered train-test split is mentioned."
+ },
+ {
+  "id": "V4-0450",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Models are trained and tested separately on each dataset."
+ },
+ {
+  "id": "V4-0450",
+  "item": "leak",
+  "quote": "included the removal of irrelevant features, empty records, and duplicate entries",
+  "value": "Y",
+  "why": "Duplicate entries were explicitly removed during primary dataset cleaning."
+ },
+ {
+  "id": "V4-0450",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "The Zenodo link provides data sources only, not code or models."
+ }
+]

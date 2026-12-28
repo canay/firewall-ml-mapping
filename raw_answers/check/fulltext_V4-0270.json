@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0270",
+  "item": "fw",
+  "quote": "automate firewall rule development and optimization using reinforcement learning (RL)",
+  "value": "R",
+  "why": "FireRL uses reinforcement learning to generate and optimize firewall rules."
+ },
+ {
+  "id": "V4-0270",
+  "item": "acc",
+  "quote": "Figure 7 and equation (10) deliberates the accuracy ratio (%).",
+  "value": "Y",
+  "why": "Figure 7 plots FireRL accuracy ratio across training episodes."
+ },
+ {
+  "id": "V4-0270",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "No macro-averaged metrics, balanced accuracy, MCC, G-mean, or PR-AUC are reported."
+ },
+ {
+  "id": "V4-0270",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F1 are not reported separately by class."
+ },
+ {
+  "id": "V4-0270",
+  "item": "dist",
+  "quote": "",
+  "value": "N",
+  "why": "No per-class record counts or shares are reported for the data."
+ },
+ {
+  "id": "V4-0270",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or extracted rule output is applied or shown."
+ },
+ {
+  "id": "V4-0270",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Section 4.1 specifies a 70% training and 30% testing split."
+ },
+ {
+  "id": "V4-0270",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal or chronological ordering of the train-test split is stated."
+ },
+ {
+  "id": "V4-0270",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluation uses only one dataset split, with no external test source."
+ },
+ {
+  "id": "V4-0270",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No leakage, duplicate-record check, or label-encoding field removal is reported."
+ },
+ {
+  "id": "V4-0270",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to source code or trained models is provided."
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0313",
+  "item": "fw",
+  "quote": "Web Application Firewall (WAF) security logs, to be able to identify threats",
+  "value": "T",
+  "why": "Models detect malicious IPs from WAF and security logs."
+ },
+ {
+  "id": "V4-0313",
+  "item": "acc",
+  "quote": "with the highest accuracy of 98.04 of RF Model.",
+  "value": "Y",
+  "why": "Reports accuracy for RF (98.04), XGBoost (97.83), and SVM (97.27)."
+ },
+ {
+  "id": "V4-0313",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only accuracy, precision, recall, plain or weighted F1, and FPR appear."
+ },
+ {
+  "id": "V4-0313",
+  "item": "mn_class",
+  "quote": "F1-Scores of benign traffic classification and attacker detection is 0.97 and 0.98",
+  "value": "Y",
+  "why": "Separate F1-scores are reported for benign (0.97) and attacker (0.98) classes."
+ },
+ {
+  "id": "V4-0313",
+  "item": "dist",
+  "quote": "38,446 benign samples (85%) and 6,785 attacker samples (15%)",
+  "value": "Y",
+  "why": "Gives exact counts and percentages for benign and attacker classes."
+ },
+ {
+  "id": "V4-0313",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method is applied to the models with shown output."
+ },
+ {
+  "id": "V4-0313",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Reports stratified 5-fold cross-validation and a separate holdout test set."
+ },
+ {
+  "id": "V4-0313",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No time-ordered train/test split is stated for the experiments."
+ },
+ {
+  "id": "V4-0313",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluation uses splits of one multi-region AWS dataset, not external data."
+ },
+ {
+  "id": "V4-0313",
+  "item": "leak",
+  "quote": "leakage scrutiny to prevent the generation of bias.",
+  "value": "Y",
+  "why": "Preprocessing includes leakage scrutiny, and learning curves are checked for leakage."
+ },
+ {
+  "id": "V4-0313",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to source code or trained models is provided."
+ }
+]

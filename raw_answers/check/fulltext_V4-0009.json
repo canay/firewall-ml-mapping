@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0009",
+  "item": "fw",
+  "quote": "classify the recommended action as “Allow”, “Drop”, “Deny”, or “Reset-both”",
+  "value": "A",
+  "why": "Models predict firewall enforcement actions Allow, Drop, Deny, or Reset-both."
+ },
+ {
+  "id": "V4-0009",
+  "item": "acc",
+  "quote": "RF produced the highest accuracy of 99.11% and 99.64%",
+  "value": "Y",
+  "why": "Accuracy is reported for all five models across both experiments."
+ },
+ {
+  "id": "V4-0009",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain precision, recall, F-measure, ROC area, and accuracy appear."
+ },
+ {
+  "id": "V4-0009",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F-measure are never reported separately per class."
+ },
+ {
+  "id": "V4-0009",
+  "item": "dist",
+  "quote": "28,133 instances of each action type were randomly selected",
+  "value": "Y",
+  "why": "Original and undersampled class counts are reported for all actions."
+ },
+ {
+  "id": "V4-0009",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method is applied; only correlation feature selection appears."
+ },
+ {
+  "id": "V4-0009",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Both experiments evaluate models using 10-fold cross-validation."
+ },
+ {
+  "id": "V4-0009",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "Standard 10-fold cross-validation is used with no temporal ordering."
+ },
+ {
+  "id": "V4-0009",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Models are evaluated only on one private organization dataset."
+ },
+ {
+  "id": "V4-0009",
+  "item": "leak",
+  "quote": "features were also overlooked as they cause target leakage",
+  "value": "Y",
+  "why": "Features with direct label relation or target leakage were excluded."
+ },
+ {
+  "id": "V4-0009",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to source code or trained models is provided."
+ }
+]

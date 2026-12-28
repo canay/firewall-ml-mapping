@@ -17,13 +17,13 @@ file names refer to this repository.
 | 10a | Data items: outcomes | Reported | Table 4 and Section B |
 | 10b | Data items: other variables | Reported | Section 3.4; task, data source, model family, year, document type |
 | 11 | Study risk of bias assessment | Not applicable | Section 3.1 states why no rating was given; the full-text codes describe the evaluation of each study |
-| 12 | Effect measures | Reported | Section 3.6; rates with intervals, odds ratios |
-| 13a | Synthesis: eligibility for each synthesis | Reported | Section 3.6 and Section 3.5 |
+| 12 | Effect measures | Reported | Section 3.7; rates with intervals, odds ratios |
+| 13a | Synthesis: eligibility for each synthesis | Reported | Section 3.7 and Section 3.5 |
 | 13b | Synthesis: data preparation | Reported | Section 3.2 (completion of missing abstracts and keywords) and Section 3.4 |
 | 13c | Synthesis: display of results | Reported | Section 4, tables and figures |
-| 13d | Synthesis: methods | Reported | Section 3.6; descriptive synthesis without pooling |
-| 13e | Synthesis: heterogeneity | Reported | Section 3.6; contrasts by year, firewall anchoring, and document type |
-| 13f | Synthesis: sensitivity analyses | Reported | Section 3.6 and Section 4.10 |
+| 13d | Synthesis: methods | Reported | Section 3.7; descriptive synthesis without pooling |
+| 13e | Synthesis: heterogeneity | Reported | Section 3.7; contrasts by year, firewall anchoring, and document type |
+| 13f | Synthesis: sensitivity analyses | Reported | Section 3.7 and Section 4.10 |
 | 14 | Reporting bias assessment | Partly reported | Section 3.5 compares obtained and missing full texts; Section 5.3 discusses omissions of the indexed text |
 | 15 | Certainty assessment | Reported | Table 8 gives the confidence for each principal finding with its main reason |
 | 16a | Study selection: results | Reported | Section 3.3, Fig. 1 |

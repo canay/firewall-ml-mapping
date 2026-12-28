@@ -1,0 +1,464 @@
+[
+ {
+  "id": "V6-0030",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Explainable AI appears only as a keyword without method or output."
+ },
+ {
+  "id": "V6-0030",
+  "item": "mn",
+  "quote": "while Logistic Regression (LR) achieves Macro-F1=0.98.",
+  "value": "Y",
+  "why": "Reports Macro-F1 results for Random Forest and Logistic Regression."
+ },
+ {
+  "id": "V6-0030",
+  "item": "leak",
+  "quote": "A systematic audit reveals that the dataset encodes connection lifecycle state",
+  "value": "Y",
+  "why": "Audit identifies label leakage from connection lifecycle features in the dataset."
+ },
+ {
+  "id": "V6-0030",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test ordering or time-based holdout is described."
+ },
+ {
+  "id": "V6-0030",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluation uses only the single UCI Firewall dataset."
+ },
+ {
+  "id": "V6-0030",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Concept drift or distribution shift over time is not addressed."
+ },
+ {
+  "id": "V4-0495",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Studies black-box LLM chatbots without explanation methods or interpretable outputs."
+ },
+ {
+  "id": "V4-0495",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No macro-averaged or per-class performance metrics are reported."
+ },
+ {
+  "id": "V4-0495",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are discussed."
+ },
+ {
+  "id": "V4-0495",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based evaluation holdout is described."
+ },
+ {
+  "id": "V4-0495",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-dataset testing against separate training data is described."
+ },
+ {
+  "id": "V4-0495",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Concept drift or distribution shift is not measured or handled."
+ },
+ {
+  "id": "V4-0059",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0059",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No quantitative evaluation metrics are reported in the record."
+ },
+ {
+  "id": "V4-0059",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0059",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0059",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on a separate external source or dataset is described."
+ },
+ {
+  "id": "V4-0059",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is measured or handled."
+ },
+ {
+  "id": "V6-0032",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable output is presented."
+ },
+ {
+  "id": "V6-0032",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain precision, recall, F1, ROC-AUC, and false-positive rate."
+ },
+ {
+  "id": "V6-0032",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V6-0032",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses five-fold cross-validation without stating a time-based holdout."
+ },
+ {
+  "id": "V6-0032",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only on a single 120-user behavioral telemetry dataset."
+ },
+ {
+  "id": "V6-0032",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Concept drift or distribution shift is not measured or handled."
+ },
+ {
+  "id": "V4-0081",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0081",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No specific macro-averaged or minority-class metrics are named."
+ },
+ {
+  "id": "V4-0081",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0081",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test ordering or time-based holdout is described."
+ },
+ {
+  "id": "V4-0081",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on a different source or dataset than training is stated."
+ },
+ {
+  "id": "V4-0081",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is measured or handled."
+ },
+ {
+  "id": "V4-0545",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions real-time explainability only as a claim without method or output."
+ },
+ {
+  "id": "V4-0545",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only accuracy, false-positive reduction, latency, and p-value."
+ },
+ {
+  "id": "V4-0545",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are discussed."
+ },
+ {
+  "id": "V4-0545",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses temporal graphs but describes no time-based train-test split."
+ },
+ {
+  "id": "V4-0545",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on data from a different source than training is stated."
+ },
+ {
+  "id": "V4-0545",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions evolving threats as background without measuring or handling drift."
+ },
+ {
+  "id": "V6-0112",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is described."
+ },
+ {
+  "id": "V6-0112",
+  "item": "mn",
+  "quote": "CyberFuse-CI achieves 94.7% macro-averaged F1-score under normal conditions",
+  "value": "Y",
+  "why": "Reports macro-averaged F1-score for the proposed framework."
+ },
+ {
+  "id": "V6-0112",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V6-0112",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V6-0112",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Does not state training on one dataset and testing on another."
+ },
+ {
+  "id": "V6-0112",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates adversarial perturbation rather than concept drift or temporal shift."
+ },
+ {
+  "id": "V4-0170",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0170",
+  "item": "mn",
+  "quote": "even in tests on real logs (MaF1 0.9477 - 0.9636)",
+  "value": "Y",
+  "why": "Reports macro-averaged F1 (MaF1) scores for SVM and BERT."
+ },
+ {
+  "id": "V4-0170",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are discussed."
+ },
+ {
+  "id": "V4-0170",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0170",
+  "item": "ext",
+  "quote": "testing them on both the same SIEVE logs and real logs",
+  "value": "Y",
+  "why": "Models trained on synthetic SIEVE logs are tested on real logs."
+ },
+ {
+  "id": "V4-0170",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Concept drift or distribution shift is not measured or handled."
+ },
+ {
+  "id": "V4-0080",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Computes autoencoder anomaly scores for prioritization without an explanation method."
+ },
+ {
+  "id": "V4-0080",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No evaluation metrics are reported in the record."
+ },
+ {
+  "id": "V4-0080",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V4-0080",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0080",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-source or external dataset testing is described."
+ },
+ {
+  "id": "V4-0080",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is measured or handled."
+ },
+ {
+  "id": "V4-0397",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Calls supervised learning transparent only as a word without explanation method."
+ },
+ {
+  "id": "V4-0397",
+  "item": "mn",
+  "quote": "results for class '0' at 1.00 for precision and 0.99 for recall",
+  "value": "Y",
+  "why": "Reports single-class precision, recall, and F1-score results for class '0'."
+ },
+ {
+  "id": "V4-0397",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are discussed."
+ },
+ {
+  "id": "V4-0397",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses a 75%/25% split without specifying temporal ordering."
+ },
+ {
+  "id": "V4-0397",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only on the single BGL log dataset."
+ },
+ {
+  "id": "V4-0397",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Concept drift or distribution shift is not measured or handled."
+ },
+ {
+  "id": "V4-0082",
+  "item": "xai",
+  "quote": "providing intuitive visual insights into rule relationships and anomaly causes",
+  "value": "Y",
+  "why": "Uses first-order logic and Neo4j graphs for interpretable anomaly explanations."
+ },
+ {
+  "id": "V4-0082",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No macro-averaged or per-class quantitative metrics are reported."
+ },
+ {
+  "id": "V4-0082",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V4-0082",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No training data or temporal train-test split is used."
+ },
+ {
+  "id": "V4-0082",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Validated only on one Stanford campus backbone network dataset."
+ },
+ {
+  "id": "V4-0082",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is measured or handled."
+ }
+]

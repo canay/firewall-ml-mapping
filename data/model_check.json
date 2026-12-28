@@ -1,0 +1,305 @@
+{
+ "note": "Agreement of models that had not decided the items; not a human audit",
+ "screening": {
+  "n": 100,
+  "agree": 88,
+  "pct": 88.0,
+  "kappa": 0.76
+ },
+ "screening_strata": {
+  "agreed_exclude": [
+   29,
+   30
+  ],
+  "third_reading": [
+   31,
+   40
+  ],
+  "agreed_include": [
+   28,
+   30
+  ]
+ },
+ "screening_weighted_pct": 92.7,
+ "screening_differences": [
+  {
+   "id": "V4-0338",
+   "decision": "include",
+   "code": "",
+   "stratum": "agreed_include",
+   "check": "exclude",
+   "check_code": "E2",
+   "why": "Describes a federated log anomaly detection testbed without reporting execution of detection models.",
+   "title": "FedLAD: A Modular and Adaptive Testbed for Federated Log Anomaly Detection"
+  },
+  {
+   "id": "V6-0142",
+   "decision": "exclude",
+   "code": "E1",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "Federated language models use incident logs for threat intelligence with reported evaluation criteria.",
+   "title": "Enhancing Cyber Threat Intelligence Collaboration with Privacy-Preserving Federated LLMS"
+  },
+  {
+   "id": "V6-0294",
+   "decision": "exclude",
+   "code": "E1",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "REL: Unsupervised system and security log anomaly detection supplies features for customer churn prediction.",
+   "title": "Unified AI Framework for Real-Time Customer Churn Prediction Using Behavioral and Event-Log Anomaly Signals"
+  },
+  {
+   "id": "V6-0074",
+   "decision": "include",
+   "code": "",
+   "stratum": "third_reading",
+   "check": "exclude",
+   "check_code": "E1",
+   "why": "The assistant answers configuration questions using documentation without analyzing firewall rules, traffic, or logs.",
+   "title": "A Retrieval Augmented Generation-Based Technique to Guide Firewall Configuration with Large Language Models"
+  },
+  {
+   "id": "V4-0672",
+   "decision": "exclude",
+   "code": "E2",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "Derives malware packet filters from suspicious ciphertext patterns and reports detection error rates.",
+   "title": "Anti-EMP: Encrypted Malware Packets Filtering Algorithm Leveraging Ciphertext Patterns Under Zero Knowledge Setting"
+  },
+  {
+   "id": "V4-0092",
+   "decision": "exclude",
+   "code": "E8",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "Survey details behavioral anomaly detection methods and analyzes cyberattacks using Splunk in SOC monitoring.",
+   "title": "Analysing Multidimensional Strategies for Cyber Threat Detection in Security Monitoring"
+  },
+  {
+   "id": "V6-0034",
+   "decision": "exclude",
+   "code": "E1",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "REL: Survey describes LogBERT adaptation for log anomaly detection in telecom reliability management.",
+   "title": "AI-BASED ANOMALY DETECTION IN TELECOM NETWORKS: A SYSTEMATIC SURVEY OF MACHINE LEARNING, DEEP LEARNING AND BERT-BASED MODELS"
+  },
+  {
+   "id": "V4-0179",
+   "decision": "include",
+   "code": "",
+   "stratum": "agreed_include",
+   "check": "exclude",
+   "check_code": "E1",
+   "why": "Classifies unstructured threat intelligence reports without demonstrating analysis of SIEM or other eligible streams.",
+   "title": "An R-based System Implementation for Automated Threat Intelligence Analysis Integrating Text Mining and Machine Learning"
+  },
+  {
+   "id": "V6-0057",
+   "decision": "exclude",
+   "code": "E2",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "Develops IDS and SIEM monitoring methodology using deep learning for telemetry analysis.",
+   "title": "AN APPROACH TO ENHANCING HYBRID CYBERATTACK NETWORK SURVIVABILITY DURING BLACKOUTS"
+  },
+  {
+   "id": "V6-0286",
+   "decision": "exclude",
+   "code": "E2",
+   "stratum": "agreed_exclude",
+   "check": "include",
+   "check_code": "INC",
+   "why": "HybridGuard evaluates ICMP asymmetry scoring for rootkit detection, reporting detection rates and false alerts.",
+   "title": "Toward a Detection Framework for AI-Generated Hybrid Kernel Rootkits: A Case Study of VoidLink"
+  },
+  {
+   "id": "V4-0772",
+   "decision": "exclude",
+   "code": "E2",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "Statistical flow analysis detects DNS DDoS traffic, with F0.5 evaluation across three attack scenarios.",
+   "title": "DNSGreen: A Comprehensive Defense System Against Bounce-Style DNS DDoS Attacks With P4"
+  },
+  {
+   "id": "V4-0695",
+   "decision": "exclude",
+   "code": "E8",
+   "stratum": "third_reading",
+   "check": "include",
+   "check_code": "INC",
+   "why": "Survey describes dynamic network graph anomaly monitoring and machine learning applications for distributed attack detection.",
+   "title": "A Survey on Enterprise Network Security: Asset Behavioral Monitoring and Distributed Attack Detection"
+  }
+ ],
+ "signals": {
+  "xai": {
+   "n": 65,
+   "agree": 62,
+   "pct": 95.4,
+   "kappa": 0.87
+  },
+  "mn": {
+   "n": 65,
+   "agree": 60,
+   "pct": 92.3,
+   "kappa": 0.8
+  },
+  "vs": {
+   "n": 65,
+   "agree": 60,
+   "pct": 92.3,
+   "kappa": 0.81
+  }
+ },
+ "signals_all": {
+  "n": 195,
+  "agree": 182,
+  "pct": 93.3,
+  "kappa": 0.82
+ },
+ "signal_differences": [
+  {
+   "id": "V6-0030",
+   "item": "xai",
+   "code": 1,
+   "check": 0,
+   "title": "A Hybrid Resampling-Ensemble Framework for Detecting Hidden Intrusion Patterns in Permissive Firewall Traffic"
+  },
+  {
+   "id": "V4-0080",
+   "item": "xai",
+   "code": 1,
+   "check": 0,
+   "title": "Heterogeneous Security Events Prioritization Using Auto-encoders"
+  },
+  {
+   "id": "V4-0506",
+   "item": "vs",
+   "code": 1,
+   "check": 0,
+   "title": "Security Enhancement in Consumer Enterprises using Neural Nets within the SIEM Framework"
+  },
+  {
+   "id": "V4-0505",
+   "item": "mn",
+   "code": 1,
+   "check": 0,
+   "title": "Unveiling Anomalies: Leveraging Machine Learning for Internal User Behaviour Analysis – Top 10 Use Cases"
+  },
+  {
+   "id": "V6-0001",
+   "item": "xai",
+   "code": 1,
+   "check": 0,
+   "title": "Robust and Transferable Log-based Anomaly Detection"
+  },
+  {
+   "id": "V4-0314",
+   "item": "mn",
+   "code": 1,
+   "check": 0,
+   "title": "Qwen3-Powered Log Classification for Improved SOC Decision-Making"
+  },
+  {
+   "id": "V6-0015",
+   "item": "mn",
+   "code": 1,
+   "check": 0,
+   "title": "Adaptation and Evaluation of a Commercial n8n-Orchestrated LLM-Based AI SOC Agent for Automated Wazuh Alert Triage: A University SOC Case Study"
+  },
+  {
+   "id": "V4-0219",
+   "item": "vs",
+   "code": 1,
+   "check": 0,
+   "title": "QLLog: A log anomaly detection method based on Q-learning algorithm"
+  },
+  {
+   "id": "V4-0757",
+   "item": "vs",
+   "code": 1,
+   "check": 0,
+   "title": "An Adaptive AI-Driven Next-Generation Stateful Firewall System"
+  },
+  {
+   "id": "V6-0271",
+   "item": "vs",
+   "code": 1,
+   "check": 0,
+   "title": "SECURE-AGRI-TCHAD, A Predictive SIEM for Protecting Digital Agriculture Infrastructures in Rural Areas"
+  },
+  {
+   "id": "V4-0191",
+   "item": "vs",
+   "code": 1,
+   "check": 0,
+   "title": "AutoLog: Anomaly detection by deep autoencoding of system logs"
+  },
+  {
+   "id": "V6-0013",
+   "item": "mn",
+   "code": 1,
+   "check": 0,
+   "title": "A Comprehensive Zero Trust Architecture for Public Cloud Deployments: Integrating Hybrid Encryption, Intelligent Intrusion Detection, and Micro-Segmentation"
+  },
+  {
+   "id": "V4-0114",
+   "item": "mn",
+   "code": 1,
+   "check": 0,
+   "title": "Cyber threat detection: Unsupervised hunting of anomalous commands (UHAC)"
+  }
+ ],
+ "fulltext": {
+  "n": 108,
+  "agree": 104,
+  "pct": 96.3,
+  "kappa": 0.93
+ },
+ "fulltext_differences": [
+  {
+   "id": "V4-0450",
+   "item": "leak",
+   "code": "0",
+   "check": "1",
+   "why": "Duplicate entries were explicitly removed during primary dataset cleaning.",
+   "title": "THREAT DETECTION IN FIREWALL LOGS USING FEATURE SELECTION AND ENSEMBLE LEARNING"
+  },
+  {
+   "id": "V4-0553",
+   "item": "dist",
+   "code": "0",
+   "check": "1",
+   "why": "Table III confusion matrix gives counts for both actual classes.",
+   "title": "Enhancing Network Security by Integrating Machine Learning Algorithms with Firewall Systems to Detect Cyber Attacks"
+  },
+  {
+   "id": "V4-0107",
+   "item": "leak",
+   "code": "0",
+   "check": "1",
+   "why": "Authors checked and rectified duplicate records across the entire dataset.",
+   "title": "Multi-Layer Multi-Technology Firewall Optimisation in Beyond 5G Networks Using Machine Learning Classifiers"
+  },
+  {
+   "id": "V4-0693",
+   "item": "fw",
+   "code": "T",
+   "check": "W",
+   "why": "Proposes an NLP-ensemble NGFW inspecting traffic and blocking malicious sessions.",
+   "title": "Integrating NLP and Ensemble Learning into Next-Generation Firewalls for Robust Malware Detection in Edge Computing"
+  }
+ ]
+}

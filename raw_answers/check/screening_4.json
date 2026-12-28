@@ -1,0 +1,152 @@
+[
+ {
+  "id": "V6-0006",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V4-0158",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Federated anomaly detection is an architectural ingredient without reported implementation or evaluation."
+ },
+ {
+  "id": "V4-0623",
+  "d": "include",
+  "code": "INC",
+  "why": "Transformer-based threat prediction evaluated on hybrid-cloud traffic logs improves detection performance and enforcement latency."
+ },
+ {
+  "id": "V6-0286",
+  "d": "include",
+  "code": "INC",
+  "why": "HybridGuard evaluates ICMP asymmetry scoring for rootkit detection, reporting detection rates and false alerts."
+ },
+ {
+  "id": "V6-0118",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V4-0522",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Grid resilience simulations report energy continuity without identifying eligible threat detection data streams."
+ },
+ {
+  "id": "V4-0410",
+  "d": "include",
+  "code": "INC",
+  "why": "Graph neural networks and contrastive learning cluster security events for adaptive threat correlation."
+ },
+ {
+  "id": "V4-0365",
+  "d": "exclude",
+  "code": "E2",
+  "why": "SSH honeypot dataset supports prospective machine learning research without implementing an analytic model."
+ },
+ {
+  "id": "V6-0113",
+  "d": "exclude",
+  "code": "E8",
+  "why": "Bibliometric overview reports publication patterns without codable intrusion detection methods or evaluation details."
+ },
+ {
+  "id": "V4-0620",
+  "d": "include",
+  "code": "INC",
+  "why": "REL: Synthetic runtime logs improve anomaly detector performance and permit controlled anomaly rates."
+ },
+ {
+  "id": "V4-0172",
+  "d": "include",
+  "code": "INC",
+  "why": "Time-aware self-attention and boundary optimization improve cross-system log anomaly detection for stability and security."
+ },
+ {
+  "id": "V4-0049",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Classifiers detect rooted Android devices from mobile scans; security logging appears only in background."
+ },
+ {
+  "id": "V6-0241",
+  "d": "include",
+  "code": "INC",
+  "why": "Machine learning detects DDoS traffic using uBPF, with classification and packet-processing evaluation."
+ },
+ {
+  "id": "V4-0772",
+  "d": "include",
+  "code": "INC",
+  "why": "Statistical flow analysis detects DNS DDoS traffic, with F0.5 evaluation across three attack scenarios."
+ },
+ {
+  "id": "V4-0743",
+  "d": "include",
+  "code": "INC",
+  "why": "Federated host intrusion detection uses SMOTE and evaluates performance under non-IID data."
+ },
+ {
+  "id": "V6-0230",
+  "d": "include",
+  "code": "INC",
+  "why": "Paraconsistent neural network analyzes 365 SIEM alerts and reports reduced alert discard rates."
+ },
+ {
+  "id": "V6-0146",
+  "d": "include",
+  "code": "INC",
+  "why": "Title explicitly links SIEM enhancement to neural threat detection evaluated on social media datasets."
+ },
+ {
+  "id": "V6-0097",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Semantic command transformation tests SIEM rules without describing a learned or data-driven generation method."
+ },
+ {
+  "id": "V6-0251",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Human risk assessment review mentions SIEM only in keywords, without an eligible stream connection."
+ },
+ {
+  "id": "V4-0452",
+  "d": "include",
+  "code": "INC",
+  "why": "Tuned stacked classifiers evaluated on firewall logs report accuracy and classification error reductions."
+ },
+ {
+  "id": "V4-0344",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Security automation architecture lists AI components without detailing their execution on eligible data."
+ },
+ {
+  "id": "V4-0695",
+  "d": "include",
+  "code": "INC",
+  "why": "Survey describes dynamic network graph anomaly monitoring and machine learning applications for distributed attack detection."
+ },
+ {
+  "id": "V6-0058",
+  "d": "include",
+  "code": "INC",
+  "why": "Lightweight language model fine-tuned on labeled IDS and SIEM alerts maps MITRE ATT&CK techniques."
+ },
+ {
+  "id": "V4-0646",
+  "d": "exclude",
+  "code": "E1",
+  "why": "SIEM denotes a spatial information extraction module for multispectral image processing."
+ },
+ {
+  "id": "V4-0707",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Kubernetes monitoring uses eBPF and machine learning for energy optimization without a security purpose."
+ }
+]

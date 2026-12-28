@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0553",
+  "item": "fw",
+  "quote": "The proposed work introduces a machine learning (ML) based firewall system",
+  "value": "W",
+  "why": "Proposes an ML firewall inspecting incoming packets to allow or block."
+ },
+ {
+  "id": "V4-0553",
+  "item": "acc",
+  "quote": "provides the accuracy of 97.60% and 96.5% respectively",
+  "value": "Y",
+  "why": "Model accuracy percentages are reported in Table II and Section VI."
+ },
+ {
+  "id": "V4-0553",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain accuracy, precision, recall, and F1 score are reported."
+ },
+ {
+  "id": "V4-0553",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F1 are reported per dataset, not per class."
+ },
+ {
+  "id": "V4-0553",
+  "item": "dist",
+  "quote": "Positive 985 (TP) 15 (FN) Negative 21 (FP) 979 (TN)",
+  "value": "Y",
+  "why": "Table III confusion matrix gives counts for both actual classes."
+ },
+ {
+  "id": "V4-0553",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Explainable AI is only mentioned as future work, not applied."
+ },
+ {
+  "id": "V4-0553",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Data is partitioned into 70% training, 15% validation, and 15% test."
+ },
+ {
+  "id": "V4-0553",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological ordering or temporal train and test split is described."
+ },
+ {
+  "id": "V4-0553",
+  "item": "split_ext",
+  "quote": "also evaluated using real- time data captured with the Wireshark tool",
+  "value": "Y",
+  "why": "Trained on benchmark datasets and evaluated on separate Wireshark traffic."
+ },
+ {
+  "id": "V4-0553",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No leakage, duplicate records, or label encoding input fields are discussed."
+ },
+ {
+  "id": "V4-0553",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to source code or trained models is provided."
+ }
+]

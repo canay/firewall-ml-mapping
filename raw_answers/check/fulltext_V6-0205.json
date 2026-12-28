@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V6-0205",
+  "item": "fw",
+  "quote": "connects isolated Firewall, IDS, NDR, and EDR alerts into coherent adversarial lifecycles",
+  "value": "T",
+  "why": "LANCE learns ATT&CK attack lifecycles from telemetry including firewall logs."
+ },
+ {
+  "id": "V6-0205",
+  "item": "acc",
+  "quote": "yielding 75.79% accuracy on Alert Correlation and 77.10% on Partial Lifecycle Prediction",
+  "value": "Y",
+  "why": "Accuracy is reported for the authors' LANCE models across experiments."
+ },
+ {
+  "id": "V6-0205",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only accuracy and latency are reported; no listed imbalance metric appears."
+ },
+ {
+  "id": "V6-0205",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F1 are not reported for any class."
+ },
+ {
+  "id": "V6-0205",
+  "item": "dist",
+  "quote": "3,512 (about 6%) correspond to conﬁrmed ATT&CK techniques, while the rest are benign",
+  "value": "Y",
+  "why": "Counts and shares of attack versus benign windows are reported."
+ },
+ {
+  "id": "V6-0205",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method output is applied or shown for the models."
+ },
+ {
+  "id": "V6-0205",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "The 600 lifecycles are split into 450 training and 150 testing."
+ },
+ {
+  "id": "V6-0205",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological split placing training lifecycles before test lifecycles is stated."
+ },
+ {
+  "id": "V6-0205",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Training and testing both come from the same replayed testbed dataset."
+ },
+ {
+  "id": "V6-0205",
+  "item": "leak",
+  "quote": "lifecycle alignment and prediction tasks cannot be solved by memorizing public ART materials",
+  "value": "Y",
+  "why": "Pretraining overlap with public ART materials is discussed as a threat."
+ },
+ {
+  "id": "V6-0205",
+  "item": "code",
+  "quote": "The implementation of LANCE is publicly available as open-source code on GitHub.1",
+  "value": "Y",
+  "why": "A public GitHub repository URL for LANCE code is provided."
+ }
+]

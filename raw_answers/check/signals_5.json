@@ -1,0 +1,464 @@
+[
+ {
+  "id": "V4-0261",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Uses feature importance for selection only, no explanation method or output."
+ },
+ {
+  "id": "V4-0261",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall accuracy, precision, recall, F1-score, and ROC-AUC."
+ },
+ {
+  "id": "V4-0261",
+  "item": "leak",
+  "quote": "the”partition first, preprocessing later” principle to avoid data leakage",
+  "value": "Y",
+  "why": "Uses partition-first preprocessing pipeline specifically to avoid data leakage."
+ },
+ {
+  "id": "V4-0261",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data is mentioned."
+ },
+ {
+  "id": "V4-0261",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only on CIC-DDoS2019 without cross-source or external dataset testing."
+ },
+ {
+  "id": "V4-0261",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "New attack methods are background only; no drift is handled."
+ },
+ {
+  "id": "V6-0160",
+  "item": "xai",
+  "quote": "providing interpretable, MITRE-aligned threat intelligence for modern SIEM deployments",
+  "value": "Y",
+  "why": "Outputs interpretable MITRE-aligned threat intelligence and accumulated detection rules."
+ },
+ {
+  "id": "V6-0160",
+  "item": "mn",
+  "quote": "with Port Scan attacks achieving perfect 100% detection accuracy",
+  "value": "Y",
+  "why": "Reports single-class accuracy results for Port Scan and Brute Force."
+ },
+ {
+  "id": "V6-0160",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Only mentions data privacy preservation, not evaluation data leakage."
+ },
+ {
+  "id": "V6-0160",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or training preceding test data is mentioned."
+ },
+ {
+  "id": "V6-0160",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on an external source, system, or separate dataset."
+ },
+ {
+  "id": "V6-0160",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time handled."
+ },
+ {
+  "id": "V6-0271",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Adds MITRE context to risk score without explanation method or interpretability."
+ },
+ {
+  "id": "V6-0271",
+  "item": "mn",
+  "quote": "for incident-leading behaviour and 0.9995 (F1 0.9987) for early weak signals",
+  "value": "Y",
+  "why": "Reports separate F1 and ROC-AUC results for individual target classes."
+ },
+ {
+  "id": "V6-0271",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Uses per-scenario split without mentioning leakage, duplicates, or label-encoding issues."
+ },
+ {
+  "id": "V6-0271",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses per-scenario split rather than a time-based train-test holdout."
+ },
+ {
+  "id": "V6-0271",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Holds out unseen scenarios from same dataset, not another dataset."
+ },
+ {
+  "id": "V6-0271",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time addressed."
+ },
+ {
+  "id": "V4-0040",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0040",
+  "item": "mn",
+  "quote": "and achieving an average precision of 0.0410",
+  "value": "Y",
+  "why": "Reports average precision for the proposed anomaly detection model."
+ },
+ {
+  "id": "V4-0040",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V4-0040",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data is described."
+ },
+ {
+  "id": "V4-0040",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated on one authentication dataset without external dataset testing."
+ },
+ {
+  "id": "V4-0040",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time addressed."
+ },
+ {
+  "id": "V4-0191",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is described."
+ },
+ {
+  "id": "V4-0191",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain recall and precision ranges across datasets."
+ },
+ {
+  "id": "V4-0191",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V4-0191",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test split or time-based holdout is stated for evaluation."
+ },
+ {
+  "id": "V4-0191",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates multiple datasets separately, not cross-dataset or cross-system transfer testing."
+ },
+ {
+  "id": "V4-0191",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time addressed."
+ },
+ {
+  "id": "V4-0190",
+  "item": "xai",
+  "quote": "We adapt and develop explainability, clustering and cluster validation algorithms",
+  "value": "Y",
+  "why": "Adapts and develops explainability algorithms to characterize detected network anomalies."
+ },
+ {
+  "id": "V4-0190",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No quantitative evaluation metrics or class results are reported."
+ },
+ {
+  "id": "V4-0190",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions data privacy and locality only, not evaluation data leakage."
+ },
+ {
+  "id": "V4-0190",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data is mentioned."
+ },
+ {
+  "id": "V4-0190",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Demonstrated on two datasets without stating cross-dataset training and testing."
+ },
+ {
+  "id": "V4-0190",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time measured."
+ },
+ {
+  "id": "V6-0122",
+  "item": "xai",
+  "quote": "Groq Cloud API models generate per-incident explanations, including MITRE ATT&CK mappings",
+  "value": "Y",
+  "why": "LLM models generate per-incident explanations with MITRE ATT&CK mappings."
+ },
+ {
+  "id": "V6-0122",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain precision, recall, F1, pass rate, and false positives."
+ },
+ {
+  "id": "V6-0122",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V6-0122",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data is described."
+ },
+ {
+  "id": "V6-0122",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Rule-based detection tested on predefined scenarios and corpus, not cross-dataset transfer."
+ },
+ {
+  "id": "V6-0122",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time addressed."
+ },
+ {
+  "id": "V4-0306",
+  "item": "xai",
+  "quote": "utilize attention weights to help with building workflow to diagnose the abnormal points",
+  "value": "Y",
+  "why": "Uses attention weights to diagnose abnormal points in task execution."
+ },
+ {
+  "id": "V4-0306",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions improving prediction accuracy only, no imbalance-aware or per-class metrics."
+ },
+ {
+  "id": "V4-0306",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V4-0306",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data is described."
+ },
+ {
+  "id": "V4-0306",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on another source, system, or dataset is stated."
+ },
+ {
+  "id": "V4-0306",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions unstable log data without stating drift or change over time."
+ },
+ {
+  "id": "V4-0313",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0313",
+  "item": "mn",
+  "quote": "F1−Scores of benign traffic classification and attacker detection is 0.97 and 0.98",
+  "value": "Y",
+  "why": "Reports separate scores for benign traffic and attacker detection classes."
+ },
+ {
+  "id": "V4-0313",
+  "item": "leak",
+  "quote": "Over-Sampling Technique (SMOTE) methodology would only be used on training data",
+  "value": "Y",
+  "why": "Restricts SMOTE oversampling strictly to training data, preventing evaluation leakage."
+ },
+ {
+  "id": "V4-0313",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data is mentioned."
+ },
+ {
+  "id": "V4-0313",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on a different source, system, or dataset than training."
+ },
+ {
+  "id": "V4-0313",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Altered threats are background; no drift or shift is measured."
+ },
+ {
+  "id": "V4-0221",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Maps MITRE ATT&CK techniques without an explanation method or interpretable output."
+ },
+ {
+  "id": "V4-0221",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall accuracy, precision, and plain F1-score."
+ },
+ {
+  "id": "V4-0221",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicate checking, or label-encoding problem is described."
+ },
+ {
+  "id": "V4-0221",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses stratified sampling rather than a time-based train-test split."
+ },
+ {
+  "id": "V4-0221",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates RAG-enabled LLM on one dataset, not cross-dataset testing."
+ },
+ {
+  "id": "V4-0221",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Emerging threats are background only; no drift is measured or handled."
+ },
+ {
+  "id": "V6-0222",
+  "item": "xai",
+  "quote": "A Streamlit analyst interface with SHAP-based explanations was implemented to support triage",
+  "value": "Y",
+  "why": "Implements a Streamlit analyst interface providing SHAP-based explanations."
+ },
+ {
+  "id": "V6-0222",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall ensemble ROC-AUC and plain F1 score."
+ },
+ {
+  "id": "V6-0222",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding features are mentioned."
+ },
+ {
+  "id": "V6-0222",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Temporal patterns are features; no time-based holdout split is stated."
+ },
+ {
+  "id": "V6-0222",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only on the simulated testbed dataset, no external dataset testing."
+ },
+ {
+  "id": "V6-0222",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or change over time addressed."
+ }
+]

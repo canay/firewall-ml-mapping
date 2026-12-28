@@ -25,6 +25,7 @@ It identified 1,065 unique records, included 787, and coded the full texts of 11
 | `data/numbers.json`, `data/census.json` | Every count, rate, interval, and test reported in the paper |
 | `data/search_queries.txt` | Complete queries of both search rounds |
 | `data/search_test.tsv`, `data/search_test.json` | Test of the queries: works that cite two source papers of firewall log classification, the code of each work, and the share that the queries had returned |
+| `data/model_check.json` | Check of a random sample of decisions and codes by models that had not made them |
 | `protocol/` | Review protocol, screening protocol, full-text codebook, changes to the protocol with their reasons, and the instructions given to the language models |
 | `raw_answers/` | Raw answers of the language models (identifiers, codes, short reasons, and quotations) |
 | `analysis/` | Code of the analysis, the tables, and the figures |

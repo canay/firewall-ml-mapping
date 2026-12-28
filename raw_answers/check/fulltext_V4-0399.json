@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0399",
+  "item": "fw",
+  "quote": "the action attribute with the values \"allow\", \"drop\", \"deny\" and \"reset-both\"",
+  "value": "A",
+  "why": "Models classify firewall log action labels: allow, drop, deny, reset-both."
+ },
+ {
+  "id": "V4-0399",
+  "item": "acc",
+  "quote": "Algorithm Accuracy Precision Recall F1 Score Decision Tree 99.85%",
+  "value": "Y",
+  "why": "Table IV and Figs. 5-8 report accuracy for authors' models."
+ },
+ {
+  "id": "V4-0399",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain accuracy, precision, recall, and F1 score are reported."
+ },
+ {
+  "id": "V4-0399",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F1 are not reported separately per class."
+ },
+ {
+  "id": "V4-0399",
+  "item": "dist",
+  "quote": "Data Points in Class Drop 12,851 Deny 14,987",
+  "value": "Y",
+  "why": "Table III reports record counts for all four firewall action classes."
+ },
+ {
+  "id": "V4-0399",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Decision tree explainability is mentioned, but no explanation output is shown."
+ },
+ {
+  "id": "V4-0399",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Authors use 2-, 5-, 10-, and 20-fold cross-validation."
+ },
+ {
+  "id": "V4-0399",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "Data are split via k-fold cross-validation, not chronological time order."
+ },
+ {
+  "id": "V4-0399",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Models are trained and cross-validated solely on the Firat dataset."
+ },
+ {
+  "id": "V4-0399",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicate removal, or label-encoding features."
+ },
+ {
+  "id": "V4-0399",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to source code or trained models is provided."
+ }
+]

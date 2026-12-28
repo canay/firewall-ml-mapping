@@ -1,0 +1,152 @@
+[
+ {
+  "id": "V6-0238",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Reinforcement learning addresses underwater navigation and physical obstacle avoidance."
+ },
+ {
+  "id": "V4-0574",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Proposes integrated intrusion monitoring without describing a learning or data-driven detection method."
+ },
+ {
+  "id": "V6-0050",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Generates security policies from function code without linking learning to eligible data streams."
+ },
+ {
+  "id": "V4-0130",
+  "d": "include",
+  "code": "INC",
+  "why": "SOC framework integrates SIEM and machine learning for fraud detection with reported classification metrics."
+ },
+ {
+  "id": "V6-0051",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V4-0704",
+  "d": "include",
+  "code": "INC",
+  "why": "Evaluates machine-learning firewall intrusion detection with accuracy, precision, recall and F1-scores."
+ },
+ {
+  "id": "V4-0729",
+  "d": "exclude",
+  "code": "E8",
+  "why": "Conceptual discussion of prospective edge AI security applications in space networks."
+ },
+ {
+  "id": "V6-0141",
+  "d": "include",
+  "code": "INC",
+  "why": "Evaluates one-class representation monitoring using the Internet Firewall dataset."
+ },
+ {
+  "id": "V6-0026",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Evaluates distributed intrusion prevention architecture without identifying a learning or data-driven detection method."
+ },
+ {
+  "id": "V6-0246",
+  "d": "include",
+  "code": "INC",
+  "why": "Uses Isolation Forest to detect APT activities through internal network monitoring and threat intelligence."
+ },
+ {
+  "id": "V4-0552",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Evaluates an industrial attack testbed generating datasets for future anomaly detection training."
+ },
+ {
+  "id": "V6-0172",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V6-0226",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V4-0320",
+  "d": "exclude",
+  "code": "E8",
+  "why": "General overview of AI-enabled firewall capabilities and challenges without concrete methodological evaluation."
+ },
+ {
+  "id": "V4-0425",
+  "d": "exclude",
+  "code": "E8",
+  "why": "Provides a general account of SOAR and predictive risk control without methodological detail."
+ },
+ {
+  "id": "V6-0204",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V4-0338",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Describes a federated log anomaly detection testbed without reporting execution of detection models."
+ },
+ {
+  "id": "V6-0142",
+  "d": "include",
+  "code": "INC",
+  "why": "Federated language models use incident logs for threat intelligence with reported evaluation criteria."
+ },
+ {
+  "id": "V4-0596",
+  "d": "exclude",
+  "code": "E8",
+  "why": "Reviews SIEM enhancement trends without detailing data-driven detection methods or their performance."
+ },
+ {
+  "id": "V6-0294",
+  "d": "include",
+  "code": "INC",
+  "why": "REL: Unsupervised system and security log anomaly detection supplies features for customer churn prediction."
+ },
+ {
+  "id": "V4-0530",
+  "d": "include",
+  "code": "INC",
+  "why": "Evaluates Transformer-based log anomaly detection on HDFS, BGL and Thunderbird with classification metrics."
+ },
+ {
+  "id": "V4-0696",
+  "d": "include",
+  "code": "INC",
+  "why": "Evaluates machine-learning firewall attack detection with metaheuristic feature selection on UNSW-NB15."
+ },
+ {
+  "id": "V4-0331",
+  "d": "include",
+  "code": "INC",
+  "why": "REL: Sentence-BERT and GRU detect HDFS log anomalies under varying labeled-data availability."
+ },
+ {
+  "id": "V6-0024",
+  "d": "include",
+  "code": "INC",
+  "why": "Implements predictive cybersecurity risk modeling using XGBoost and neural networks with SIEM integration."
+ },
+ {
+  "id": "V4-0656",
+  "d": "include",
+  "code": "INC",
+  "why": "CNN-based firewall classifies images extracted from network traffic and reports accuracy and F1-score."
+ }
+]

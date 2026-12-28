@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V6-0190",
+  "item": "fw",
+  "quote": "the AI agent can add, remove, or rearrange firewall rules on the fly",
+  "value": "R",
+  "why": "RL agent dynamically adds, removes, reorders, and optimizes firewall rules."
+ },
+ {
+  "id": "V6-0190",
+  "item": "acc",
+  "quote": "for the ADF-RL framework, the best accuracy results (around 96-98%)",
+  "value": "Y",
+  "why": "Authors report ADF-RL accuracy around 96-98% and 95-99% over time."
+ },
+ {
+  "id": "V6-0190",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain accuracy, precision, recall, F1-score, and FPR are reported."
+ },
+ {
+  "id": "V6-0190",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F1 are reported only overall, not per class."
+ },
+ {
+  "id": "V6-0190",
+  "item": "dist",
+  "quote": "",
+  "value": "N",
+  "why": "No per-class record counts or shares are given for the data."
+ },
+ {
+  "id": "V6-0190",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method is applied to the model or shown."
+ },
+ {
+  "id": "V6-0190",
+  "item": "split_none",
+  "quote": "",
+  "value": "Y",
+  "why": "States train/test split exists without giving ratio, holdout method, or order."
+ },
+ {
+  "id": "V6-0190",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological ordering of training and test splits is stated."
+ },
+ {
+  "id": "V6-0190",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Trained and tested on one merged dataset, not an external source."
+ },
+ {
+  "id": "V6-0190",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No check or mention of leakage, duplicates, or label-encoding fields."
+ },
+ {
+  "id": "V6-0190",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to code or trained models is provided."
+ }
+]

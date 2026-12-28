@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0693",
+  "item": "fw",
+  "quote": "design and evaluate an NGFW architecture that incorporates NLP and Ensemble Learning",
+  "value": "W",
+  "why": "Proposes an NLP-ensemble NGFW inspecting traffic and blocking malicious sessions."
+ },
+ {
+  "id": "V4-0693",
+  "item": "acc",
+  "quote": "the proposed model achieves 95% accuracy on a cyber threat intelligence dataset",
+  "value": "Y",
+  "why": "Reports accuracy for the authors' model on both datasets."
+ },
+ {
+  "id": "V4-0693",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "No macro, MCC, G-mean, PR-AUC, or balanced accuracy score is reported."
+ },
+ {
+  "id": "V4-0693",
+  "item": "mn_class",
+  "quote": "Metrics Traffic Type 0 Traffic Type 1 Precision 0.99 0.22 Recall 1.00 0.07",
+  "value": "Y",
+  "why": "Reports precision, recall, and F1 separately for benign and malicious classes."
+ },
+ {
+  "id": "V4-0693",
+  "item": "dist",
+  "quote": "Benign samples 45,000 ~13,484,708 (full); 6,067,402 (our subset) Malicious samples 5000",
+  "value": "Y",
+  "why": "Table 3 and Section 4.2 report per-class counts and shares."
+ },
+ {
+  "id": "V4-0693",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method is applied or shown; interpretability is only discussed."
+ },
+ {
+  "id": "V4-0693",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "Uses a 70/30 train-test split with 5-fold cross-validation."
+ },
+ {
+  "id": "V4-0693",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "Data were shuffled and stratified split, not ordered by time."
+ },
+ {
+  "id": "V4-0693",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "Each dataset is trained and tested separately without cross-dataset evaluation."
+ },
+ {
+  "id": "V4-0693",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No leakage, duplicates, or label-encoding fields are checked or discussed."
+ },
+ {
+  "id": "V4-0693",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "Only public dataset availability on Kaggle is mentioned; no code link."
+ }
+]

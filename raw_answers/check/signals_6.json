@@ -1,0 +1,422 @@
+[
+ {
+  "id": "V4-0153",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0153",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only accuracy, detection time, and costs are mentioned."
+ },
+ {
+  "id": "V4-0153",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0153",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0153",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-source, cross-system, or cross-dataset testing is stated."
+ },
+ {
+  "id": "V4-0153",
+  "item": "drift",
+  "quote": "for evolutionary logs, the small model’s predictions and intermediate results help",
+  "value": "Y",
+  "why": "CLSLog explicitly handles evolutionary logs deviating from the training distribution."
+ },
+ {
+  "id": "V6-0040",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is presented."
+ },
+ {
+  "id": "V6-0040",
+  "item": "mn",
+  "quote": "99.93% ROC-AUC, and 98.53% PR-AUC",
+  "value": "Y",
+  "why": "Reports 98.53% PR-AUC for the authors' LSTM results."
+ },
+ {
+  "id": "V6-0040",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding checks are mentioned."
+ },
+ {
+  "id": "V6-0040",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or temporal split is described."
+ },
+ {
+  "id": "V6-0040",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Models are evaluated only on the HDFS benchmark dataset."
+ },
+ {
+  "id": "V6-0040",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is addressed."
+ },
+ {
+  "id": "V6-0273",
+  "item": "xai",
+  "quote": "provides a simple English rationale behind the classification",
+  "value": "Y",
+  "why": "SORAT generates plain English rationales and uses Grad-CAM heatmaps."
+ },
+ {
+  "id": "V6-0273",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain accuracy, F1-score, and AUC are reported."
+ },
+ {
+  "id": "V6-0273",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V6-0273",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses cross-validation with no time-based split mentioned."
+ },
+ {
+  "id": "V6-0273",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only on UNSW-NB15 with no external dataset."
+ },
+ {
+  "id": "V6-0273",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is handled."
+ },
+ {
+  "id": "V4-0498",
+  "item": "xai",
+  "quote": "LLM-based anomaly detection with semantic explanation",
+  "value": "Y",
+  "why": "Framework integrates LLM-based semantic explanation and contextual threat reasoning."
+ },
+ {
+  "id": "V4-0498",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain accuracy and F1-score are reported."
+ },
+ {
+  "id": "V4-0498",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0498",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0498",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-dataset or cross-system train-test evaluation is stated."
+ },
+ {
+  "id": "V4-0498",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Adaptability is only mentioned as background; no drift handled."
+ },
+ {
+  "id": "V6-0013",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V6-0013",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports overall accuracy and AUC; no per-class metric values."
+ },
+ {
+  "id": "V6-0013",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions data confidentiality, not ML leakage, duplicates, or encoding."
+ },
+ {
+  "id": "V6-0013",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based holdout is described."
+ },
+ {
+  "id": "V6-0013",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-source, cross-system, or cross-dataset testing is stated."
+ },
+ {
+  "id": "V6-0013",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift over time addressed."
+ },
+ {
+  "id": "V4-0208",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0208",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only detection accuracy is reported in the results."
+ },
+ {
+  "id": "V4-0208",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Addresses data noise, not leakage, duplicates, or label encoding."
+ },
+ {
+  "id": "V4-0208",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0208",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-dataset or cross-system evaluation is described."
+ },
+ {
+  "id": "V4-0208",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Online updates address training time; no drift or shift mentioned."
+ },
+ {
+  "id": "V4-0185",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0185",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only TPR and qualitative low false positives."
+ },
+ {
+  "id": "V4-0185",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0185",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Models temporal relationships, not a time-based train-test split."
+ },
+ {
+  "id": "V4-0185",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Integrates multi-source logs; no cross-source train-test evaluation stated."
+ },
+ {
+  "id": "V4-0185",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Only generic mention of evolving threats; no drift handled."
+ },
+ {
+  "id": "V4-0507",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is described."
+ },
+ {
+  "id": "V4-0507",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only overall unnamed percentages are reported for models."
+ },
+ {
+  "id": "V4-0507",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0507",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0507",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-source, cross-system, or cross-dataset testing is mentioned."
+ },
+ {
+  "id": "V4-0507",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is mentioned."
+ },
+ {
+  "id": "V4-0326",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0326",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only plain F1-score is reported in the results."
+ },
+ {
+  "id": "V4-0326",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0326",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0326",
+  "item": "ext",
+  "quote": "Experimental results on three public log datasets from different systems",
+  "value": "Y",
+  "why": "Evaluates cross-system detection on target systems different from source."
+ },
+ {
+  "id": "V4-0326",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Addresses zero-label cross-system transfer; no drift or shift mentioned."
+ },
+ {
+  "id": "V4-0114",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0114",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Only reports anomaly recall in top 10%; no listed metric."
+ },
+ {
+  "id": "V4-0114",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No data leakage, duplicates, or label-encoding issues are mentioned."
+ },
+ {
+  "id": "V4-0114",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0114",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No cross-source, cross-system, or cross-dataset testing is stated."
+ },
+ {
+  "id": "V4-0114",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift or distribution shift is mentioned."
+ }
+]

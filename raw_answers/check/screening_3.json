@@ -1,0 +1,152 @@
+[
+ {
+  "id": "V4-0756",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Deep learning forecasts workloads for agent placement without a cybersecurity detection purpose."
+ },
+ {
+  "id": "V4-0293",
+  "d": "include",
+  "code": "INC",
+  "why": "MLP and XGBoost detect SCADA traffic attacks and trigger firewall rules, with reported metrics."
+ },
+ {
+  "id": "V6-0011",
+  "d": "exclude",
+  "code": "E8",
+  "why": "Broad cybersecurity ML review identifies gaps without detailing methods applied to eligible streams."
+ },
+ {
+  "id": "V4-0381",
+  "d": "include",
+  "code": "INC",
+  "why": "Compares three deep learning models for system log anomaly detection using HDFS and BGL."
+ },
+ {
+  "id": "V4-0213",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Evaluates log parsing only, with anomaly detection mentioned as a downstream application."
+ },
+ {
+  "id": "V4-0179",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Classifies unstructured threat intelligence reports without demonstrating analysis of SIEM or other eligible streams."
+ },
+ {
+  "id": "V6-0232",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V6-0057",
+  "d": "include",
+  "code": "INC",
+  "why": "Develops IDS and SIEM monitoring methodology using deep learning for telemetry analysis."
+ },
+ {
+  "id": "V4-0594",
+  "d": "include",
+  "code": "INC",
+  "why": "Experimentally evaluates ML-based SIEM anomaly detection using industrial traffic and system logs."
+ },
+ {
+  "id": "V4-0744",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Reviews container isolation and kernel hardening without linking ML to eligible security streams."
+ },
+ {
+  "id": "V4-0113",
+  "d": "include",
+  "code": "INC",
+  "why": "Validates ML traffic classification and SIEM event correlation on real-world network attacks."
+ },
+ {
+  "id": "V4-0350",
+  "d": "include",
+  "code": "INC",
+  "why": "Ensemble learning analyzes SOC and firewall logs to assess IP reputation and generate rules."
+ },
+ {
+  "id": "V6-0131",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract provided."
+ },
+ {
+  "id": "V4-0116",
+  "d": "include",
+  "code": "INC",
+  "why": "Evaluates explainable random forest rules for DDoS detection against conventional SIEM rules."
+ },
+ {
+  "id": "V6-0174",
+  "d": "include",
+  "code": "INC",
+  "why": "Empirically examines SSH intrusion activity, reporting EDR false positives and graph-based attack prediction accuracy."
+ },
+ {
+  "id": "V4-0563",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Describes SIEM-based malicious traffic detection without specifying a learning or data-driven analytical method."
+ },
+ {
+  "id": "V4-0359",
+  "d": "include",
+  "code": "INC",
+  "why": "Physics-informed neural networks estimate malware propagation parameters from sparse security logs."
+ },
+ {
+  "id": "V4-0443",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Middleware architecture mentions ML and SIEM integration without reporting concrete model execution or evaluation."
+ },
+ {
+  "id": "V4-0187",
+  "d": "include",
+  "code": "INC",
+  "why": "REL: Active learning improves microservice log anomaly detection with reported F1 gains."
+ },
+ {
+  "id": "V6-0136",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Reviews eBPF security mechanisms but mentions machine learning only as a research gap."
+ },
+ {
+  "id": "V4-0721",
+  "d": "include",
+  "code": "INC",
+  "why": "Combines eBPF process activity monitoring with NLP-based ransomware detection, reporting 99.79% accuracy."
+ },
+ {
+  "id": "V4-0471",
+  "d": "exclude",
+  "code": "E8",
+  "why": "Position paper discusses potential AI copilot benefits without implementing or evaluating alert analysis."
+ },
+ {
+  "id": "V4-0369",
+  "d": "include",
+  "code": "INC",
+  "why": "Compares classifiers predicting firewall actions and reports random forest precision and recall."
+ },
+ {
+  "id": "V4-0159",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Discusses vulnerability data consolidation and event correlation, leaving deep learning for future development."
+ },
+ {
+  "id": "V4-0043",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Deep learning tracks and counts people in camera footage for physical surveillance."
+ }
+]

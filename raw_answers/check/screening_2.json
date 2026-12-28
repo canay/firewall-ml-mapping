@@ -1,0 +1,152 @@
+[
+ {
+  "id": "V4-0149",
+  "d": "include",
+  "code": "INC",
+  "why": "Fine-tuned language models detect system and network log anomalies with reported F1 scores."
+ },
+ {
+  "id": "V6-0074",
+  "d": "exclude",
+  "code": "E1",
+  "why": "The assistant answers configuration questions using documentation without analyzing firewall rules, traffic, or logs."
+ },
+ {
+  "id": "V4-0564",
+  "d": "include",
+  "code": "INC",
+  "why": "Evaluated hybrid SIEM detection combines machine learning and explainability with reported performance metrics."
+ },
+ {
+  "id": "V4-0622",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Traffic mining identifies operating systems without a stated cybersecurity detection purpose."
+ },
+ {
+  "id": "V4-0766",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Privacy-preserving packet filtering describes no learning or data-driven analytical method."
+ },
+ {
+  "id": "V6-0282",
+  "d": "exclude",
+  "code": "E1",
+  "why": "SIEM denotes structured illumination endo-microscopy for biomedical imaging."
+ },
+ {
+  "id": "V6-0279",
+  "d": "exclude",
+  "code": "E1",
+  "why": "SIEM denotes a semantic enhancement module for computer vision segmentation."
+ },
+ {
+  "id": "V6-0109",
+  "d": "exclude",
+  "code": "E5",
+  "why": "No abstract is available."
+ },
+ {
+  "id": "V6-0137",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Proposes SIEM interface and architectural designs without implementing data-driven threat detection."
+ },
+ {
+  "id": "V4-0583",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Evaluates SOC service capabilities without specifying a data-driven detection component."
+ },
+ {
+  "id": "V6-0175",
+  "d": "include",
+  "code": "INC",
+  "why": "Deployed honeypot uses LLM threat analysis on captured attacks and reports analyst agreement."
+ },
+ {
+  "id": "V4-0253",
+  "d": "include",
+  "code": "INC",
+  "why": "Proposes multiple machine learning classifiers for network intrusion detection and attack categorization."
+ },
+ {
+  "id": "V6-0237",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Evaluates packet processing efficiency and scalability without demonstrating cybersecurity detection or analysis."
+ },
+ {
+  "id": "V4-0672",
+  "d": "include",
+  "code": "INC",
+  "why": "Derives malware packet filters from suspicious ciphertext patterns and reports detection error rates."
+ },
+ {
+  "id": "V4-0070",
+  "d": "include",
+  "code": "INC",
+  "why": "Title explicitly links AI to SIEM, and evaluated threat classification reports accuracy metrics."
+ },
+ {
+  "id": "V6-0117",
+  "d": "include",
+  "code": "INC",
+  "why": "LightGBM intrusion detection integrates automated firewall enforcement and reports accuracy, F1, and latency."
+ },
+ {
+  "id": "V4-0769",
+  "d": "exclude",
+  "code": "E2",
+  "why": "Discusses probabilistic filtering and queueing theory without demonstrating learning or data-driven analysis."
+ },
+ {
+  "id": "V4-0181",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Classifies malware in executable files with SIEM mentioned only in keywords."
+ },
+ {
+  "id": "V4-0092",
+  "d": "include",
+  "code": "INC",
+  "why": "Survey details behavioral anomaly detection methods and analyzes cyberattacks using Splunk in SOC monitoring."
+ },
+ {
+  "id": "V4-0485",
+  "d": "include",
+  "code": "INC",
+  "why": "Tests machine learning anomaly detection on cloud access logs with SIEM integration."
+ },
+ {
+  "id": "V4-0364",
+  "d": "exclude",
+  "code": "E1",
+  "why": "O-SIEM denotes an information extraction module for aerial image object detection."
+ },
+ {
+  "id": "V6-0034",
+  "d": "include",
+  "code": "INC",
+  "why": "REL: Survey describes LogBERT adaptation for log anomaly detection in telecom reliability management."
+ },
+ {
+  "id": "V4-0587",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Proposed advisory generation uses threat databases and RSS feeds without analyzing SOC event streams."
+ },
+ {
+  "id": "V4-0234",
+  "d": "exclude",
+  "code": "E1",
+  "why": "SIEM denotes a spatiotemporal extraction module for sea surface temperature prediction."
+ },
+ {
+  "id": "V4-0773",
+  "d": "exclude",
+  "code": "E1",
+  "why": "Mines packet signatures for protocol identification without evaluating attacks or cybersecurity detection."
+ }
+]

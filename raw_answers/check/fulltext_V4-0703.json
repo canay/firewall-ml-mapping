@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0703",
+  "item": "fw",
+  "quote": "machine learning (ML)-based firewall framework is proposed to efficiently filter network packets",
+  "value": "W",
+  "why": "Proposes an ML-based firewall framework inspecting and filtering network packets."
+ },
+ {
+  "id": "V4-0703",
+  "item": "acc",
+  "quote": "The ML- Enhanced Firewall shows the best accuracy in detection",
+  "value": "Y",
+  "why": "Table I reports ML-Enhanced Firewall detection accuracy (90.3% to 96.7%)."
+ },
+ {
+  "id": "V4-0703",
+  "item": "mn_sum",
+  "quote": "",
+  "value": "N",
+  "why": "None of the specified summary metrics are reported in the text."
+ },
+ {
+  "id": "V4-0703",
+  "item": "mn_class",
+  "quote": "",
+  "value": "N",
+  "why": "Precision, recall, and F1 are not reported per class."
+ },
+ {
+  "id": "V4-0703",
+  "item": "dist",
+  "quote": "",
+  "value": "N",
+  "why": "No class counts or shares are given for experimental data."
+ },
+ {
+  "id": "V4-0703",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or model explanation output is shown."
+ },
+ {
+  "id": "V4-0703",
+  "item": "split_none",
+  "quote": "",
+  "value": "Y",
+  "why": "No details are given on separating training and test data."
+ },
+ {
+  "id": "V4-0703",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological separation of training and test data is described."
+ },
+ {
+  "id": "V4-0703",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "No trained model is tested on an external data source."
+ },
+ {
+  "id": "V4-0703",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Data leakage, duplicate records, and label encoding are not discussed."
+ },
+ {
+  "id": "V4-0703",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to code or trained models is given."
+ }
+]

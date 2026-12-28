@@ -1,0 +1,464 @@
+[
+ {
+  "id": "V6-0015",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Only uses the word explainable without any explanation method or output."
+ },
+ {
+  "id": "V6-0015",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain recall, precision, F1, and extrapolated false-positive share."
+ },
+ {
+  "id": "V6-0015",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of evaluation leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V6-0015",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses stratified sampling without stating training precedes test in time."
+ },
+ {
+  "id": "V6-0015",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates one SOC case study without separate training and test sources."
+ },
+ {
+  "id": "V6-0015",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of concept drift, distribution shift, or temporal change."
+ },
+ {
+  "id": "V4-0647",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0647",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall accuracy for Tanh and Sigmoid models."
+ },
+ {
+  "id": "V4-0647",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0647",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or chronological train-test split is mentioned."
+ },
+ {
+  "id": "V4-0647",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Model is trained and tested only on NSL-KDD."
+ },
+ {
+  "id": "V4-0647",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of concept drift, distribution shift, or temporal change."
+ },
+ {
+  "id": "V4-0752",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0752",
+  "item": "mn",
+  "quote": "SMOTE produced a better sensitivity, especially in the minority class",
+  "value": "Y",
+  "why": "Reports improved sensitivity specifically for the minority class after SMOTE."
+ },
+ {
+  "id": "V4-0752",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0752",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or chronological train-test split is mentioned."
+ },
+ {
+  "id": "V4-0752",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates five datasets separately without cross-dataset model testing."
+ },
+ {
+  "id": "V4-0752",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of concept drift, distribution shift, or temporal change."
+ },
+ {
+  "id": "V4-0610",
+  "item": "xai",
+  "quote": "SHAP-based feature attribution provides interpretable explanations for blocking decisions",
+  "value": "Y",
+  "why": "Uses SHAP feature attribution to explain firewall blocking decisions."
+ },
+ {
+  "id": "V4-0610",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain precision, recall, and ROC-AUC."
+ },
+ {
+  "id": "V4-0610",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of evaluation leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0610",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses temporal windows for modeling without stating a time-based holdout."
+ },
+ {
+  "id": "V4-0610",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only on Windows firewall logs without external dataset testing."
+ },
+ {
+  "id": "V4-0610",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of concept drift, distribution shift, or temporal change."
+ },
+ {
+  "id": "V4-0219",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0219",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall accuracy of 95 percent."
+ },
+ {
+  "id": "V4-0219",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0219",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or chronological train-test split is mentioned."
+ },
+ {
+  "id": "V4-0219",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Does not state testing a model on another dataset than training."
+ },
+ {
+  "id": "V4-0219",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Feedback adapts to new patterns without naming drift or temporal change."
+ },
+ {
+  "id": "V4-0464",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0464",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No quantitative classification metrics or class-level results are reported."
+ },
+ {
+  "id": "V4-0464",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Deduplicates scraped web feeds operationally, not as an evaluation leakage check."
+ },
+ {
+  "id": "V4-0464",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No training-before-test split or time-based holdout is mentioned."
+ },
+ {
+  "id": "V4-0464",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No model testing on another dataset than training is described."
+ },
+ {
+  "id": "V4-0464",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Rapidly changing attacks appear only as background motivation."
+ },
+ {
+  "id": "V4-0697",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0697",
+  "item": "mn",
+  "quote": "protocol-specific detection rates of 85.1% for ICMP floods, 82.8% for UDP floods",
+  "value": "Y",
+  "why": "Reports separate detection rates for ICMP, UDP, and SYN floods."
+ },
+ {
+  "id": "V4-0697",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0697",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or chronological train-test split is mentioned."
+ },
+ {
+  "id": "V4-0697",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on a source separate from training data is stated."
+ },
+ {
+  "id": "V4-0697",
+  "item": "drift",
+  "quote": "incorporates a dynamic concept drift handling mechanism that enables continuous model adaptation",
+  "value": "Y",
+  "why": "Incorporates a dynamic concept drift handling mechanism for evolving traffic."
+ },
+ {
+  "id": "V4-0307",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Review paper without an explanation method or interpretable output."
+ },
+ {
+  "id": "V4-0307",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Review paper reporting no authors' classification metrics or class results."
+ },
+ {
+  "id": "V4-0307",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0307",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Review paper describing no chronological train-test split or holdout."
+ },
+ {
+  "id": "V4-0307",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Review paper describing no cross-dataset model evaluation."
+ },
+ {
+  "id": "V4-0307",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of concept drift, distribution shift, or temporal change."
+ },
+ {
+  "id": "V6-0083",
+  "item": "xai",
+  "quote": "ensuring that each decision can be traced to the rules and semantic relationships",
+  "value": "Y",
+  "why": "Integrates XAI and rule-based inference tracing decisions to rules and semantics."
+ },
+ {
+  "id": "V6-0083",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain precision, recall, F1, triage time, and false-positive reductions."
+ },
+ {
+  "id": "V6-0083",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V6-0083",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Uses a stratified 60/20/20 split rather than a time-based holdout."
+ },
+ {
+  "id": "V6-0083",
+  "item": "ext",
+  "quote": "The paper further examines transferability across additional datasets",
+  "value": "Y",
+  "why": "Examines transferability across additional datasets beyond CICIDS2017."
+ },
+ {
+  "id": "V6-0083",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Uses STM temporal context without measuring or handling drift or shift."
+ },
+ {
+  "id": "V6-0052",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V6-0052",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No quantitative metrics or minority or single-class results are reported."
+ },
+ {
+  "id": "V6-0052",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V6-0052",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No training-before-test split or time-based holdout is mentioned."
+ },
+ {
+  "id": "V6-0052",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on a source separate from training data is mentioned."
+ },
+ {
+  "id": "V6-0052",
+  "item": "drift",
+  "quote": "allowing the traffic baseline to adapt continuously to changing network conditions",
+  "value": "Y",
+  "why": "Dynamic traffic profiling adapts the baseline continuously to changing network conditions."
+ },
+ {
+  "id": "V4-0757",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0757",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No quantitative metrics or minority or single-class results are reported."
+ },
+ {
+  "id": "V4-0757",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding features."
+ },
+ {
+  "id": "V4-0757",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions live traffic testing without stating training precedes test in time."
+ },
+ {
+  "id": "V4-0757",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions live traffic testing without specifying a separate training dataset."
+ },
+ {
+  "id": "V4-0757",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evolving threat landscape is background; only continuous firewall rule updates mentioned."
+ }
+]

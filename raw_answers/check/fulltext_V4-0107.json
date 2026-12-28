@@ -1,0 +1,79 @@
+[
+ {
+  "id": "V4-0107",
+  "item": "fw",
+  "quote": "approach for rule-based firewall optimisation that uses a supervised ML classifier",
+  "value": "R",
+  "why": "Supervised ML classifiers optimize enforced firewall rules by selecting datapath technology."
+ },
+ {
+  "id": "V4-0107",
+  "item": "acc",
+  "quote": "the greatest accuracy is obtained in both RF and XGBoost (0.9710)",
+  "value": "Y",
+  "why": "Table V and text report accuracy for all four classifiers."
+ },
+ {
+  "id": "V4-0107",
+  "item": "mn_sum",
+  "quote": "the results reflect the average of each of the classes separately",
+  "value": "Y",
+  "why": "Table V reports unweighted class-averaged (macro) precision, recall, and F1-score."
+ },
+ {
+  "id": "V4-0107",
+  "item": "mn_class",
+  "quote": "correctly predict 99% of OVS instances and 98% of TC",
+  "value": "Y",
+  "why": "Per-class recall is given separately for OVS, TC, and iptables."
+ },
+ {
+  "id": "V4-0107",
+  "item": "dist",
+  "quote": "iptables OVS TC Real Data 7708 180 7168 360",
+  "value": "Y",
+  "why": "Tables I and III report exact counts and shares per class."
+ },
+ {
+  "id": "V4-0107",
+  "item": "xai",
+  "quote": "Fig. 4. Feature importance obtained with Random Forest classifier.",
+  "value": "Y",
+  "why": "RF feature importance is shown in Figure 4 to explain predictions."
+ },
+ {
+  "id": "V4-0107",
+  "item": "split_none",
+  "quote": "",
+  "value": "N",
+  "why": "An 80%-20% train-test split is explicitly specified in Table III."
+ },
+ {
+  "id": "V4-0107",
+  "item": "split_time",
+  "quote": "",
+  "value": "N",
+  "why": "No temporal or chronological train-test split order is mentioned."
+ },
+ {
+  "id": "V4-0107",
+  "item": "split_ext",
+  "quote": "",
+  "value": "N",
+  "why": "All data come from IW-IB-5GNET plus CopulaGAN oversampling; no external source."
+ },
+ {
+  "id": "V4-0107",
+  "item": "leak",
+  "quote": "detect and rectify any instances of null values and duplicates",
+  "value": "Y",
+  "why": "Authors checked and rectified duplicate records across the entire dataset."
+ },
+ {
+  "id": "V4-0107",
+  "item": "code",
+  "quote": "",
+  "value": "N",
+  "why": "No link to code or trained models is provided."
+ }
+]

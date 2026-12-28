@@ -1,0 +1,464 @@
+[
+ {
+  "id": "V4-0763",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions sandbox reports and comprehensible solutions without an explanation method."
+ },
+ {
+  "id": "V4-0763",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only overall test accuracy and plain F1 score."
+ },
+ {
+  "id": "V4-0763",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding issues."
+ },
+ {
+  "id": "V4-0763",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or chronological train-test split described."
+ },
+ {
+  "id": "V4-0763",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on an external source, system, or dataset described."
+ },
+ {
+  "id": "V4-0763",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or temporal change addressed."
+ },
+ {
+  "id": "V4-0357",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0357",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports only plain F1 score, which does not count."
+ },
+ {
+  "id": "V4-0357",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V4-0357",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological train-test split or time-based holdout is mentioned."
+ },
+ {
+  "id": "V4-0357",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates multiple datasets but does not state cross-dataset testing."
+ },
+ {
+  "id": "V4-0357",
+  "item": "drift",
+  "quote": "changes within the software systems. Facing these problems, in this paper, we propose",
+  "value": "Y",
+  "why": "Active learning updates the knowledge source to handle software changes."
+ },
+ {
+  "id": "V4-0505",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0505",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports false positive reduction and true positive rate, not listed metrics."
+ },
+ {
+  "id": "V4-0505",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions data exfiltration, not evaluation data leakage or duplicates."
+ },
+ {
+  "id": "V4-0505",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data described."
+ },
+ {
+  "id": "V4-0505",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Unsupervised SIEM integration validated in production without cross-dataset testing."
+ },
+ {
+  "id": "V4-0505",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evolving anomalies are mentioned only as background on traditional SIEMs."
+ },
+ {
+  "id": "V6-0017",
+  "item": "xai",
+  "quote": "visualization tools such as reward curves, clip fraction, and action heatmaps enhance interpretability",
+  "value": "Y",
+  "why": "Presents visualization tools including action heatmaps to enhance policy interpretability."
+ },
+ {
+  "id": "V6-0017",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports stabilization speed and error rate, not imbalance or per-class metrics."
+ },
+ {
+  "id": "V6-0017",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V6-0017",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data described."
+ },
+ {
+  "id": "V6-0017",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated only in a custom simulation environment without external testing."
+ },
+ {
+  "id": "V6-0017",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Dynamically evolving traffic is background motivation; drift is not measured or handled."
+ },
+ {
+  "id": "V6-0001",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions interpretable log representations as an aim without explanation outputs."
+ },
+ {
+  "id": "V6-0001",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No specific evaluation metrics or per-class results are named."
+ },
+ {
+  "id": "V6-0001",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding issues."
+ },
+ {
+  "id": "V6-0001",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V6-0001",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Aims for transferability but does not explicitly state cross-dataset testing."
+ },
+ {
+  "id": "V6-0001",
+  "item": "drift",
+  "quote": "propose a general environment generalization technique for learning the environment invariant representations",
+  "value": "Y",
+  "why": "Addresses continuous log distribution shift via environment-invariant representation learning."
+ },
+ {
+  "id": "V6-0114",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Uses attention-based Transformers as architecture, not as an explanation method."
+ },
+ {
+  "id": "V6-0114",
+  "item": "mn",
+  "quote": "reports class-level F1-scores from 96.3% to 99.8%",
+  "value": "Y",
+  "why": "Reports single-class (class-level) F1-scores across six classes."
+ },
+ {
+  "id": "V6-0114",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V6-0114",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data described."
+ },
+ {
+  "id": "V6-0114",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates mapped datasets without stating training on one and testing another."
+ },
+ {
+  "id": "V6-0114",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or temporal change addressed."
+ },
+ {
+  "id": "V4-0670",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Creates XDP filtering rules for mitigation, not for model explanation."
+ },
+ {
+  "id": "V4-0670",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Mentions only high accuracy without macro or per-class metrics."
+ },
+ {
+  "id": "V4-0670",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V4-0670",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0670",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on an external source, system, or dataset mentioned."
+ },
+ {
+  "id": "V4-0670",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or temporal change addressed."
+ },
+ {
+  "id": "V4-0314",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "Labels logs as benign or malicious without explanations or rationales."
+ },
+ {
+  "id": "V4-0314",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Gives only qualitative remarks, no macro or per-class metrics."
+ },
+ {
+  "id": "V4-0314",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V4-0314",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological train-test split or time-based holdout is mentioned."
+ },
+ {
+  "id": "V4-0314",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "No testing on data from another source than training data."
+ },
+ {
+  "id": "V4-0314",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "Evolving threat landscape is background only; drift is not handled."
+ },
+ {
+  "id": "V6-0181",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V6-0181",
+  "item": "mn",
+  "quote": "most balanced performance with a Macro F1-score of 0.98",
+  "value": "Y",
+  "why": "Reports macro-averaged F1-score for the authors' classification results."
+ },
+ {
+  "id": "V6-0181",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "Uses SMOTE but never mentions checking or preventing data leakage."
+ },
+ {
+  "id": "V6-0181",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or chronological train-test split described."
+ },
+ {
+  "id": "V6-0181",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluated on one Wazuh log dataset without external testing."
+ },
+ {
+  "id": "V6-0181",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or temporal change addressed."
+ },
+ {
+  "id": "V4-0244",
+  "item": "xai",
+  "quote": "",
+  "value": "N",
+  "why": "No explanation method or interpretable model output is mentioned."
+ },
+ {
+  "id": "V4-0244",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "No specific evaluation metrics or per-class results are named."
+ },
+ {
+  "id": "V4-0244",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V4-0244",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No chronological train-test split or time-based holdout is described."
+ },
+ {
+  "id": "V4-0244",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates log datasets without stating cross-dataset training and testing."
+ },
+ {
+  "id": "V4-0244",
+  "item": "drift",
+  "quote": "method that effectively reduces the impact induced by processing and evolution noise",
+  "value": "Y",
+  "why": "Handles log evolution noise using augmentation and tests on unstable logs."
+ },
+ {
+  "id": "V6-0152",
+  "item": "xai",
+  "quote": "Every autonomous decision emits a traceable, human-readable explanation",
+  "value": "Y",
+  "why": "Uses an explainability agent emitting traceable explanations and reports explainability score."
+ },
+ {
+  "id": "V6-0152",
+  "item": "mn",
+  "quote": "",
+  "value": "N",
+  "why": "Reports accuracy, MTTR, and explainability score, not listed metrics."
+ },
+ {
+  "id": "V6-0152",
+  "item": "leak",
+  "quote": "",
+  "value": "N",
+  "why": "No mention of data leakage, duplicates, or label-encoding checks."
+ },
+ {
+  "id": "V6-0152",
+  "item": "temp",
+  "quote": "",
+  "value": "N",
+  "why": "No time-based holdout or training preceding test data described."
+ },
+ {
+  "id": "V6-0152",
+  "item": "ext",
+  "quote": "",
+  "value": "N",
+  "why": "Evaluates agentic LLM across cloud logs without cross-dataset train-test split."
+ },
+ {
+  "id": "V6-0152",
+  "item": "drift",
+  "quote": "",
+  "value": "N",
+  "why": "No concept drift, distribution shift, or temporal change addressed."
+ }
+]
